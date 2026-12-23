@@ -6,7 +6,7 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// Holds the release key; see "Eigen sleutel" in the README. Never in git.
+// Holds the release key; see "Your own signing key" in the README. Never in git.
 val keyFile = rootProject.file("key.properties")
 val keyProperties = Properties().apply { if (keyFile.exists()) keyFile.inputStream().use(::load) }
 

@@ -29,7 +29,7 @@ depends = ["analyse", "validate", "test"]
 hide = true
 description = "Waarschuw als er geen eigen releasesleutel is (Flutter toont waarschuwingen van Gradle niet)"
 run = """
-test -f android/key.properties || echo 'LET OP: ondertekend met de debugsleutel van deze pc. Een update past alleen over een versie met dezelfde sleutel. Zie README, Eigen sleutel.'
+test -f android/key.properties || echo 'LET OP: ondertekend met de debugsleutel van deze pc. Een update past alleen over een versie met dezelfde sleutel. Zie README, Your own signing key.'
 """
 
 [tasks.apk]

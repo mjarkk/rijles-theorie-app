@@ -1,89 +1,92 @@
 # Rijles
 
-Oefenapp voor het theorie-examen auto (rijbewijs B): korte lessen, elke dag een stukje, met een streak.
+A practice app for the Dutch car theory exam (driving licence B): short lessons, a little every day, with a streak.
+The app itself is in Dutch.
 
-## Starten
+![The route with lessons, an answered question about right of way, and the sign trainer](docs/screenshots.png)
+
+## Getting started
 
 ```sh
-mise install          # installeert de vastgezette Flutter-versie
+mise install          # installs the pinned Flutter version
 mise run dev          # Linux desktop
 mise run web          # http://localhost:8080
-mise run check        # analyse, vragencontrole en tests
-mise run install      # controleert, bouwt de APK en zet hem op je telefoon
+mise run check        # analysis, question validation and tests
+mise run install      # checks, builds the APK and puts it on your phone
 ```
 
-Alleen bouwen: `mise run apk` (arm64, voor vrijwel elke telefoon van na 2017) of `mise run apk-alles`
-(ook oude telefoons en emulators, ruim twee keer zo groot). Het bestand staat daarna in
+To only build: `mise run apk` (arm64, for nearly every phone from after 2017) or `mise run apk-alles`
+(also old phones and emulators, more than twice the size). The file ends up at
 `build/app/outputs/flutter-apk/app-release.apk`.
 
-Voor Android zijn ook nodig: JDK 17 of nieuwer, de Android SDK met geaccepteerde licenties
-(`flutter doctor --android-licenses`) en `adb`. Zet op de telefoon USB-foutopsporing aan.
+Android also needs JDK 17 or newer, the Android SDK with accepted licences
+(`flutter doctor --android-licenses`) and `adb`. Turn on USB debugging on the phone.
 
-## Op je telefoon
+## On your phone
 
-- **Bijwerken**: zet de nieuwe versie over de oude heen (`mise run install`, of open de APK op je telefoon).
-  Verwijder de app niet eerst, want dan is je voortgang weg.
-- **Voortgang** staat op het toestel. De app heeft geen internettoegang, maar Android kan de gegevens meenemen in
-  de back-up naar je eigen Google-account en ze terugzetten bij opnieuw installeren. Reken daar niet op:
-  maak zelf een kopie met exporteren en importeren op het tabblad Profiel.
-- **Herinnering**: komt binnen tien minuten na het gekozen tijdstip, of zodra je een telefoon oppakt die al een tijd
-  stil lag. Na twee weken zonder de app te openen stoppen de herinneringen vanzelf.
+- **Updating**: install the new version over the old one (`mise run install`, or open the APK on your phone).
+  Don't uninstall the app first, because that deletes your progress.
+- **Progress** is stored on the device. The app has no internet access, but Android may include the data in the
+  backup to your own Google account and restore it when you reinstall. Don't rely on that: make your own copy with
+  export and import on the Profiel tab.
+- **Reminder**: arrives within ten minutes of the chosen time, or as soon as you pick up a phone that has been lying
+  still for a while. After two weeks without opening the app, the reminders stop by themselves.
 
-## Eigen sleutel
+## Your own signing key
 
-Android accepteert een update alleen als die met dezelfde sleutel is ondertekend. Zonder eigen sleutel gebruikt
-elke release de debugsleutel van deze pc (`~/.android/debug.keystore`), en `mise run apk` meldt dat. Op een andere pc
-gebouwde versies passen er dan niet overheen. Een eigen sleutel maken:
+Android only accepts an update signed with the same key. Without your own key, every release uses the debug key of
+the PC it is built on (`~/.android/debug.keystore`), and `mise run apk` tells you so. Versions built on another PC
+then won't install over it. To create your own key:
 
 ```sh
 keytool -genkeypair -v -keystore ~/rijles.jks -alias rijles -keyalg RSA -keysize 4096 -validity 10000
 ```
 
-Zet daarna in `android/key.properties` (staat niet in git):
+Then put this in `android/key.properties` (not in git):
 
 ```properties
-storeFile=/home/jij/rijles.jks
+storeFile=/home/you/rijles.jks
 storePassword=…
 keyAlias=rijles
 keyPassword=…
 ```
 
-Bewaar het `.jks`-bestand en het wachtwoord ook buiten deze pc: zonder die twee kun je nooit meer bijwerken.
+Keep a copy of the `.jks` file and the password somewhere other than this PC: without both you can never update again.
 
-**Staat de app al op je telefoon?** Dan weigert Android de eerste versie met de nieuwe sleutel. Eenmalig:
-exporteer je voortgang bij Profiel, verwijder de app, installeer de nieuwe versie en importeer je voortgang.
+**Is the app already on your phone?** Then Android refuses the first version signed with the new key. Once only:
+export your progress under Profiel, uninstall the app, install the new version and import your progress.
 
-## In het Linux-menu
+## In the Linux menu
 
-Na `flutter build linux --release`, vanuit de projectmap:
+After `flutter build linux --release`, from the project folder:
 
 ```sh
 sed "s|@BUNDEL@|$PWD/build/linux/x64/release/bundle|" linux/nl.rijles.rijles_app.desktop \
   > ~/.local/share/applications/nl.rijles.rijles_app.desktop
 ```
 
-## Hoe het werkt
+## How it works
 
-- **Route**: 8 hoofdstukken, gelijk aan de 8 CBR-onderwerpen. De eerste les van elk hoofdstuk is altijd open.
-- **Streak**: één les, oefenronde of proefexamen per dag. Elke 7 dagen op rij levert pechhulp op (max. 2), die een
-  gemiste dag opvangt.
-- **Slim herhalen**: beantwoorde vragen komen terug na 1, 3, 7, 14 en 30 dagen; een fout zet de vraag terug naar
-  vandaag.
-- **Bordentrainer**: rondes uit `assets/signs/signs.json`.
-- **Proefexamen**: 50 vragen, 30 minuten (45 met extra tijd), 44 goed om te slagen.
+- **Route**: 8 chapters, matching the 8 CBR topics. The first lesson of each chapter is always open.
+- **Streak**: one lesson, practice round or mock exam a day. Every 7 days in a row earns roadside assistance
+  ("pechhulp", max. 2), which covers a missed day.
+- **Spaced repetition**: answered questions come back after 1, 3, 7, 14 and 30 days; a mistake moves the question
+  back to today.
+- **Sign trainer**: rounds from `assets/signs/signs.json`.
+- **Mock exam**: 50 questions, 30 minutes (45 with extra time), 44 correct to pass.
 
-## Verder lezen
+## Further reading (in Dutch)
 
-- [Architectuur en afspraken](docs/architectuur.md)
-- [Vragen schrijven](docs/vragen-schrijven.md)
-- Herkomst van de borden: `assets/signs/SOURCES.md`
+- [Architecture and conventions](docs/architectuur.md)
+- [Writing questions](docs/vragen-schrijven.md)
+- [Where the signs come from](assets/signs/SOURCES.md)
 
-## Licentie
+## Licence
 
-De code en de vragen vallen onder de [MIT-licentie](LICENSE). Daarbuiten vallen:
+The code and the questions are under the [MIT licence](LICENSE). Not covered by it:
 
-- het lettertype Overpass: SIL Open Font License, zie `assets/fonts/OFL.txt`;
-- de borden die niet zelf getekend zijn: publiek domein, CC0 of overgenomen uit het RVV 1990, zie
-  `assets/signs/SOURCES.md`.
+- the Overpass font: SIL Open Font License, see `assets/fonts/OFL.txt`;
+- the signs that were not drawn for this app: public domain, CC0 or taken from the RVV 1990 (the Dutch traffic
+  rules), see `assets/signs/SOURCES.md`.
 
-Rijles is geen officiële uitgave van het CBR. Bij twijfel gelden de wet en de informatie op cbr.nl.
+Rijles is not an official CBR publication. When in doubt, the law and the information on cbr.nl apply.
