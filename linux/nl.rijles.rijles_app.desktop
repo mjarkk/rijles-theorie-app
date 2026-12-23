@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Rijles
+Comment=Oefen voor je autotheorie
+Exec=@BUNDEL@/rijles_app
+Icon=@BUNDEL@/data/rijles.png
+Categories=Education;
+StartupWMClass=nl.rijles.rijles_app

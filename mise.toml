@@ -1,0 +1,50 @@
+[tools]
+flutter = "3.47.5"
+
+[tasks.dev]
+description = "Start de app op Linux desktop"
+run = "flutter run -d linux"
+
+[tasks.web]
+description = "Start de app als webserver op http://localhost:8080"
+run = "flutter run -d web-server --web-port 8080"
+
+[tasks.analyse]
+description = "Statische controle van de code"
+run = "dart analyze"
+
+[tasks.validate]
+description = "Controleer alle vragenbestanden"
+run = "dart run tool/validate.dart"
+
+[tasks.test]
+description = "Draai de tests"
+run = "flutter test"
+
+[tasks.check]
+description = "Analyse, vragencontrole en tests, tegelijk"
+depends = ["analyse", "validate", "test"]
+
+[tasks.sleutel]
+hide = true
+description = "Waarschuw als er geen eigen releasesleutel is (Flutter toont waarschuwingen van Gradle niet)"
+run = """
+test -f android/key.properties || echo 'LET OP: ondertekend met de debugsleutel van deze pc. Een update past alleen over een versie met dezelfde sleutel. Zie README, Eigen sleutel.'
+"""
+
+[tasks.apk]
+description = "Bouw een release-APK voor je telefoon (arm64)"
+depends = ["check"]
+depends_post = ["sleutel"]
+run = "flutter build apk --release --target-platform android-arm64"
+
+[tasks.apk-alles]
+description = "Bouw een release-APK voor alle Android-processors, ook oude telefoons en emulators"
+depends = ["check"]
+depends_post = ["sleutel"]
+run = "flutter build apk --release"
+
+[tasks.install]
+description = "Bouw de APK en zet hem op de aangesloten telefoon, met behoud van voortgang"
+depends = ["apk"]
+run = "adb install -r build/app/outputs/flutter-apk/app-release.apk"

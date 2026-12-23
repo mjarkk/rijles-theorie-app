@@ -1,0 +1,726 @@
+{
+  "id": "verantwoord_en_milieu",
+  "title": "Verantwoorde verkeersdeelname en milieu",
+  "subtitle": "Fit, sociaal en zuinig rijden",
+  "lessons": [
+    {
+      "id": "verantwoord_en_milieu-1",
+      "title": "Alcohol, drugs en medicijnen",
+      "tips": [
+        {
+          "title": "Hoeveel mag je op hebben?",
+          "text": "Ervaren bestuurders hoogstens 0,5 promille, beginnende bestuurders 0,2. Eén glas kan dan al te veel zijn. Met alcohol op reageer je trager en let je slechter op, terwijl je denkt dat het goed gaat."
+        },
+        {
+          "title": "Alcohol verdwijnt langzaam",
+          "text": "Je lichaam doet 1 tot 1,5 uur over één standaardglas. Koffie, een douche of slapen maakt dat niet sneller. Na een late avond kun je de volgende ochtend dus nog te veel op hebben."
+        },
+        {
+          "title": "Drugs en medicijnen",
+          "text": "Voor veel drugs gelden wettelijke limieten. Gebruik je ook alcohol, dan zijn de limieten lager. Medicijnen kunnen je suf maken. Kijk naar de gele sticker, lees de bijsluiter en vraag je apotheker om advies."
+        },
+        {
+          "title": "Controle",
+          "text": "Je moet meewerken als de politie je laat blazen of je speeksel test. Weigeren is strafbaar. Weiger je de ademanalyse of het bloedonderzoek na een verdenking, dan neemt de politie ook je rijbewijs in. Bij 2toDrive gelden de alcoholregels ook voor je begeleider."
+        }
+      ],
+      "questions": [
+        {
+          "id": "verantwoord_en_milieu-1-1",
+          "type": "keuze",
+          "prompt": "Hoeveel promille alcohol mag een ervaren automobilist hoogstens in het bloed hebben?",
+          "options": [
+            "0,2 promille",
+            "0,8 promille",
+            "0,5 promille",
+            "1,3 promille"
+          ],
+          "answer": 2,
+          "explanation": "Boven 0,5 promille ben je strafbaar. De grens van 0,2 promille geldt voor beginnende bestuurders. Ook onder de limiet kan alcohol je rijvaardigheid al verminderen.",
+          "source": "WVW art. 8"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-2",
+          "type": "keuze",
+          "prompt": "Je hebt sinds een jaar je eerste rijbewijs. Wat is jouw alcohollimiet als autobestuurder?",
+          "options": [
+            "0,5 promille",
+            "0,3 promille",
+            "0,0 promille",
+            "0,2 promille"
+          ],
+          "answer": 3,
+          "explanation": "Als beginnend bestuurder geldt voor jou 0,2 promille. Daar kun je met één glas al overheen gaan. Het veiligst is dus: niets drinken als je nog moet rijden.",
+          "source": "WVW art. 8"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-3",
+          "type": "janee",
+          "prompt": "Je hebt te veel gedronken. Ben je na een sterke kop koffie en een koude douche sneller nuchter?",
+          "answer": false,
+          "explanation": "Alleen tijd helpt. Je lever breekt alcohol in een vast tempo af. Van koffie voel je je misschien wakkerder, maar je promillage blijft hetzelfde.",
+          "source": "Alcoholinfo.nl (Trimbos-instituut)"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-4",
+          "type": "getal",
+          "prompt": "Je hebt vier standaardglazen bier gedronken. Reken met 1,5 uur per glas. Hoeveel uur duurt het voordat de alcohol is afgebroken?",
+          "answer": 6,
+          "unit": "uur",
+          "explanation": "4 × 1,5 = 6 uur. Het is een vuistregel: het verschilt per persoon, en grote glazen bevatten vaak meer dan één standaardglas.",
+          "source": "Alcoholinfo.nl (Trimbos-instituut)"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-5",
+          "type": "keuze",
+          "prompt": "Je krijgt een nieuw medicijn met een gele waarschuwingssticker. Wat doe je voordat je gaat rijden?",
+          "options": [
+            "Een klein stukje rijden om te voelen of het gaat",
+            "De bijsluiter lezen en je apotheker om advies vragen",
+            "De helft innemen en dan voorzichtig rijden"
+          ],
+          "answer": 1,
+          "explanation": "De sticker waarschuwt dat het medicijn je reactievermogen kan verminderen. Dat merk je zelf vaak niet goed. Pas nooit op eigen houtje de dosis aan.",
+          "source": "Rijksoverheid, Medicijnen in het verkeer"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-6",
+          "type": "meerdere",
+          "prompt": "Wat doet alcohol met jou als bestuurder?",
+          "options": [
+            "Je reageert langzamer",
+            "Je overschat wat je kunt",
+            "Je ziet beter in het donker",
+            "Je let minder goed op",
+            "Je schat afstanden beter in"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Alcohol verdooft je hersenen. Je reageert trager, je aandacht wordt slechter en je durft meer. Juist daardoor merk je zelf niet dat je slechter rijdt.",
+          "source": "Alcoholinfo.nl (Trimbos-instituut)"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-7",
+          "type": "janee",
+          "prompt": "Je hebt tot diep in de nacht veel gedronken en daarna zeven uur geslapen. Kun je de volgende ochtend nog boven de limiet zitten?",
+          "answer": true,
+          "explanation": "Zeven uur is niet altijd genoeg. Bij acht glazen heeft je lichaam ongeveer 8 tot 12 uur nodig. Slapen versnelt de afbraak niet.",
+          "source": "Alcoholinfo.nl (Trimbos-instituut)"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-8",
+          "type": "keuze",
+          "prompt": "Iemand gebruikt drugs én drinkt alcohol. Wat geldt dan voor het rijden?",
+          "options": [
+            "De middelen heffen elkaar op",
+            "Alleen het alcoholpromillage telt nog mee",
+            "Het is extra gevaarlijk en de limieten zijn lager"
+          ],
+          "answer": 2,
+          "explanation": "Middelen kunnen elkaars effect versterken. Daarom zijn de wettelijke limieten bij een combinatie strenger dan bij één middel.",
+          "source": "WVW art. 8"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-9",
+          "type": "keuze",
+          "prompt": "Je bent 17 en rijdt met 2toDrive. Je begeleider heeft flink gedronken. Wat klopt?",
+          "options": [
+            "Dat is verboden, ook voor een begeleider",
+            "Dat mag, zolang jij zelf nuchter bent",
+            "Dat mag, als je begeleider niet hoeft te sturen"
+          ],
+          "answer": 0,
+          "explanation": "Een begeleider moet goed kunnen opletten en je advies kunnen geven. Daarom verbiedt de wet begeleiden met te veel alcohol op, net als rijden.",
+          "source": "WVW art. 8"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-10",
+          "type": "keuze",
+          "prompt": "De politie verdenkt je van rijden onder invloed en beveelt een ademanalyse. Je weigert te blazen. Wat zijn de gevolgen?",
+          "options": [
+            "Je bent strafbaar en je rijbewijs wordt ingevorderd",
+            "Je mag doorrijden, omdat er geen bewijs is",
+            "Je krijgt een waarschuwing, maar geen straf"
+          ],
+          "answer": 0,
+          "explanation": "Meewerken aan de ademanalyse is verplicht. Weigeren is een misdrijf en de politie moet dan je rijbewijs vorderen. Weigeren levert dus geen voordeel op.",
+          "source": "WVW art. 163 en 164"
+        },
+        {
+          "id": "verantwoord_en_milieu-1-11",
+          "type": "keuze",
+          "prompt": "De politie laat je stoppen en neemt een speekseltest af. Wat zoekt de agent?",
+          "options": [
+            "Of je drugs hebt gebruikt",
+            "Of je een geldig rijbewijs hebt",
+            "Of je genoeg hebt geslapen"
+          ],
+          "answer": 0,
+          "explanation": "Met speeksel kan de politie een aantal soorten drugs vinden. Voor alcohol moet je blazen. Is de test positief, dan volgt een bloedonderzoek. Ook hieraan moet je meewerken.",
+          "source": "WVW art. 160; Rijksoverheid"
+        }
+      ]
+    },
+    {
+      "id": "verantwoord_en_milieu-2",
+      "title": "Moe, afgeleid of boos",
+      "tips": [
+        {
+          "title": "Vermoeidheid",
+          "text": "Ga uitgerust op pad en neem na uiterlijk twee uur pauze. Gaap je veel, slinger je of weet je niet meer wat je net zag? Stop op een veilige plek en slaap ongeveer 20 minuten. Een open raam of harde muziek helpt niet."
+        },
+        {
+          "title": "Telefoon",
+          "text": "Tijdens het rijden mag je geen telefoon, tablet of ander mobiel apparaat vasthouden. Sta je stil, dan mag het wel. Handsfree bellen mag altijd, maar het leidt je af. In 3 seconden rijd je bij 90 km/u 75 meter zonder te kijken."
+        },
+        {
+          "title": "Emoties en passagiers",
+          "text": "Boos, verdrietig of heel blij? Dan let je minder goed op. Kom eerst tot rust. Vraag drukke passagiers om stil te zijn als je je aandacht nodig hebt."
+        },
+        {
+          "title": "Laat je niet opjagen",
+          "text": "Zit iemand dicht achter je? Ga naar rechts zodra het veilig kan. Even remmen om de ander een lesje te leren, kan een kettingbotsing geven."
+        }
+      ],
+      "questions": [
+        {
+          "id": "verantwoord_en_milieu-2-1",
+          "type": "janee",
+          "prompt": "Is het verboden om tijdens het rijden een tablet in je hand te houden?",
+          "answer": true,
+          "explanation": "Het verbod geldt voor alle mobiele elektronische apparaten voor communicatie of informatie, dus ook tablets en mediaspelers. Een apparaat in een houder mag wel.",
+          "source": "RVV art. 61a"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-2",
+          "type": "getal",
+          "prompt": "Na hoeveel uur rijden kun je volgens het gebruikelijke advies het best uiterlijk een pauze nemen?",
+          "answer": 2,
+          "unit": "uur",
+          "explanation": "Na ongeveer twee uur verslapt je aandacht. Even uitstappen en bewegen helpt. Ben je al moe voordat je vertrekt, stel de rit dan uit.",
+          "source": "ANWB, Moe achter het stuur"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-3",
+          "type": "keuze",
+          "prompt": "Je merkt achter het stuur dat je ogen dichtvallen. Wat is de beste oplossing?",
+          "options": [
+            "Stoppen op een veilige plek en kort slapen",
+            "Het raam open en de radio harder",
+            "Iets harder rijden om sneller thuis te zijn",
+            "Een kop koffie drinken en meteen doorrijden"
+          ],
+          "answer": 0,
+          "explanation": "Tegen slaap helpt alleen slapen, bijvoorbeeld 20 minuten. Een open raam of harde muziek neemt de vermoeidheid niet weg. Koffie werkt niet meteen.",
+          "source": "ANWB, Moe achter het stuur"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-4",
+          "type": "meerdere",
+          "prompt": "Waaraan merk je dat je te moe wordt om te rijden?",
+          "options": [
+            "Je gaapt veel",
+            "Je weet niet meer wat je net voorbijreed",
+            "Je slingert binnen je rijstrook",
+            "Je kijkt vaker in je spiegels",
+            "Je rijdt een gelijkmatige snelheid"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Vermoeidheid vermindert je aandacht en je stuurvastheid. Vaak in je spiegels kijken en gelijkmatig rijden zijn juist tekenen dat je er goed bij bent.",
+          "source": "ANWB, Moe achter het stuur"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-5",
+          "type": "keuze",
+          "prompt": "Wat klopt over handsfree bellen tijdens het rijden?",
+          "options": [
+            "Het mag, en het verandert niets aan je rijden",
+            "Het mag, maar het leidt je wel af",
+            "Het is verboden, net als appen"
+          ],
+          "answer": 1,
+          "explanation": "Je houdt niets vast, dus het is toegestaan. Maar je gedachten zijn bij het gesprek en daardoor reageer je later. Houd het kort of bel als je stilstaat.",
+          "source": "RVV art. 61a"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-6",
+          "type": "janee",
+          "prompt": "Je staat stil voor een rood verkeerslicht. Is het dan al verboden om je telefoon vast te houden?",
+          "answer": false,
+          "explanation": "Het verbod geldt tijdens het rijden. Zodra je auto beweegt, ook heel langzaam, moet je telefoon weg zijn. Laat hem dus liever liggen, want je mist zo het groene licht.",
+          "source": "RVV art. 61a"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-7",
+          "type": "keuze",
+          "prompt": "Je hebt net een heftige ruzie gehad en wilt naar huis rijden. Wat is verstandig?",
+          "options": [
+            "Rijden, dan denk je even niet aan de ruzie",
+            "Rijden en ondertussen bellen om het uit te praten",
+            "Eerst tot rust komen en dan pas vertrekken"
+          ],
+          "answer": 2,
+          "explanation": "Met sterke emoties kijk je minder goed en neem je sneller risico's. Je merkt dat zelf vaak niet. Wacht even of laat iemand anders rijden.",
+          "source": "CBR theorie-examenplan auto"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-8",
+          "type": "getal",
+          "prompt": "Je rijdt 90 km/u, dat is 25 meter per seconde. Je kijkt 3 seconden op je scherm. Hoeveel meter rijd je zonder op de weg te kijken?",
+          "answer": 75,
+          "unit": "m",
+          "explanation": "3 × 25 = 75 meter. In die tijd kan je voorligger al bijna stilstaan. Stel je navigatie dus in voordat je wegrijdt en laat berichtjes wachten.",
+          "source": "RVV art. 61a"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-9",
+          "type": "keuze",
+          "prompt": "Je hebt net auto A ingehaald. Auto B nadert van achteren met grote snelheid en knippert met zijn lichten. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.65
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.35
+              }
+            ],
+            "shoulder": true
+          },
+          "options": [
+            "Kort op je rem tikken als waarschuwing",
+            "Naar rechts gaan zodra het veilig kan",
+            "Links blijven, want je rijdt al de maximumsnelheid",
+            "Flink versnellen om B voor te blijven"
+          ],
+          "answer": 1,
+          "explanation": "Je hoort zoveel mogelijk rechts te rijden. Zo kan B erlangs en verdwijnt het gevaar. Remmen om iemand een lesje te leren kan een kettingbotsing geven.",
+          "source": "RVV art. 3"
+        },
+        {
+          "id": "verantwoord_en_milieu-2-11",
+          "type": "keuze",
+          "prompt": "Je vrienden zijn druk en willen je onderweg een filmpje laten zien. Wat doe je?",
+          "options": [
+            "Meekijken, maar iets langzamer gaan rijden",
+            "Meekijken zodra je op een rechte weg rijdt",
+            "Zeggen dat je je aandacht bij de weg nodig hebt"
+          ],
+          "answer": 2,
+          "explanation": "Passagiers mogen je niet hinderen bij het rijden, en jij bepaalt of het veilig is. Ook op een rechte weg kan iemand voor je ineens remmen. Kijken kan als je geparkeerd staat.",
+          "source": "Regeling voertuigen art. 5.18.3"
+        }
+      ]
+    },
+    {
+      "id": "verantwoord_en_milieu-3",
+      "title": "Zuinig en schoon rijden",
+      "tips": [
+        {
+          "title": "Zuinig rijden",
+          "text": "Schakel op tussen 2.000 en 2.500 toeren en rijd zo gelijkmatig mogelijk. Kijk ver vooruit, laat vroeg het gas los en rol uit in de versnelling. Dat scheelt brandstof, uitstoot en geluid."
+        },
+        {
+          "title": "Motor uit",
+          "text": "Sta je langer dan ongeveer een minuut stil, zet de motor dan uit. Warmdraaien heeft geen zin: rijd rustig weg, dan wordt de motor het snelst warm."
+        },
+        {
+          "title": "Je auto",
+          "text": "Controleer elke maand je bandenspanning. Haal een lege dakkoffer eraf, laat zware spullen thuis en zet de airco uit als je hem niet nodig hebt."
+        },
+        {
+          "title": "Milieuzones",
+          "text": "In een milieuzone mogen oudere diesels niet komen. Op het onderbord zie je welke. Een nul-emissiezone is er voor bestelauto's en vrachtauto's, niet voor personenauto's.",
+          "signs": [
+            "C22e"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "verantwoord_en_milieu-3-1",
+          "type": "keuze",
+          "prompt": "Bij welk toerental schakel je in een handgeschakelde auto op om zuinig te rijden?",
+          "options": [
+            "Tussen 3.500 en 4.000 toeren per minuut",
+            "Tussen 5.000 en 5.500 toeren per minuut",
+            "Tussen 2.000 en 2.500 toeren per minuut",
+            "Tussen 1.000 en 1.200 toeren per minuut"
+          ],
+          "answer": 2,
+          "explanation": "In een hoge versnelling met een laag toerental gebruikt de motor minder brandstof. Schakel dus vlot op. Bij 1.000 toeren schakelen is te vroeg: dan gaat de motor schokken.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-11",
+          "type": "keuze",
+          "prompt": "Hoe maak je 's avonds in een woonwijk het minste geluid met een handgeschakelde auto?",
+          "options": [
+            "In de eerste versnelling blijven rijden",
+            "Vlot naar een hogere versnelling gaan",
+            "De koppeling intrappen en gas geven"
+          ],
+          "answer": 1,
+          "explanation": "Een motor met veel toeren maakt meer lawaai. In een hogere versnelling draait hij rustiger. Dat is ook beter voor je verbruik. Onnodig geluid maken is zelfs verboden.",
+          "source": "RVV art. 57; algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-3",
+          "type": "keuze",
+          "prompt": "Welke rijstijl is op een rustige snelweg het zuinigst?",
+          "options": [
+            "Steeds versnellen en daarna weer afremmen",
+            "In een lagere versnelling blijven voor extra kracht",
+            "Met een gelijkmatige snelheid rijden"
+          ],
+          "answer": 2,
+          "explanation": "Elke keer versnellen kost extra energie. Met cruisecontrol houd je op een rustige weg makkelijk een vaste snelheid.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-4",
+          "type": "meerdere",
+          "prompt": "Waardoor gaat je auto meer brandstof verbruiken?",
+          "options": [
+            "Een lege dakkoffer laten zitten",
+            "De airco onnodig aan hebben",
+            "Vroeg het gas loslaten",
+            "Zware spullen meenemen die je niet nodig hebt",
+            "Je onderhoud op tijd laten doen"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Een dakkoffer geeft luchtweerstand, extra gewicht kost energie bij het optrekken en de airco vraagt vermogen. Op tijd gas loslaten en goed onderhoud besparen juist.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-5",
+          "type": "keuze",
+          "prompt": "Hoe vaak controleer je je bandenspanning?",
+          "options": [
+            "Elk jaar, bij de APK",
+            "Elke maand",
+            "Elke drie maanden",
+            "Zodra je een lampje ziet branden"
+          ],
+          "answer": 1,
+          "explanation": "Banden verliezen langzaam lucht zonder dat je het merkt. Het waarschuwingslampje gaat pas aan als de spanning al veel te laag is. Check je banden ook vóór een lange rit.",
+          "source": "ANWB, Bandenspanning controleren"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-6",
+          "type": "keuze",
+          "prompt": "Je wacht voor een open brug en verwacht minutenlang stil te staan. Wat doe je met de motor?",
+          "options": [
+            "Uitzetten",
+            "Laten draaien, want starten kost meer",
+            "Af en toe wat gas geven"
+          ],
+          "answer": 0,
+          "explanation": "Sta je langer dan ongeveer een minuut stil, zet de motor dan af. Stationair draaien kost onnodig brandstof en geeft uitlaatgas en lawaai.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-7",
+          "type": "volgorde",
+          "prompt": "Je nadert van ver een rood licht in een handgeschakelde auto. Zet in de goede volgorde hoe je zuinig rijdt.",
+          "items": [
+            "Je ziet ver vooruit dat het licht rood is",
+            "Je laat het gaspedaal los",
+            "Je rolt uit in dezelfde versnelling",
+            "Je trapt de koppeling in vlak voordat je stilstaat"
+          ],
+          "explanation": "Rol je uit in de versnelling, dan stopt de brandstoftoevoer. Trap je de koppeling te vroeg in, dan gebruikt de motor weer brandstof om te blijven draaien.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-12",
+          "type": "keuze",
+          "prompt": "Het is koud buiten. Hoe wordt je benzinemotor het best warm?",
+          "options": [
+            "Vijf minuten laten draaien terwijl je stilstaat",
+            "Eerst een paar keer flink gas geven",
+            "Rustig wegrijden met weinig toeren"
+          ],
+          "answer": 2,
+          "explanation": "Stilstaand wordt de motor maar langzaam warm. Dat kost brandstof, geeft vieze lucht en is slecht voor de motor. Rijd dus weg zodra je ruiten schoon zijn.",
+          "source": "Milieu Centraal, Zuinig rijden"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-8",
+          "type": "keuze",
+          "prompt": "Voor welke personenauto's kan een milieuzone gelden?",
+          "signs": [
+            "C22e"
+          ],
+          "options": [
+            "Voor auto's op diesel",
+            "Voor alle auto's op benzine en diesel",
+            "Voor hybride auto's",
+            "Voor auto's zonder parkeervergunning"
+          ],
+          "answer": 0,
+          "explanation": "Een milieuzone geldt alleen voor voertuigen met een dieselmotor. De cijfers op het onderbord zijn de emissieklassen die er niet in mogen. Een benzineauto mag er dus in.",
+          "source": "RVV art. 86d"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-9",
+          "type": "janee",
+          "prompt": "Je rijdt in een personenauto op benzine. Moet je een nul-emissiezone vermijden?",
+          "answer": false,
+          "explanation": "Een nul-emissiezone geldt voor bestelauto's en vrachtauto's, niet voor personenauto's. Verwar deze zone niet met een milieuzone voor dieselauto's.",
+          "source": "RVV art. 86e"
+        },
+        {
+          "id": "verantwoord_en_milieu-3-10",
+          "type": "koppel",
+          "prompt": "Welke uitleg hoort bij welk begrip?",
+          "pairs": [
+            {
+              "left": "Start-stopsysteem",
+              "right": "Zet de motor uit als je stilstaat"
+            },
+            {
+              "left": "Regeneratief remmen",
+              "right": "Laadt de accu op tijdens het vertragen"
+            },
+            {
+              "left": "Roetfilter",
+              "right": "Vangt schadelijke deeltjes uit het uitlaatgas"
+            },
+            {
+              "left": "Schakelindicator",
+              "right": "Geeft aan wanneer je kunt opschakelen"
+            },
+            {
+              "left": "Nul-emissiezone",
+              "right": "Weert bestel- en vrachtauto's met uitstoot"
+            }
+          ],
+          "explanation": "Deze systemen en regels zorgen voor minder verbruik of uitstoot. In een nul-emissiezone mogen sommige bestel- en vrachtauto's tijdelijk nog wel rijden.",
+          "source": "Milieu Centraal, Zuinig rijden; RVV art. 86e"
+        }
+      ]
+    },
+    {
+      "id": "verantwoord_en_milieu-4",
+      "title": "Samen onderweg",
+      "tips": [
+        {
+          "title": "Gordels",
+          "text": "Iedereen in de auto draagt de gordel die er is, ook achterin. Er mogen niet meer passagiers mee dan er gordels zijn. De gordel zit strak over je heupen. In een laadruimte of aanhanger mag niemand meerijden."
+        },
+        {
+          "title": "Kinderen",
+          "text": "Een kind dat kleiner is dan 1,35 meter zit in een goedgekeurd zitje. Zet een zitje dat naar achteren kijkt nooit voor een airbag die aan staat. Is een passagier jonger dan 12 jaar, dan zorg jij dat die goed vastzit."
+        },
+        {
+          "title": "Bagage",
+          "text": "Bij hard remmen vliegen losse spullen naar voren. Leg zware dingen laag in de kofferbak, tegen de achterbank."
+        },
+        {
+          "title": "Sociaal rijden",
+          "text": "Geef ruimte, houd rekening met kwetsbare mensen en laat merken wat je gaat doen. Houdt een rijstrook op, dan voeg je om en om in: ritsen.",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "laneEnds": "links",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.45,
+                "toLane": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "verantwoord_en_milieu-4-1",
+          "type": "janee",
+          "prompt": "Moeten passagiers op de achterbank hun gordel dragen als die er is?",
+          "answer": true,
+          "explanation": "Alle inzittenden moeten de beschikbare gordel gebruiken. Een passagier zonder gordel wordt bij een botsing naar voren geslingerd en kan ook anderen zwaar verwonden.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-2",
+          "type": "getal",
+          "prompt": "Een kind van 8 jaar rijdt met je mee. Vanaf welke lengte hoeft het niet meer in een kinderzitje?",
+          "answer": 1.35,
+          "unit": "m",
+          "explanation": "Kinderen die kleiner zijn dan 1,35 meter hebben een passend zitje of een verhoger nodig. Het gaat om de lengte, niet om de leeftijd: bij een klein kind loopt een gewone gordel langs de hals.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-3",
+          "type": "janee",
+          "prompt": "Mag een babyzitje dat naar achteren is gericht op de voorstoel als de airbag daar is ingeschakeld?",
+          "answer": false,
+          "explanation": "Een airbag komt met grote kracht naar buiten en raakt dan de rug van het zitje. Dat kan dodelijk zijn. Schakel de airbag uit of zet het zitje achterin.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-4",
+          "type": "keuze",
+          "prompt": "Op de achterbank zitten drie gordels. Hoeveel passagiers mag je daar hoogstens vervoeren?",
+          "options": [
+            "Vier, als er een klein kind op schoot zit",
+            "Drie passagiers",
+            "Zoveel als er naast elkaar passen"
+          ],
+          "answer": 1,
+          "explanation": "Je mag niet meer passagiers vervoeren dan er gordels zijn. Een kind op schoot kun je bij een botsing niet vasthouden, hoe sterk je ook bent.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-5",
+          "type": "keuze",
+          "prompt": "Een kind van 10 jaar rijdt met je mee en doet de gordel af. Wie moet ervoor zorgen dat het kind goed vastzit?",
+          "options": [
+            "Het kind zelf",
+            "De oudste passagier",
+            "De ouders van het kind",
+            "Jij als bestuurder"
+          ],
+          "answer": 3,
+          "explanation": "Je mag passagiers jonger dan 12 jaar niet onbeveiligd vervoeren. Stop dus op een veilige plek en zorg dat de gordel weer vastzit.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-6",
+          "type": "keuze",
+          "prompt": "Je hebt een zware koffer. Waar leg je die het veiligst?",
+          "options": [
+            "Op de hoedenplank, achter de hoofdsteunen",
+            "Op de achterbank, naast een passagier",
+            "Laag in de kofferbak, tegen de achterbank",
+            "Boven op de andere bagage, bij de achterklep"
+          ],
+          "answer": 2,
+          "explanation": "Bij hard remmen vliegen losse spullen naar voren. Laag en tegen de rugleuning kan de koffer niet op snelheid komen en blijft je auto stabieler.",
+          "source": "ANWB, Auto inpakken voor vakantie"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-7",
+          "type": "meerdere",
+          "prompt": "Wat is sociaal rijgedrag?",
+          "options": [
+            "Invoegend verkeer de ruimte geven",
+            "Bij voetgangers langzaam door een plas rijden",
+            "Je grote licht gebruiken om een trage auto weg te krijgen",
+            "Een oudere voetganger rustig laten oversteken",
+            "Vlak achter een lesauto rijden zodat die doorrijdt"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Sociaal rijden is ruimte en tijd geven aan anderen. Druk zetten met je lichten of vlak achter iemand rijden is gevaarlijk en maakt mensen onzeker.",
+          "source": "WVW art. 5; CBR theorie-examenplan auto"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-8",
+          "type": "janee",
+          "prompt": "Een knijper maakt je gordel losser, omdat je die te strak vindt zitten. Bescherm je jezelf dan minder goed?",
+          "answer": true,
+          "explanation": "Een gordel moet strak langs je lichaam lopen, vooral over je heupen. Met speling schiet je eerst naar voren. Je mag een gordel niet zo gebruiken dat hij minder beschermt.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-9",
+          "type": "keuze",
+          "prompt": "De linkerrijstrook houdt op en auto A moet invoegen. Het is druk. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "laneEnds": "links",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.45,
+                "toLane": 1
+              }
+            ]
+          },
+          "options": [
+            "Dichter op je voorligger gaan rijden",
+            "Naar de linkerrijstrook gaan om A tegen te houden",
+            "A de ruimte geven om vóór jou in te voegen"
+          ],
+          "answer": 2,
+          "explanation": "Bij ritsen voegen auto's om en om in. Geef je geen ruimte, dan moet A remmen en stokt het verkeer. Tegenhouden is gevaarlijk en hinderlijk.",
+          "source": "ANWB, Invoegen"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-10",
+          "type": "keuze",
+          "prompt": "Een vriend van 16 jaar en 1,60 meter lang rijdt met je mee. Wat is verplicht?",
+          "options": [
+            "Je vriend zit op een zitverhoger",
+            "Je vriend gebruikt de gewone autogordel",
+            "Je vriend zit op de achterbank"
+          ],
+          "answer": 1,
+          "explanation": "Boven de 1,35 meter is een kinderzitje of verhoger niet meer verplicht. Je vriend mag voorin of achterin zitten, als de gordel maar om is.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "verantwoord_en_milieu-4-11",
+          "type": "keuze",
+          "prompt": "Je hebt een bestelbus met twee stoelen. Een derde persoon wil achterin tussen de spullen zitten. Mag dat?",
+          "options": [
+            "Ja, als het maar een kort stukje is",
+            "Nee, in de laadruimte mag niemand meerijden",
+            "Ja, als diegene op de grond zit"
+          ],
+          "answer": 1,
+          "explanation": "Achterin zit geen gordel en kunnen spullen gaan schuiven. Bij een botsing kan dat dodelijk zijn. Ook in een aanhanger of caravan mag tijdens het rijden niemand zitten.",
+          "source": "RVV art. 61b"
+        }
+      ]
+    }
+  ]
+}

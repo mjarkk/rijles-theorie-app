@@ -1,0 +1,1635 @@
+{
+  "id": "veilig_rijden",
+  "title": "Veilig rijden en noodsituaties",
+  "subtitle": "Afstand, weer en noodgevallen",
+  "lessons": [
+    {
+      "id": "veilig_rijden-1",
+      "title": "Volgafstand en stopafstand",
+      "tips": [
+        {
+          "title": "Twee seconden",
+          "text": "Houd minstens twee seconden afstand tot je voorligger. Kies een vast punt, zoals een paaltje. Begin te tellen als je voorligger daar langskomt. Jij mag er pas na twee seconden zijn."
+        },
+        {
+          "title": "Hoeveel meter is dat?",
+          "text": "De helft van je snelheid plus 10%. Bij 100 km/u is dat 50 + 5 = 55 meter. Houd meer afstand bij regen, achter een vrachtwagen en als iemand dicht achter je rijdt."
+        },
+        {
+          "title": "Reactieafstand",
+          "text": "Tussen het zien van gevaar en het remmen zit ongeveer één seconde. In die tijd rijd je gewoon door. Vuistregel: je snelheid gedeeld door 10, keer 3. Bij 100 km/u is dat 30 meter. Ben je moe of afgeleid, dan wordt het meer."
+        },
+        {
+          "title": "Remweg en stopafstand",
+          "text": "De remweg is de afstand die je rijdt terwijl je remt. Rijd je twee keer zo hard, dan wordt de remweg vier keer zo lang. Op een natte weg is hij ook langer. Stopafstand = reactieafstand + remweg."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-1-1",
+          "type": "keuze",
+          "prompt": "Wat is je stopafstand?",
+          "options": [
+            "Alleen de remweg",
+            "De afstand tot je voorligger",
+            "De reactieafstand plus de remweg",
+            "De remweg min de reactieafstand"
+          ],
+          "answer": 2,
+          "explanation": "Tijdens je reactietijd rijd je nog met volle snelheid door. Pas daarna begint de remweg. Samen vormen ze de stopafstand.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-2",
+          "type": "keuze",
+          "prompt": "Hoe controleer je of je twee seconden afstand houdt?",
+          "options": [
+            "Je schat of er precies twee auto's tussen jullie passen",
+            "Je telt bij een paaltje de tijd tussen je voorligger en jou",
+            "Je houdt bij elke snelheid ongeveer 20 meter ruimte"
+          ],
+          "answer": 1,
+          "explanation": "Kies een vast punt, zoals een lantaarnpaal. Kom jij daar pas twee seconden na je voorligger langs, dan is je afstand goed. Een vast aantal meters klopt niet: rijd je harder, dan heb je meer ruimte nodig.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-3",
+          "type": "keuze",
+          "prompt": "Je rijdt 80 km/u op een droge weg. Hoeveel afstand houd je minstens?",
+          "options": [
+            "80 meter",
+            "44 meter",
+            "20 meter"
+          ],
+          "answer": 1,
+          "explanation": "Neem de helft van je snelheid plus 10%: 40 + 4 = 44 meter. Dat is twee seconden. Met 20 meter heb je nog geen seconde. Bij regen of slecht zicht houd je meer afstand.",
+          "source": "ANWB, Afstand houden"
+        },
+        {
+          "id": "veilig_rijden-1-4",
+          "type": "janee",
+          "prompt": "Het regent en de weg is nat. Is twee seconden volgafstand dan ruim genoeg?",
+          "answer": false,
+          "explanation": "Op een nat wegdek hebben je banden minder grip en wordt je remweg langer. Twee seconden is het minimum bij goede omstandigheden. Vergroot je afstand dus.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-5",
+          "type": "getal",
+          "prompt": "Je rijdt 50 km/u en een kind loopt de weg op. Hoeveel meter is je reactieafstand volgens de vuistregel?",
+          "answer": 15,
+          "unit": "m",
+          "explanation": "Deel je snelheid door 10 en doe dat keer 3: 5 × 3 = 15 meter. In die seconde remt je auto nog niet. Ben je moe of afgeleid, dan wordt het meer.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-6",
+          "type": "keuze",
+          "prompt": "Je rijdt 100 in plaats van 50 km/u. Wat gebeurt er met je remweg?",
+          "options": [
+            "Die wordt ongeveer vier keer zo lang",
+            "Die wordt ongeveer twee keer zo lang",
+            "Die wordt ongeveer drie keer zo lang"
+          ],
+          "answer": 0,
+          "explanation": "Twee keer zo hard betekent een remweg die 2 × 2 = vier keer zo lang is. Alleen je reactieafstand wordt twee keer zo lang. Daarom loopt je stopafstand zo snel op.",
+          "source": "ANWB, Rijden bij gladheid"
+        },
+        {
+          "id": "veilig_rijden-1-7",
+          "type": "meerdere",
+          "prompt": "Waardoor wordt je reactietijd langer?",
+          "options": [
+            "Vermoeidheid",
+            "Alcohol",
+            "Een nat wegdek",
+            "Een ruzie in de auto",
+            "Een appje lezen"
+          ],
+          "answers": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "explanation": "Ben je moe, afgeleid of heb je gedronken, dan duurt het langer voordat je reageert. Een nat wegdek maakt je remweg langer, maar verandert niets aan je reactietijd.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-8",
+          "type": "volgorde",
+          "prompt": "Een kind rent de weg op. Zet in de goede volgorde wat er gebeurt.",
+          "items": [
+            "Je ziet het kind",
+            "Je beslist dat je moet remmen",
+            "Je voet gaat naar het rempedaal",
+            "De remmen beginnen te werken",
+            "De auto staat stil"
+          ],
+          "explanation": "Zien, beslissen en je voet verplaatsen horen bij de reactietijd. De auto remt dan nog niet. Pas als de remmen werken, begint de remweg.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-9",
+          "type": "janee",
+          "prompt": "Auto B rijdt veel te dicht achter je. Is het verstandig om je afstand tot auto A groter te maken?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.37
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.92
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.06
+              }
+            ]
+          },
+          "answer": true,
+          "explanation": "Met meer ruimte voor je hoef je minder hard te remmen als A afremt. Zo krijgt B ook meer tijd om te reageren. Zelf harder gaan rijden lost het gevaar niet op.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-1-10",
+          "type": "keuze",
+          "prompt": "Je rijdt 80 km/u op een droge weg. Je reactieafstand is 24 meter en je remweg bij een noodstop 32 meter. Op 50 meter valt een boom op de weg. Sta je op tijd stil?",
+          "options": [
+            "Ja, je hebt 32 meter nodig",
+            "Ja, je hebt precies 50 meter nodig",
+            "Nee, je hebt 56 meter nodig",
+            "Nee, je hebt 80 meter nodig"
+          ],
+          "answer": 2,
+          "explanation": "Je stopafstand is 24 + 32 = 56 meter, dus 6 meter te veel. Tijdens je reactietijd rijd je nog 24 meter door zonder te remmen. Reken dus nooit alleen met je remweg.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-2",
+      "title": "Weer, zicht en licht",
+      "tips": [
+        {
+          "title": "Licht bij slecht zicht",
+          "text": "Zie je overdag weinig door mist, sneeuw of regen? Dan is dimlicht verplicht. Mistlicht aan de voorkant mag ook, en dan mag je dimlicht uit. Het mistachterlicht mag alleen bij mist of sneeuw, als je minder dan 50 meter ver kijkt. Bij regen mag het dus niet."
+        },
+        {
+          "title": "Zie je minder, rijd dan langzamer",
+          "text": "Je moet kunnen stoppen binnen het stuk weg dat je ziet. Bij lage zon helpt dimlicht: anderen zien je dan eerder. Word je verblind, kijk dan langs de lampen naar de rechterkant van je rijstrook."
+        },
+        {
+          "title": "Aquaplaning",
+          "text": "Bij veel water op de weg kunnen je banden gaan drijven. Dat gebeurt vooral bij hoge snelheid, weinig profiel en in sporen vol water. Laat het gas rustig los, houd het stuur recht en rem niet. In een handgeschakelde auto trap je ook de koppeling in."
+        },
+        {
+          "title": "Glad of harde wind",
+          "text": "Is het glad, halveer dan je snelheid en verdubbel je afstand. Rijd weg met weinig gas; de tweede versnelling kan helpen. Waait het hard van opzij, houd je stuur dan met twee handen vast. Naast een vrachtwagen rijd je uit de wind, maar daarna vang je ineens de volle wind."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-2-1",
+          "type": "keuze",
+          "prompt": "Overdag regent het zo hard dat je weinig ziet. Welk licht moet je minstens voeren?",
+          "options": [
+            "Dagrijlicht",
+            "Dimlicht",
+            "Stadslicht",
+            "Geen licht, het is dag"
+          ],
+          "answer": 1,
+          "explanation": "Als het zicht ernstig wordt belemmerd, is dimlicht ook overdag verplicht. Dagrijlicht is niet genoeg: je achterlichten kunnen dan uit blijven.",
+          "source": "RVV art. 32"
+        },
+        {
+          "id": "veilig_rijden-2-11",
+          "type": "keuze",
+          "prompt": "De zon staat laag achter je. Waarom is je dimlicht nu extra belangrijk?",
+          "options": [
+            "Je dashboard is dan beter te lezen",
+            "Je ziet de weg voor je dan beter",
+            "Tegenliggers kijken tegen de zon in"
+          ],
+          "answer": 2,
+          "explanation": "Wie tegen de zon in kijkt, ziet jou pas laat. Met dimlicht val je eerder op. Zelf zie je de weg met de zon in je rug juist goed.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-2-3",
+          "type": "keuze",
+          "prompt": "Wat is aquaplaning?",
+          "options": [
+            "Je remmen worden nat en werken minder",
+            "Je motor slaat af door opspattend water",
+            "Je banden drijven op een laagje water"
+          ],
+          "answer": 2,
+          "explanation": "De band kan het water niet meer wegpersen en verliest het contact met de weg. Je kunt dan nauwelijks sturen of remmen. Natte remmen zijn een ander probleem.",
+          "source": "ANWB, Aquaplaning"
+        },
+        {
+          "id": "veilig_rijden-2-4",
+          "type": "janee",
+          "prompt": "Door zware regen zie je nog maar 40 meter. Mag je mistachterlicht aan?",
+          "answer": false,
+          "explanation": "Mistachterlicht mag alleen bij mist of sneeuwval. Regen valt daar niet onder, ook niet als je zicht minder dan 50 meter is. Aan de voorkant mag je bij zulke regen wel mistlicht voeren.",
+          "source": "RVV art. 34"
+        },
+        {
+          "id": "veilig_rijden-2-5",
+          "type": "keuze",
+          "prompt": "Je voelt dat je auto door aquaplaning gaat drijven. Wat doe je?",
+          "options": [
+            "Gas rustig loslaten en het stuur recht houden",
+            "Krachtig remmen tot je weer grip hebt",
+            "Naar een droger stuk weg sturen",
+            "Gas geven om sneller uit het water te zijn"
+          ],
+          "answer": 0,
+          "explanation": "Als je snelheid daalt, krijgen de banden weer contact met de weg. Remmen of sturen heeft tijdens het drijven weinig effect. Bij het terugkeren van de grip kun je er juist door slippen.",
+          "source": "ANWB, Aquaplaning"
+        },
+        {
+          "id": "veilig_rijden-2-6",
+          "type": "meerdere",
+          "prompt": "Wat vergroot de kans op aquaplaning?",
+          "options": [
+            "Hoge snelheid",
+            "Banden met weinig profiel",
+            "Een lagere snelheid",
+            "Rijden door sporen vol water",
+            "Een grotere volgafstand"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Bij hoge snelheid en weinig profiel kan de band het water niet snel genoeg afvoeren. In sporen in het wegdek blijft extra veel water staan.",
+          "source": "ANWB, Aquaplaning"
+        },
+        {
+          "id": "veilig_rijden-2-7",
+          "type": "keuze",
+          "prompt": "Er staat harde wind van rechts. Wat merk je zodra je vrachtwagen V voorbij bent?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.4
+              },
+              {
+                "id": "V",
+                "kind": "vrachtwagen",
+                "lane": 1,
+                "pos": 0.65
+              }
+            ],
+            "shoulder": true
+          },
+          "options": [
+            "De wind duwt je plotseling naar rechts",
+            "Je merkt niets van de wind",
+            "De wind duwt je plotseling naar links"
+          ],
+          "answer": 2,
+          "explanation": "Naast V rijd je uit de wind. Ben je erlangs, dan vang je de zijwind ineens vol op en duwt die je naar links. Houd het stuur met beide handen vast.",
+          "source": "VVN, Waarschuwing voor zijwind"
+        },
+        {
+          "id": "veilig_rijden-2-8",
+          "type": "janee",
+          "prompt": "Bij dichte mist overdag heb je mistlicht aan de voorkant aan. Mag je dimlicht dan uit blijven?",
+          "answer": true,
+          "explanation": "Bij mist, sneeuwval of regen die het zicht ernstig belemmert, mag je mistlicht voeren in plaats van dimlicht. Je achterlicht moet wel branden.",
+          "source": "RVV art. 34"
+        },
+        {
+          "id": "veilig_rijden-2-9",
+          "type": "keuze",
+          "prompt": "De weg is glad door sneeuw. Hoe rijd je met een handgeschakelde auto het best weg?",
+          "options": [
+            "In de tweede versnelling met weinig gas",
+            "In de eerste versnelling met veel gas",
+            "In de eerste versnelling, koppeling snel op laten komen"
+          ],
+          "answer": 0,
+          "explanation": "In een hogere versnelling komt er minder trekkracht op de wielen. Daardoor spinnen ze minder snel door. Veel gas of een snel opkomende koppeling geeft juist wielspin.",
+          "source": "ANWB, Rijden bij gladheid"
+        },
+        {
+          "id": "veilig_rijden-2-10",
+          "type": "keuze",
+          "prompt": "Door mist kun je de weg nog 60 meter overzien. Hoe kies je je snelheid?",
+          "options": [
+            "Zo dat je de achterlichten vóór je kunt blijven volgen",
+            "Zo dat je binnen die 60 meter kunt stilstaan",
+            "De maximumsnelheid, als je mistlicht maar aan is"
+          ],
+          "answer": 1,
+          "explanation": "Je moet kunnen stoppen binnen de afstand die je kunt overzien en die vrij is. Achterlichten volgen verleidt je om te hard en te dicht op je voorligger te rijden.",
+          "source": "RVV art. 19"
+        },
+        {
+          "id": "veilig_rijden-2-12",
+          "type": "keuze",
+          "prompt": "Het is donker en een tegenligger verblindt je met felle lampen. Waar kijk je naar?",
+          "options": [
+            "Naar de rechterkant van je eigen rijstrook",
+            "Recht in de lampen, dan wennen je ogen eraan",
+            "Naar je dashboard, tot de auto voorbij is"
+          ],
+          "answer": 0,
+          "explanation": "Kijk langs de lichten, naar de kant van de weg waar jij rijdt. Zo houd je je plek op de weg. Kijk je in de lampen, dan zie je daarna een paar seconden bijna niets.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-3",
+      "title": "Bochten, slippen en noodstop",
+      "tips": [
+        {
+          "title": "Bochten",
+          "text": "Rem vóór de bocht, terwijl je auto nog rechtuit rijdt. Remmen en sturen vragen allebei grip van je banden. Ga je te hard, dan schuift je auto naar de buitenkant van de bocht."
+        },
+        {
+          "title": "Noodstop met ABS",
+          "text": "Trap het rempedaal hard in en blijf trappen. Het pedaal kan trillen, dat hoort zo. De wielen blijven draaien, dus je kunt blijven sturen. Op losse sneeuw of grind kan je remweg wel langer zijn."
+        },
+        {
+          "title": "Slippen",
+          "text": "Je slipt als je te hard rijdt, of te plotseling stuurt, remt of gas geeft. Kijk en stuur naar de plek waar je heen wilt. Je stuurt vanzelf naar waar je kijkt."
+        },
+        {
+          "title": "Klapband",
+          "text": "De auto trekt ineens naar één kant. Houd het stuur stevig vast, laat het gas los en rem niet hard. Ga rustig naar de vluchtstrook en stop zo ver mogelijk naar rechts."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-3-1",
+          "type": "keuze",
+          "prompt": "Je nadert een scherpe bocht. Wanneer verlaag je je snelheid?",
+          "options": [
+            "Halverwege de bocht",
+            "Vóór de bocht",
+            "Zodra je de auto voelt schuiven"
+          ],
+          "answer": 1,
+          "explanation": "Remmen en sturen vragen allebei grip van je banden. Rem je pas in de bocht, dan kunnen de banden te weinig grip overhouden om te sturen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-3-2",
+          "type": "janee",
+          "prompt": "Kun je met ABS tijdens een noodstop blijven sturen?",
+          "answer": true,
+          "explanation": "ABS voorkomt dat de wielen blokkeren. Een draaiend wiel kan sturen, een geblokkeerd wiel glijdt rechtdoor. Zo kun je nog om een obstakel heen.",
+          "source": "ANWB, ABS"
+        },
+        {
+          "id": "veilig_rijden-3-3",
+          "type": "keuze",
+          "prompt": "Hoe maak je een noodstop in een auto met ABS?",
+          "options": [
+            "Hard op het rempedaal trappen en blijven trappen",
+            "Het rempedaal snel achter elkaar intrappen en loslaten",
+            "Rustig remmen en steeds iets harder trappen"
+          ],
+          "answer": 0,
+          "explanation": "ABS regelt de remdruk zelf en werkt alleen goed als je hard blijft trappen. Pompend remmen maakt je remweg langer.",
+          "source": "ANWB, ABS"
+        },
+        {
+          "id": "veilig_rijden-3-4",
+          "type": "meerdere",
+          "prompt": "Waardoor kan je auto gaan slippen?",
+          "options": [
+            "Te hard een bocht in rijden",
+            "Abrupt sturen",
+            "Met een constante lage snelheid rijden",
+            "Te veel gas geven op een gladde weg",
+            "Op tijd gas loslaten voor een bocht"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Slippen begint als je meer grip vraagt dan de banden hebben. Dat gebeurt door plotseling of te hard sturen, remmen of gas geven.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-3-5",
+          "type": "janee",
+          "prompt": "Tijdens een noodstop trilt het rempedaal van je auto met ABS. Is dat normaal?",
+          "answer": true,
+          "explanation": "Je voelt dat het ABS de remdruk snel verlaagt en verhoogt. Schrik niet en haal je voet niet van het pedaal, want dan rem je minder.",
+          "source": "ANWB, ABS"
+        },
+        {
+          "id": "veilig_rijden-3-11",
+          "type": "keuze",
+          "prompt": "Je remt hard in een oude auto zonder ABS. De wielen blokkeren. Wat gebeurt er als je nu stuurt?",
+          "options": [
+            "De auto volgt je stuur sneller dan normaal",
+            "De auto glijdt toch rechtdoor",
+            "De auto komt daardoor eerder tot stilstand"
+          ],
+          "answer": 1,
+          "explanation": "Een wiel dat niet draait, kan de auto niet sturen. Laat de rem even iets los tot de wielen weer draaien. Met ABS gebeurt dat vanzelf.",
+          "source": "ANWB, ABS"
+        },
+        {
+          "id": "veilig_rijden-3-7",
+          "type": "keuze",
+          "prompt": "Je auto begint te slippen. Waar kijk je naar?",
+          "options": [
+            "Naar de plek waar je heen wilt",
+            "Naar het obstakel dat je wilt missen",
+            "Naar de auto vlak voor je"
+          ],
+          "answer": 0,
+          "explanation": "Je stuurt vanzelf naar waar je kijkt. Kijk je naar de boom langs de weg, dan is de kans groter dat je die raakt.",
+          "source": "ANWB, Aquaplaning"
+        },
+        {
+          "id": "veilig_rijden-3-8",
+          "type": "volgorde",
+          "prompt": "Je hebt op de autosnelweg een klapband. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Stuur vasthouden en gas loslaten",
+            "Rustig naar de vluchtstrook sturen",
+            "Stoppen, zo ver mogelijk naar rechts",
+            "Aan de rechterkant uitstappen",
+            "Achter de vangrail hulp bellen"
+          ],
+          "explanation": "Eerst houd je de auto onder controle. Rem je hard of stuur je wild, dan kun je de macht over het stuur verliezen. Bellen doe je pas als iedereen achter de vangrail staat.",
+          "source": "ANWB, Klapband"
+        },
+        {
+          "id": "veilig_rijden-3-9",
+          "type": "janee",
+          "prompt": "Is je remweg met ABS op elk soort wegdek korter dan zonder ABS?",
+          "answer": false,
+          "explanation": "Op losse sneeuw of grind kan de remweg met ABS juist langer zijn. Het grootste voordeel van ABS is dat je kunt blijven sturen. Reken dus niet op een kortere remweg.",
+          "source": "Instructieboek auto, ABS"
+        },
+        {
+          "id": "veilig_rijden-3-10",
+          "type": "keuze",
+          "prompt": "Je rijdt te hard een gladde bocht naar links in en de banden verliezen grip. Waar gaat de auto heen?",
+          "options": [
+            "Naar links, richting de andere weghelft",
+            "Hij blijft vanzelf de bocht volgen",
+            "Naar rechts, richting de berm"
+          ],
+          "answer": 2,
+          "explanation": "Zonder grip wil de auto rechtdoor. In een bocht naar links kom je dan aan de buitenkant uit, dus rechts. In een bocht naar rechts kom je juist op de weghelft van tegenliggers.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-4",
+      "title": "Gevaar herkennen",
+      "tips": [
+        {
+          "title": "Kijk vooruit",
+          "text": "Vraag je steeds af: wat kan hier gebeuren? Kijken, voorspellen, beslissen en dan pas doen. Wie vroeg kijkt, hoeft minder vaak hard te remmen."
+        },
+        {
+          "title": "Verborgen gevaar",
+          "text": "Let op plekken waar je iemand niet kunt zien: achter een bus, tussen geparkeerde auto's, bij uitritten en in je dode hoek. Slaat er een fietser of brommer naast je niet mee af? Kijk over je schouder.",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.12,
+                "to": "w"
+              },
+              {
+                "id": "B",
+                "kind": "bus",
+                "lane": 0,
+                "pos": 0.72,
+                "stil": true
+              }
+            ]
+          }
+        },
+        {
+          "title": "Voorrang is geen garantie",
+          "text": "Ook als jij voor mag, kan een ander zich vergissen. Zie je dat iemand twijfelt of te hard rijdt, laat dan je gas los en houd je klaar om te remmen. Geef de ander de ruimte, ook als die een fout maakt."
+        },
+        {
+          "title": "Zwaailicht en sirene",
+          "text": "Een ambulance, politieauto of brandweerauto met blauw zwaailicht én sirene laat je altijd voorgaan. Dat geldt ook als jouw licht groen is."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-4-1",
+          "type": "keuze",
+          "prompt": "Bus B staat stil bij een halte. Er zijn geen tegenliggers en je wilt de bus voorbijrijden. Wat is het grootste gevaar?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.2,
+                "to": "w"
+              },
+              {
+                "id": "B",
+                "kind": "bus",
+                "lane": 0,
+                "pos": 0.68,
+                "stil": true
+              }
+            ]
+          },
+          "options": [
+            "De bus rijdt achteruit",
+            "Een passagier steekt vlak vóór de bus over",
+            "Een passagier stapt achter de bus de stoep op"
+          ],
+          "answer": 1,
+          "explanation": "Uitgestapte passagiers steken soms vlak voor de bus over. De bus staat dan tussen jullie in: jij ziet hen niet en zij zien jou niet. Rijd langzaam en houd opzij afstand.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-2",
+          "type": "hotspot",
+          "prompt": "Je rijdt rechtdoor. Welke bestuurder gaat jouw pad kruisen en moet je dus extra in de gaten houden?",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "n",
+                "to": "o"
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "from": "w",
+                "to": "z"
+              }
+            ]
+          },
+          "answer": "A",
+          "explanation": "A slaat linksaf en rijdt dan voor je langs. Hij moet jou voor laten gaan, maar kan je over het hoofd zien. B slaat rechtsaf en komt niet op jouw pad.",
+          "source": "RVV art. 18"
+        },
+        {
+          "id": "veilig_rijden-4-3",
+          "type": "janee",
+          "prompt": "De weg is te smal om naast elkaar te rijden met fietser F én tegenligger T. Blijf je achter F tot T voorbij is?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.15
+              },
+              {
+                "id": "F",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.5
+              },
+              {
+                "id": "T",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.82,
+                "oncoming": true
+              }
+            ]
+          },
+          "answer": true,
+          "explanation": "Inhalen kan pas als er genoeg ruimte is. Haal je nu in, dan kom je te dicht langs F of te dicht bij T. Even wachten kost maar een paar seconden.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-4",
+          "type": "volgorde",
+          "prompt": "Je rijdt door een woonstraat. Zet in de goede volgorde hoe je op gevaar reageert.",
+          "items": [
+            "Je ziet een bal de weg op rollen",
+            "Je bedenkt dat er een kind achteraan kan komen",
+            "Je besluit om te stoppen",
+            "Je trapt het rempedaal in"
+          ],
+          "explanation": "Eerst neem je waar, dan voorspel je wat er kan gebeuren. Daarna beslis je en handel je. Wacht je tot je het kind ziet, dan ben je vaak te laat.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-5",
+          "type": "meerdere",
+          "prompt": "Je rijdt langs een rij geparkeerde auto's. Welke signalen waarschuwen je dat er iets kan gebeuren?",
+          "options": [
+            "Voeten onder een geparkeerde bestelbus door",
+            "Achteruitrijlichten die gaan branden",
+            "Een autoportier dat op een kier staat",
+            "Een auto met een beschermhoes",
+            "Een vol fietsenrek op de stoep"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Voeten verraden iemand die kan oversteken. Achteruitrijlichten en een portier op een kier wijzen op iemand in een auto. Die kan wegrijden of uitstappen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-6",
+          "type": "hotspot",
+          "prompt": "Je rijdt op de linkerrijstrook. Auto A nadert vrachtwagen V met een veel hogere snelheid. Wie kan het eerst jouw rijstrook op komen?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.25
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.44
+              },
+              {
+                "id": "V",
+                "kind": "vrachtwagen",
+                "lane": 1,
+                "pos": 0.9
+              },
+              {
+                "id": "C",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.08
+              }
+            ],
+            "shoulder": true
+          },
+          "answer": "A",
+          "explanation": "A moet remmen of naar links om V voorbij te gaan. De kans is groot dat A naar jouw rijstrook komt. V is zelf het langzame voertuig en C komt pas na A bij V aan.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-7",
+          "type": "hotspot",
+          "prompt": "Je wilt rechtsaf slaan. Welke weggebruiker zie je het makkelijkst over het hoofd in je dode hoek?",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "o"
+              },
+              {
+                "id": "F",
+                "kind": "fiets",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "n",
+                "to": "z"
+              }
+            ]
+          },
+          "answer": "F",
+          "explanation": "F rijdt rechts naast je en wil rechtdoor. Je spiegels laten die plek niet goed zien, dus kijk over je rechterschouder. A komt je tegemoet en zie je door de voorruit.",
+          "source": "RVV art. 18"
+        },
+        {
+          "id": "veilig_rijden-4-8",
+          "type": "keuze",
+          "prompt": "Vlak voor een afrit gaat auto A nog naar jouw rijstrook. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "shoulder": true,
+            "exit": true,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.52,
+                "toLane": 1
+              }
+            ]
+          },
+          "options": [
+            "Gas geven om het gat te sluiten",
+            "Gas loslaten en A de ruimte geven",
+            "Uitwijken naar de vluchtstrook"
+          ],
+          "answer": 1,
+          "explanation": "A maakt een fout, maar als jij gas loslaat, ontstaat er weer ruimte. Het gat sluiten kan een botsing geven. De vluchtstrook is alleen voor noodgevallen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-4-9",
+          "type": "janee",
+          "prompt": "Je licht is groen, maar ambulance Z nadert van links met blauw zwaailicht en sirene. Mag je doorrijden omdat je groen hebt?",
+          "scene": {
+            "type": "kruising",
+            "lights": [
+              {
+                "arm": "z",
+                "color": "groen"
+              },
+              {
+                "arm": "n",
+                "color": "groen"
+              },
+              {
+                "arm": "o",
+                "color": "rood"
+              },
+              {
+                "arm": "w",
+                "color": "rood"
+              }
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "Z",
+                "kind": "ambulance",
+                "from": "w",
+                "to": "o"
+              }
+            ]
+          },
+          "answer": false,
+          "explanation": "Een voorrangsvoertuig moet je altijd voor laten gaan, ook als jij groen licht hebt. De ambulance kan door rood rijden.",
+          "source": "RVV art. 50"
+        },
+        {
+          "id": "veilig_rijden-4-10",
+          "type": "keuze",
+          "prompt": "Je rijdt op een voorrangsweg. Auto A nadert de haaientanden met hoge snelheid en remt niet zichtbaar af. Wat doe je?",
+          "scene": {
+            "type": "kruising",
+            "signs": [
+              {
+                "arm": "z",
+                "code": "B1"
+              },
+              {
+                "arm": "n",
+                "code": "B1"
+              },
+              {
+                "arm": "o",
+                "code": "B6"
+              },
+              {
+                "arm": "w",
+                "code": "B6"
+              }
+            ],
+            "markings": [
+              {
+                "arm": "o",
+                "kind": "haaientanden"
+              },
+              {
+                "arm": "w",
+                "kind": "haaientanden"
+              }
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "w",
+                "to": "o"
+              }
+            ]
+          },
+          "options": [
+            "Met dezelfde snelheid doorrijden",
+            "Harder rijden om vóór A langs te zijn",
+            "Gas loslaten en klaar zijn om te remmen"
+          ],
+          "answer": 2,
+          "explanation": "A moet jou voorrang verlenen, maar lijkt dat niet te gaan doen. Voorrang hebben beschermt je niet tegen een botsing. Versnellen maakt de klap juist harder.",
+          "source": "RVV art. 19; algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-6",
+      "title": "Wat gebeurt er zo meteen?",
+      "tips": [
+        {
+          "title": "Voorspellen",
+          "text": "Op het examen zie je soms een kort filmpje dat stopt. Jij zegt wat er daarna kan gebeuren. Let steeds op twee dingen: wie kan jou niet zien, en wie moet straks van plek veranderen?"
+        },
+        {
+          "title": "Kleine signalen",
+          "text": "Een fietser die omkijkt, remlichten verder weg, iemand met een telefoon, een bestuurder die de andere kant op kijkt. Zulke signalen zie je eerder dan het gevaar zelf. Laat dan al gas los."
+        },
+        {
+          "title": "Wat je niet ziet",
+          "text": "Achter een bus of vrachtwagen kan iemand rijden of lopen. Tussen geparkeerde auto's kan een kind staan. Zie je het niet, reken er dan op dat er iemand is.",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "w"
+              },
+              {
+                "id": "B",
+                "kind": "bus",
+                "from": "n",
+                "to": "o",
+                "stil": true
+              },
+              {
+                "id": "M",
+                "kind": "motor",
+                "from": "n",
+                "to": "z",
+                "stil": true
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ruimte die kleiner wordt",
+          "text": "Houdt een rijstrook op, dan komt het verkeer daarvan naar jou toe. Een lange vrachtwagen gaat voor een bocht naar rechts vaak eerst iets naar links. Is een licht al lang groen, reken dan op geel."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-6-1",
+          "type": "keuze",
+          "prompt": "Auto B, verder weg, heeft hard geremd en staat stil. Auto A rijdt tussen jullie in. Wat gebeurt er zo meteen?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "shoulder": true,
+            "play": 0.4,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.05
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.5
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.88,
+                "stil": true
+              }
+            ]
+          },
+          "options": [
+            "A gaat harder rijden, dus je krijgt meer ruimte",
+            "A rijdt gewoon door, dus er verandert niets voor jou",
+            "A remt ook, dus de ruimte voor jou wordt kleiner"
+          ],
+          "answer": 2,
+          "explanation": "Kijk verder dan de auto vlak voor je. Zie je B remmen, laat dan al gas los. Wacht je op de remlichten van A, dan moet je veel harder remmen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-6-2",
+          "type": "keuze",
+          "prompt": "Fietser F kijkt over een schouder. Verderop staat bestelbus P stil op de rijbaan. Wat gebeurt er zo meteen?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "play": 0.35,
+            "centerLine": "onderbroken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.05
+              },
+              {
+                "id": "F",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.42
+              },
+              {
+                "id": "P",
+                "kind": "bestelbus",
+                "lane": 0,
+                "pos": 0.9,
+                "stil": true
+              }
+            ]
+          },
+          "options": [
+            "F stopt en wacht tot P wegrijdt",
+            "F gaat naar links, om P heen",
+            "F gaat rechts langs P, over de stoep"
+          ],
+          "answer": 1,
+          "explanation": "Omkijken is een teken dat iemand van plek wil veranderen. F kan niet door P heen en gaat dus naar links, voor jou langs. Blijf erachter en haal niet in.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "veilig_rijden-6-3",
+          "type": "keuze",
+          "prompt": "Het schemert. Tussen twee geparkeerde auto's zie je een klein hoofd net boven de motorkap. Wat verwacht je?",
+          "options": [
+            "Een kind kan zo de weg op stappen",
+            "Iemand stapt zo in de auto en rijdt weg",
+            "Het kind heeft jou gezien en blijft staan"
+          ],
+          "answer": 0,
+          "explanation": "Kinderen schatten snelheid slecht in en vergeten soms te kijken. In de schemering vallen ze ook nog slecht op. Rem af en houd je klaar om te stoppen.",
+          "source": "CBR theorie-examenplan auto"
+        },
+        {
+          "id": "veilig_rijden-6-4",
+          "type": "keuze",
+          "prompt": "Bus B rijdt rechtdoor. Auto A rijdt achter B en wil linksaf. Vanuit A kunnen ze jou niet zien. Wat is zo meteen het grootste gevaar?",
+          "scene": {
+            "type": "kruising",
+            "play": 0.25,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "B",
+                "kind": "bus",
+                "from": "n",
+                "to": "z"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "n",
+                "to": "o"
+              }
+            ]
+          },
+          "options": [
+            "B stopt op het kruispunt om mensen uit te laten",
+            "A slaat achter de bus af en rijdt voor jou langs",
+            "A rijdt achteruit en botst op een ander"
+          ],
+          "answer": 1,
+          "explanation": "De bus staat tussen jullie in. Denkt de bestuurder van A dat de weg achter de bus vrij is, dan rijdt A zo jouw weg op. Laat je gas los tot je achter de bus kunt kijken.",
+          "source": "RVV art. 18; CBR theorie-examenplan auto"
+        },
+        {
+          "id": "veilig_rijden-6-5",
+          "type": "keuze",
+          "prompt": "Auto A rijdt een uitrit uit. De bestuurder kijkt alleen naar rechts. Jij komt van links. Waar houd je rekening mee?",
+          "scene": {
+            "type": "kruising",
+            "arms": [
+              "n",
+              "o",
+              "z"
+            ],
+            "driveways": [
+              "o"
+            ],
+            "play": 0.3,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "o",
+                "to": "n"
+              }
+            ]
+          },
+          "options": [
+            "A rijdt terug de uitrit in",
+            "A kan vlak voor jou de weg op rijden",
+            "A wacht, omdat jij voorgaat"
+          ],
+          "answer": 1,
+          "explanation": "A moet jou voor laten gaan, maar heeft je niet gezien. Reken er dus niet op dat A wacht. Laat gas los en zoek contact, of toeter kort als het echt gevaarlijk wordt.",
+          "source": "RVV art. 28 en 54"
+        },
+        {
+          "id": "veilig_rijden-6-6",
+          "type": "hotspot",
+          "prompt": "De rechterrijstrook houdt verderop op. Wie komt zo meteen naar jouw rijstrook?",
+          "scene": {
+            "type": "weg",
+            "lanes": 3,
+            "laneEnds": "rechts",
+            "play": 0.3,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.12
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.5
+              },
+              {
+                "id": "V",
+                "kind": "vrachtwagen",
+                "lane": 2,
+                "pos": 0.42
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.88
+              }
+            ]
+          },
+          "answer": "V",
+          "explanation": "V rijdt op de strook die ophoudt en moet dus naar links. Een vrachtwagen trekt langzaam op en heeft veel ruimte nodig. Laat gas los, zodat V voor je kan invoegen.",
+          "source": "ANWB, De weg delen met vrachtwagens"
+        },
+        {
+          "id": "veilig_rijden-6-7",
+          "type": "keuze",
+          "prompt": "Voetganger V kijkt op een telefoon en loopt rechtdoor naar de rand van de stoep. Waar houd je rekening mee?",
+          "scene": {
+            "type": "kruising",
+            "play": 0.15,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "V",
+                "kind": "voetganger",
+                "from": "w",
+                "to": "o",
+                "side": "links"
+              }
+            ]
+          },
+          "options": [
+            "V draait om en loopt weer terug",
+            "V blijft staan en laat jou voorgaan",
+            "V kan zonder te kijken de weg op lopen"
+          ],
+          "answer": 2,
+          "explanation": "Wie op een telefoon kijkt, ziet en hoort jou misschien niet. V zou moeten wachten, maar daar heb je niets aan als het misgaat. Rem af tot je zeker weet dat V stilstaat.",
+          "source": "CBR theorie-examenplan auto"
+        },
+        {
+          "id": "veilig_rijden-6-8",
+          "type": "keuze",
+          "prompt": "Je rijdt achter vrachtwagen V. V geeft richting aan naar rechts, maar gaat eerst iets naar links. Wat gebeurt er zo meteen?",
+          "scene": {
+            "type": "kruising",
+            "play": 0.2,
+            "actors": [
+              {
+                "id": "V",
+                "kind": "vrachtwagen",
+                "from": "z",
+                "to": "o"
+              },
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "o"
+              }
+            ]
+          },
+          "options": [
+            "V stopt aan de linkerkant van de weg",
+            "V maakt een ruime bocht naar rechts",
+            "V slaat toch linksaf"
+          ],
+          "answer": 1,
+          "explanation": "Een lange vrachtwagen heeft ruimte nodig om de hoek om te komen. Ga nooit rechts naast V rijden: de chauffeur ziet je daar niet en de wagen komt jouw kant op.",
+          "source": "ANWB, De weg delen met vrachtwagens"
+        },
+        {
+          "id": "veilig_rijden-6-9",
+          "type": "keuze",
+          "prompt": "Je ziet dit licht al van ver. Het is al een hele tijd groen. Waar houd je rekening mee?",
+          "scene": {
+            "type": "kruising",
+            "lights": [
+              {
+                "arm": "z",
+                "color": "groen"
+              },
+              {
+                "arm": "n",
+                "color": "groen"
+              },
+              {
+                "arm": "o",
+                "color": "rood"
+              },
+              {
+                "arm": "w",
+                "color": "rood"
+              }
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              }
+            ]
+          },
+          "options": [
+            "Het licht gaat zo geel knipperen",
+            "Het licht blijft groen tot je voorbij bent",
+            "Het licht kan zo geel worden"
+          ],
+          "answer": 2,
+          "explanation": "Een licht dat al lang groen is, springt vaak net op geel als jij aankomt. Rijd niet harder om het te halen. Houd je voet klaar bij de rem.",
+          "source": "RVV art. 68; CBR theorie-examenplan auto"
+        },
+        {
+          "id": "veilig_rijden-6-10",
+          "type": "keuze",
+          "prompt": "Jij wilt linksaf. Bus B staat tegenover je en wil ook linksaf. Je kunt niet zien wat er achter B rijdt. Waar kan zo meteen gevaar vandaan komen?",
+          "scene": {
+            "type": "kruising",
+            "play": 0.2,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "w"
+              },
+              {
+                "id": "B",
+                "kind": "bus",
+                "from": "n",
+                "to": "o",
+                "stil": true
+              }
+            ]
+          },
+          "options": [
+            "Van achter B: iemand die rechtdoor gaat",
+            "Van achter jou: iemand die ook linksaf wil",
+            "Uit bus B: passagiers die hier uitstappen"
+          ],
+          "answer": 0,
+          "explanation": "Naast of achter de bus kan een motor of auto rechtdoor komen. Die gaat voor, want jij slaat af. Rijd langzaam naar voren tot je om de bus heen kunt kijken.",
+          "source": "RVV art. 18"
+        },
+        {
+          "id": "veilig_rijden-6-11",
+          "type": "keuze",
+          "prompt": "Op de autosnelweg gaan ver voor je alle auto's van de rechter- naar de linkerrijstrook. Wat is waarschijnlijk de reden?",
+          "options": [
+            "Rechts staat iets of iemand stil",
+            "De linkerrijstrook houdt daar op",
+            "Verderop mag je harder rijden"
+          ],
+          "answer": 0,
+          "explanation": "Als iedereen dezelfde kant op gaat, is er bijna altijd iets aan de hand. Laat gas los, vergroot je afstand en ga op tijd ook naar links als dat veilig kan.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-5",
+      "title": "Pech, ongeval en 112",
+      "tips": [
+        {
+          "title": "Pech op de snelweg",
+          "text": "Rijd als het kan door naar een veilige plek. Lukt dat niet: zo ver mogelijk naar rechts, alarmlichten aan. Stap rechts uit en wacht achter de vangrail. Kan dat niet, kijk dan in je spiegels en stap links uit als er niemand komt."
+        },
+        {
+          "title": "Wie bel je?",
+          "text": "112 bij gewonden, brand of direct gevaar, zoals pech op een open spitsstrook. 0800-8002 bij een onveilige situatie op de snelweg zonder direct gevaar. Sta je veilig, dan bel je je pechhulp. Op het hectometerpaaltje lees je waar je bent."
+        },
+        {
+          "title": "Gevarendriehoek",
+          "text": "Verplicht als je auto stilstaat op een plek waar anderen hem niet op tijd zien. Zet hem op ongeveer 30 meter. Knipperen je alarmlichten, dan hoeft de driehoek niet. Een smal reservewiel is een noodwiel: rijd dan hoogstens 80 km/u."
+        },
+        {
+          "title": "Bij gewonden",
+          "text": "Zorg eerst dat je zelf veilig bent. Kijk dan wat er aan de hand is, bel 112 en help. Verplaats een gewonde alleen als het echt moet. Laat een helm op en klap het vizier omhoog. Ademt iemand niet normaal? Zeg dat meteen tegen 112 en doe wat zij zeggen."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-5-1",
+          "type": "keuze",
+          "prompt": "Wanneer bel je 112?",
+          "options": [
+            "Bij een kras op een geparkeerde auto",
+            "Bij een aanrijding met gewonden",
+            "Bij een lege tank op een parkeerplaats"
+          ],
+          "answer": 1,
+          "explanation": "112 is voor als elke seconde telt: gewonden, brand of direct gevaar. Blikschade regel je samen met een schadeformulier. Voor een lege tank bel je pechhulp.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-2",
+          "type": "keuze",
+          "prompt": "Je staat met pech op de vluchtstrook van een autosnelweg met vangrail. Waar wacht je op hulp?",
+          "options": [
+            "Achter de vangrail",
+            "In de auto met je gordel om",
+            "Vlak achter de auto",
+            "Op de vluchtstrook, vóór de auto"
+          ],
+          "answer": 0,
+          "explanation": "Auto's op de vluchtstrook worden soms aangereden. In, voor of achter de auto loop je dan groot gevaar. Achter de vangrail sta je het veiligst.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-12",
+          "type": "keuze",
+          "prompt": "Je staat met pech naast de vangrail en kunt niet rechts uitstappen. Wat doe je?",
+          "options": [
+            "Je portier alvast openzetten, zodat anderen je zien",
+            "In je spiegels kijken en links uitstappen als er niemand komt",
+            "In de auto blijven zitten tot de pechhulp er is"
+          ],
+          "answer": 1,
+          "explanation": "In de auto blijven is gevaarlijk, want op de vluchtstrook gebeuren zware ongelukken. Stap uit zodra het kan, loop snel om de auto heen en ga achter de vangrail staan.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-3",
+          "type": "getal",
+          "prompt": "Op ongeveer hoeveel meter van je auto zet je de gevarendriehoek?",
+          "answer": 30,
+          "unit": "m",
+          "explanation": "Ongeveer 30 meter, goed zichtbaar en in de richting van het verkeer waarvoor je auto gevaar oplevert.",
+          "source": "RVV art. 58"
+        },
+        {
+          "id": "veilig_rijden-5-4",
+          "type": "janee",
+          "prompt": "Je auto staat stil op een onoverzichtelijke plek en de alarmlichten knipperen. Is een gevarendriehoek dan ook nog verplicht?",
+          "answer": false,
+          "explanation": "De plicht vervalt als je waarschuwingsknipperlichten voert. Werken die niet, dan moet de driehoek wel worden geplaatst als anderen je auto niet op tijd kunnen zien.",
+          "source": "RVV art. 58"
+        },
+        {
+          "id": "veilig_rijden-5-11",
+          "type": "koppel",
+          "prompt": "Wie bel je in welke situatie?",
+          "pairs": [
+            {
+              "left": "Gewonden, brand of direct gevaar",
+              "right": "112"
+            },
+            {
+              "left": "Pech, en iedereen staat veilig",
+              "right": "Je pechhulpdienst"
+            },
+            {
+              "left": "Onveilige situatie op de snelweg, geen direct gevaar",
+              "right": "0800-8002 (Rijkswaterstaat)"
+            }
+          ],
+          "explanation": "0800-8002 is de informatielijn van Rijkswaterstaat. Die bel je bijvoorbeeld als er een voorwerp op de snelweg ligt. Is er direct gevaar, dan bel je 112.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-10",
+          "type": "keuze",
+          "prompt": "Je krijgt pech op een spitsstrook die open is voor verkeer. Je kunt niet verder rijden. Welk nummer bel je als eerste?",
+          "options": [
+            "De pechhulpdienst",
+            "Je verzekeraar",
+            "112"
+          ],
+          "answer": 2,
+          "explanation": "Op een open spitsstrook rijdt het verkeer recht op je af. Dat is acuut gevaar. Via 112 kan de rijstrook snel worden afgesloten. Daarna regel je pechhulp.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-13",
+          "type": "keuze",
+          "prompt": "Je belt hulp vanaf de snelweg. Waar lees je af waar je precies bent?",
+          "options": [
+            "Op het hectometerpaaltje langs de weg",
+            "Op het laatste bord met een plaatsnaam",
+            "Op het matrixbord boven de weg"
+          ],
+          "answer": 0,
+          "explanation": "Op het paaltje staan het wegnummer, het aantal kilometers en Li of Re: links of rechts. Zo weten de hulpdiensten ook aan welke kant ze moeten zijn. Een plaatsnaam is niet precies genoeg.",
+          "source": "Rijkswaterstaat, Pech op de snelweg"
+        },
+        {
+          "id": "veilig_rijden-5-5",
+          "type": "volgorde",
+          "prompt": "Je komt als eerste bij een ongeval met een gewonde. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Zorgen dat je zelf veilig bent",
+            "Kijken wat het slachtoffer heeft",
+            "112 bellen",
+            "Eerste hulp geven tot de ambulance er is"
+          ],
+          "explanation": "Word je zelf aangereden, dan kun je niemand meer helpen. Kijk daarna wat er aan de hand is, zodat je de centralist van 112 goed kunt informeren.",
+          "source": "Rode Kruis, Eerste hulp"
+        },
+        {
+          "id": "veilig_rijden-5-7",
+          "type": "keuze",
+          "prompt": "Een motorrijder ligt na een val op de weg. De motorrijder praat en heeft de helm nog op. Wat doe je?",
+          "options": [
+            "De helm op laten en het vizier openen",
+            "De helm voorzichtig afzetten",
+            "De motorrijder rechtop zetten"
+          ],
+          "answer": 0,
+          "explanation": "Bij een val kan de nek gewond zijn. Een helm afzetten of iemand verplaatsen kan dat erger maken. Zeg dat de motorrijder stil moet blijven liggen en bel 112.",
+          "source": "Rode Kruis, Nek- en wervelletsel"
+        },
+        {
+          "id": "veilig_rijden-5-14",
+          "type": "getal",
+          "prompt": "Je hebt een smal reservewiel gemonteerd, een thuiskomer. Hoe hard mag je daar hoogstens mee rijden?",
+          "answer": 80,
+          "unit": "km/u",
+          "explanation": "Zo'n wiel is klein en smal en heeft weinig grip. Het is alleen bedoeld om thuis of bij een garage te komen. Op de vluchtstrook wissel je nooit zelf een wiel.",
+          "source": "ANWB, Wiel verwisselen"
+        }
+      ]
+    },
+    {
+      "id": "veilig_rijden-7",
+      "title": "Tunnel en te water",
+      "tips": [
+        {
+          "title": "Pech in een tunnel",
+          "text": "Rijd als het kan de tunnel uit. Lukt dat niet: tegen de wand, alarmlichten aan, motor uit, sleutel laten zitten. Loop langs de wand met het verkeer mee naar een hulppost. Met de noodtelefoon bel je de verkeerscentrale.",
+          "signs": [
+            "L18"
+          ]
+        },
+        {
+          "title": "Rook of brand",
+          "text": "Keer nooit om en rijd niet achteruit. Brandt je eigen auto en rijdt hij nog? Rijd dan de tunnel uit. Is de brand ergens anders? Stop op afstand, alarmlichten aan, motor uit, sleutel laten zitten. Loop langs de wand van de brand weg naar de dichtstbijzijnde nooduitgang. Luister naar de luidsprekers.",
+          "signs": [
+            "L19"
+          ]
+        },
+        {
+          "title": "Auto te water: gordel, ruit, eruit",
+          "text": "Maak je gordel los, open je zijraam en ga naar buiten. Doe dat meteen, zolang de auto nog drijft. De deur krijg je niet open, want het water duwt ertegen. Maak ook de gordels van kleine kinderen los terwijl je nog binnen bent."
+        },
+        {
+          "title": "Veiligheidshamer",
+          "text": "Gaat het raam niet open, sla dan met een veiligheidshamer in een hoek van de zijruit. Lukt dat niet, neem dan de achterruit. De voorruit krijg je niet kapot. Bewaar de hamer waar je erbij kunt met je gordel om."
+        }
+      ],
+      "questions": [
+        {
+          "id": "veilig_rijden-7-1",
+          "type": "keuze",
+          "prompt": "Je krijgt pech in een tunnel en kunt niet verder. Er is geen brand. Waar ga je heen?",
+          "options": [
+            "Naar de overkant, tussen de rijbanen",
+            "Nergens: je blijft in je auto wachten",
+            "Langs de tunnelwand naar een hulppost",
+            "Over de rijbaan terug naar de ingang"
+          ],
+          "answer": 2,
+          "explanation": "In een hulppost hangt een noodtelefoon. Loop langs de wand met het verkeer mee en steek nooit over. In de auto blijven is gevaarlijk: anderen zien je misschien te laat.",
+          "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+        },
+        {
+          "id": "veilig_rijden-7-2",
+          "type": "keuze",
+          "prompt": "Je belt met de noodtelefoon in een tunnel. Met wie spreek je?",
+          "options": [
+            "Met je eigen pechhulpdienst",
+            "Met de verkeerscentrale",
+            "Met je autoverzekeraar"
+          ],
+          "answer": 1,
+          "explanation": "Daar kijken mensen op camera's mee in de tunnel. Ze kunnen een rijstrook afsluiten, de snelheid verlagen en hulp sturen. Daarom is deze telefoon beter dan je eigen mobiel.",
+          "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+        },
+        {
+          "id": "veilig_rijden-7-3",
+          "type": "janee",
+          "prompt": "Je moet je auto in een tunnel achterlaten. Laat je de sleutel in de auto?",
+          "answer": true,
+          "explanation": "Zo kunnen hulpdiensten je auto weghalen als die in de weg staat. Zet wel eerst de motor uit en de alarmlichten aan.",
+          "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+        },
+        {
+          "id": "veilig_rijden-7-4",
+          "type": "keuze",
+          "prompt": "Er komt rook onder je eigen motorkap vandaan. Je rijdt in een tunnel en de auto rijdt nog. Wat doe je?",
+          "options": [
+            "Stoppen en zelf de motorkap openen",
+            "Stoppen en in de auto op hulp wachten",
+            "Omkeren en terug naar de ingang rijden",
+            "Doorrijden en buiten de tunnel stoppen"
+          ],
+          "answer": 3,
+          "explanation": "Buiten kan de rook weg en kunnen anderen je makkelijker helpen. Lukt het niet om naar buiten te rijden, zet de auto dan tegen de wand en loop weg van de brand. Keren mag nooit in een tunnel.",
+          "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+        },
+        {
+          "id": "veilig_rijden-7-5",
+          "type": "keuze",
+          "prompt": "Je staat stil in een tunnel met de motor uit. Hoe hoor je wat je moet doen?",
+          "options": [
+            "Via de luidsprekers in de tunnel",
+            "Via een sms van de politie",
+            "Via de claxons van andere auto's"
+          ],
+          "answer": 0,
+          "explanation": "De verkeerscentrale roept om wat je moet doen, bijvoorbeeld dat iedereen de tunnel uit moet. Doe dat dan direct, ook als je nog geen rook ziet.",
+          "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+        },
+        {
+          "id": "veilig_rijden-7-6",
+          "type": "volgorde",
+          "prompt": "Je raakt met je auto te water. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Gordel losmaken",
+            "Zijraam openen of inslaan",
+            "Door het raam naar buiten gaan"
+          ],
+          "explanation": "Gordel, ruit, eruit. Je auto blijft maar kort drijven, dus de eerste minuut telt. Met je gordel nog om kom je niet weg, ook niet als het raam al open is.",
+          "source": "ANWB, Auto te water"
+        },
+        {
+          "id": "veilig_rijden-7-7",
+          "type": "janee",
+          "prompt": "Je auto is net in het water beland en drijft nog. Wacht je met uitstappen tot de auto vol water is?",
+          "answer": false,
+          "explanation": "Wacht niet. Zolang de auto drijft, kun je door het raam naar buiten. Een deur gaat pas open als de auto vol water zit, en dan is het vaak te laat.",
+          "source": "ANWB, Auto te water"
+        },
+        {
+          "id": "veilig_rijden-7-8",
+          "type": "keuze",
+          "prompt": "Je auto drijft in het water. Waarom krijg je de deur niet open?",
+          "options": [
+            "De deuren gaan bij een ongeval op slot",
+            "Het water duwt van buiten tegen de deur",
+            "Je gordel houdt de deur tegen"
+          ],
+          "answer": 1,
+          "explanation": "De druk van het water is veel sterker dan jij. Laat de deur dus los en open direct je zijraam. Ook elektrische ramen werken meestal nog een paar minuten.",
+          "source": "ANWB, Auto te water"
+        },
+        {
+          "id": "veilig_rijden-7-9",
+          "type": "keuze",
+          "prompt": "Je auto ligt in het water en je raam gaat niet open. Waar sla je met een veiligheidshamer?",
+          "options": [
+            "Midden op de voorruit",
+            "In een hoek van de voorruit",
+            "In een hoek van een zijruit",
+            "Midden op een zijruit"
+          ],
+          "answer": 2,
+          "explanation": "In een hoek breekt een zijruit het snelst. De voorruit is van gelaagd glas en gaat bijna niet kapot. Lukt een zijruit niet, probeer dan de achterruit.",
+          "source": "ANWB, Auto te water"
+        },
+        {
+          "id": "veilig_rijden-7-10",
+          "type": "keuze",
+          "prompt": "Waar bewaar je een veiligheidshamer?",
+          "options": [
+            "Onder in de kofferbak, bij het reservewiel",
+            "Op een plek waar je bij kunt met je gordel om",
+            "Op de hoedenplank, voor wie achterin zit",
+            "In het dashboardkastje, onder de papieren"
+          ],
+          "answer": 1,
+          "explanation": "Bij een ongeval heb je hem meteen nodig, misschien wel als de auto op zijn kop ligt. Lang zoeken kan dan niet. Met het mesje in de hamer snijd je ook een vastzittende gordel door.",
+          "source": "ANWB, Auto te water"
+        },
+        {
+          "id": "veilig_rijden-7-11",
+          "type": "keuze",
+          "prompt": "Je raakt te water met twee kleine kinderen achterin. Wat doe je?",
+          "options": [
+            "Zelf uitstappen en ze van buiten helpen",
+            "Binnen hun gordels losmaken en de ramen openen",
+            "Wachten tot de brandweer ze eruit haalt"
+          ],
+          "answer": 1,
+          "explanation": "Kleine kinderen kunnen hun gordel vaak niet zelf los krijgen. Ben je eenmaal buiten, dan kom je bijna niet meer bij ze. Help ze dus terwijl je nog in de auto zit.",
+          "source": "ANWB, Auto te water"
+        }
+      ]
+    }
+  ]
+}

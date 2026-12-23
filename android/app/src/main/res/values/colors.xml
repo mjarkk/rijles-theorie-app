@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bord">#0B57B0</color>
+    <!-- Same as the surface colour in lib/theme.dart, so starting up does not flash. -->
+    <color name="achtergrond">#F1F5EE</color>
+</resources>

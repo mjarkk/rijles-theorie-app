@@ -1,0 +1,286 @@
+{
+  "questions": [
+    {
+      "id": "examen-voertuigkennis-1",
+      "type": "keuze",
+      "prompt": "Onderweg gaan deze twee lampjes tegelijk branden. De parkeerrem staat eraf. Wat doe je?",
+      "signs": [
+        "DB-abs",
+        "DB-remsysteem"
+      ],
+      "options": [
+        "Op de eerste veilige plek stoppen en hulp bellen",
+        "Rustig verder rijden en morgen een garage bellen",
+        "Een paar keer hard remmen tot de lampjes uitgaan"
+      ],
+      "answer": 0,
+      "explanation": "Er is waarschijnlijk iets mis met het hele remsysteem. Rood telt altijd zwaarder dan geel. Ga het niet uitproberen: je remmen kunnen uitvallen.",
+      "source": "ANWB, Waarschuwingslampjes"
+    },
+    {
+      "id": "examen-voertuigkennis-2",
+      "type": "janee",
+      "prompt": "Drie banden hebben 4 mm profiel. De vierde heeft op één plek nog maar 1,2 mm in een hoofdgroef. Is die band goedgekeurd?",
+      "answer": false,
+      "explanation": "Elke band moet in de hoofdgroeven rondom minstens 1,6 mm hebben. Het gemiddelde telt niet. Op die ene plek kan de band bij regen het water niet kwijt.",
+      "source": "Regeling voertuigen art. 5.2.27"
+    },
+    {
+      "id": "examen-voertuigkennis-3",
+      "type": "keuze",
+      "prompt": "Je gaat met vijf personen en een volle kofferbak op reis. Wat doe je met de bandenspanning?",
+      "options": [
+        "Verhogen tot de waarde voor een volle auto",
+        "Verlagen, zodat de auto zachter veert",
+        "Niets, de lading maakt geen verschil"
+      ],
+      "answer": 0,
+      "explanation": "Een zwaar beladen band vervormt meer en wordt heet. Op de sticker in je auto staat daarom een hogere waarde voor een volle auto. Meet als de banden koud zijn.",
+      "source": "ANWB, Bandenspanning controleren"
+    },
+    {
+      "id": "examen-voertuigkennis-4",
+      "type": "keuze",
+      "prompt": "In het donker is één van je koplampen kapot. Wat is het grootste gevaar?",
+      "options": [
+        "Tegenliggers denken dat er een motor aankomt",
+        "Je accu loopt sneller leeg door de kapotte lamp",
+        "De andere koplamp gaat daardoor feller schijnen"
+      ],
+      "answer": 0,
+      "explanation": "Anderen schatten dan verkeerd in hoe breed je bent. Zelf zie je ook een kant van de weg slechter. Vervang de lamp voordat je weer in het donker rijdt.",
+      "source": "Regeling voertuigen art. 5.2.51; algemeen rijadvies"
+    },
+    {
+      "id": "examen-voertuigkennis-5",
+      "type": "keuze",
+      "prompt": "Bij het remmen hoor je steeds een schurend geluid. Wat is waarschijnlijk aan de hand?",
+      "options": [
+        "De motorolie is bijna op",
+        "De banden zijn te hard opgepompt",
+        "De remblokken zijn versleten"
+      ],
+      "answer": 2,
+      "explanation": "Zijn de remblokken op, dan schuurt metaal over metaal. Je remt slechter en de remschijven gaan kapot. Laat een garage er snel naar kijken.",
+      "source": "ANWB, Remblokken"
+    },
+    {
+      "id": "examen-voertuigkennis-6",
+      "type": "keuze",
+      "prompt": "Je rijdt weg uit de mist. Welk lampje moet uit zijn, omdat je anders bestuurders achter je verblindt?",
+      "options": [
+        "DB-dimlicht",
+        "DB-mistlicht-voor",
+        "DB-achterruitverwarming",
+        "DB-mistachterlicht"
+      ],
+      "optionSigns": true,
+      "answer": 3,
+      "explanation": "Het mistachterlicht is veel feller dan een gewoon achterlicht. Het lampje is geel of oranje. Het groene lampje met de golf hoort bij het mistlicht aan de voorkant.",
+      "source": "RVV art. 34; ANWB"
+    },
+    {
+      "id": "examen-voertuigkennis-7",
+      "type": "meerdere",
+      "prompt": "Je hebt een aanhanger achter je auto gezet. Wat controleer je voordat je wegrijdt?",
+      "options": [
+        "Of alle lichten van de aanhanger werken",
+        "Of je achterruitverwarming aan staat",
+        "Of de koppeling goed vastzit",
+        "Of de spullen vastliggen"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Een losse aanhanger of vallende spullen zijn levensgevaarlijk. Vraag iemand om achter de aanhanger te kijken terwijl jij remt en richting aangeeft.",
+      "source": "ANWB, Rijden met een aanhanger"
+    },
+    {
+      "id": "examen-voertuigkennis-8",
+      "type": "volgorde",
+      "prompt": "Je koppelt een aanhanger aan je auto. Zet de stappen in de goede volgorde.",
+      "items": [
+        "De koppeling op de trekhaak laten zakken",
+        "Controleren of de koppeling vastzit",
+        "De breekkabel en de stekker vastmaken",
+        "De lichten controleren"
+      ],
+      "explanation": "Eerst moet de aanhanger echt vastzitten. Pas met de stekker erin kun je zien of de lichten het doen. De breekkabel werkt als de koppeling toch losschiet.",
+      "source": "ANWB, Breekkabel; ANWB, Rijden met een aanhanger"
+    },
+    {
+      "id": "examen-voertuigkennis-9",
+      "type": "keuze",
+      "prompt": "Een plank steekt 80 cm achter je personenauto uit en hangt voor je linkerachterlicht. Wat klopt?",
+      "options": [
+        "Je moet zorgen dat het licht weer te zien is",
+        "Het mag zo, als er een rode doek aan hangt",
+        "Het mag zo, 80 cm is minder dan 1 meter"
+      ],
+      "answer": 0,
+      "explanation": "De lengte is goed, maar anderen moeten je lichten kunnen zien. Leg de plank anders of maak een lichtbalk achter op de lading.",
+      "source": "Regeling voertuigen art. 5.18.12 en 5.18.13"
+    },
+    {
+      "id": "examen-voertuigkennis-10",
+      "type": "getal",
+      "prompt": "Je personenauto is 1,80 meter breed. Hoe breed mag de lading op je dak hoogstens zijn als die links en rechts evenveel uitsteekt?",
+      "answer": 2.2,
+      "unit": "m",
+      "explanation": "Aan elke kant mag lading 20 cm uitsteken: 1,80 + 0,20 + 0,20 = 2,20 meter. Je bent dan breder dan je gewend bent, dus houd meer afstand opzij.",
+      "source": "Regeling voertuigen art. 5.18.14"
+    },
+    {
+      "id": "examen-voertuigkennis-11",
+      "type": "keuze",
+      "prompt": "Je rijdt met ACC op de snelweg. Het begint heel hard te regenen. Wat doe je?",
+      "options": [
+        "Harder rijden, zodat je sneller uit de bui bent",
+        "Zelf langzamer rijden en je afstand vergroten",
+        "ACC het werk laten doen, die ziet de regen ook"
+      ],
+      "answer": 1,
+      "explanation": "ACC weet niet dat je remweg op een natte weg langer is. Ook kunnen de sensoren bij zware regen slechter werken. Zet ACC uit als je er niet meer op kunt vertrouwen.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-voertuigkennis-12",
+      "type": "janee",
+      "prompt": "Je auto stuurt zelf bij om in de rijstrook te blijven. Mag je daarom allebei je handen van het stuur halen?",
+      "answer": false,
+      "explanation": "Het systeem helpt alleen even mee. Bij versleten strepen of een scherpe bocht stopt het soms onverwacht. Jij moet op elk moment kunnen sturen.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-voertuigkennis-13",
+      "type": "keuze",
+      "prompt": "Het is glad en je auto heeft ESP. Je rijdt veel te hard een bocht in. Wat klopt?",
+      "options": [
+        "Je kunt nog steeds van de weg raken",
+        "ESP houdt je auto altijd op de weg",
+        "ESP zorgt voor een kortere remweg"
+      ],
+      "answer": 0,
+      "explanation": "ESP kan wielen apart afremmen, maar geeft je banden niet meer grip. Is de weg te glad voor jouw snelheid, dan schuift de auto toch door.",
+      "source": "ANWB, ESP/ESC"
+    },
+    {
+      "id": "examen-voertuigkennis-14",
+      "type": "hotspot",
+      "prompt": "Wie zit er in de dode hoek van vrachtwagen V?",
+      "scene": {
+        "type": "weg",
+        "lanes": 1,
+        "oncomingLanes": 1,
+        "cycleLane": true,
+        "centerLine": "onderbroken",
+        "actors": [
+          {
+            "id": "V",
+            "kind": "vrachtwagen",
+            "lane": 0,
+            "pos": 0.45
+          },
+          {
+            "id": "F",
+            "kind": "fiets",
+            "lane": 0,
+            "pos": 0.45
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.93
+          },
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.85,
+            "oncoming": true
+          }
+        ]
+      },
+      "answer": "F",
+      "explanation": "Vlak naast de cabine, aan de rechterkant, is de dode hoek groot. A en jij rijden ervoor en zijn goed te zien. Slaat V rechtsaf, dan loopt F groot gevaar.",
+      "source": "ANWB, Dode hoeken van een vrachtauto"
+    },
+    {
+      "id": "examen-voertuigkennis-15",
+      "type": "keuze",
+      "prompt": "Je laat in je elektrische auto het gaspedaal ineens los. Er rijdt iemand dicht achter je. Waar let je op?",
+      "options": [
+        "Je auto rolt langer door dan een benzineauto",
+        "Je accu loopt extra snel leeg als je gas loslaat",
+        "Je auto remt duidelijk af, ook zonder rempedaal"
+      ],
+      "answer": 2,
+      "explanation": "De motor remt mee en laadt de accu bij. Voor de ander kan dat onverwacht zijn. Kijk dus in je spiegel en laat het gaspedaal rustig opkomen.",
+      "source": "ANWB, Regeneratief remmen"
+    },
+    {
+      "id": "examen-voertuigkennis-16",
+      "type": "keuze",
+      "prompt": "Bij de tankdop van je oude auto staat alleen een cirkel met E5. Welke brandstof tank je?",
+      "options": [
+        "Benzine met E10",
+        "Gas met CNG",
+        "Diesel met B7",
+        "Benzine met E5"
+      ],
+      "answer": 3,
+      "explanation": "Een cirkel is benzine. Het getal is hoeveel procent bio-ethanol er hoogstens in zit. E10 bevat meer dan jouw auto aankan en dat kan de motor beschadigen.",
+      "source": "ANWB, E10-benzine"
+    },
+    {
+      "id": "examen-voertuigkennis-17",
+      "type": "keuze",
+      "prompt": "Je zit zo ver van het stuur dat je armen helemaal gestrekt zijn. Wat is het nadeel?",
+      "options": [
+        "De airbag gaat bij een botsing niet open",
+        "Je stuurt minder snel en met minder kracht",
+        "Je kunt je spiegels niet meer verstellen"
+      ],
+      "answer": 1,
+      "explanation": "Met licht gebogen armen kun je snel een grote stuurbeweging maken, bijvoorbeeld als je moet uitwijken. Zet je stoel goed voordat je wegrijdt.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-voertuigkennis-18",
+      "type": "keuze",
+      "prompt": "Onder je geparkeerde auto ligt een gekleurde, natte vlek. Wat doe je voordat je wegrijdt?",
+      "options": [
+        "De vlek schoonmaken en dan vertrekken",
+        "Uitzoeken welke vloeistof er lekt",
+        "Een stukje rijden om te zien of het stopt"
+      ],
+      "answer": 1,
+      "explanation": "Het kan olie, koelvloeistof of remvloeistof zijn. Lekt je remvloeistof, dan kunnen je remmen uitvallen. Schoon water komt vaak gewoon van de airco.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-voertuigkennis-19",
+      "type": "keuze",
+      "prompt": "Het vriest. Je elektrische auto kan volgens het scherm nog 60 km rijden. Je moet 55 km over de snelweg. Wat doe je?",
+      "options": [
+        "Eerst bijladen",
+        "Vertrekken en harder rijden",
+        "Vertrekken en vaak gas loslaten"
+      ],
+      "answer": 0,
+      "explanation": "Bij kou en hoge snelheid gebruik je veel stroom. Een marge van 5 km is dan te klein. Stilvallen op de snelweg is gevaarlijk.",
+      "source": "ANWB, Elektrisch rijden in de winter"
+    },
+    {
+      "id": "examen-voertuigkennis-20",
+      "type": "janee",
+      "prompt": "De buitenspiegel aan jouw kant is afgebroken. Je binnenspiegel is nog heel. Mag je zo de snelweg op?",
+      "answer": false,
+      "explanation": "De linkerbuitenspiegel is verplicht. Met alleen je binnenspiegel zie je niet wie er links naast je rijdt. Laat de spiegel eerst maken.",
+      "source": "Regeling voertuigen art. 5.2.45"
+    }
+  ]
+}

@@ -1,0 +1,3271 @@
+{
+  "A1": {
+    "name": "Maximumsnelheid",
+    "short": "Maximumsnelheid",
+    "hint": "Harder dan het getal mag niet. Bij regen, mist of drukte rijd je langzamer.",
+    "look": "rond wit bord met rode rand en een zwart getal",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A4",
+      "A3"
+    ]
+  },
+  "A1-30": {
+    "name": "Maximumsnelheid 30 km/h",
+    "short": "Maximumsnelheid 30 km/u",
+    "hint": "Harder dan 30 mag niet. Staat er geen ‘zone’ boven, dan geldt het alleen op deze weg.",
+    "look": "rond wit bord met rode rand en het getal 30",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-50": {
+    "name": "Maximumsnelheid 50 km/h",
+    "short": "Maximumsnelheid 50 km/u",
+    "hint": "Harder dan 50 mag niet. Binnen de bebouwde kom geldt 50 ook zonder dit bord.",
+    "look": "rond wit bord met rode rand en het getal 50",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-60": {
+    "name": "Maximumsnelheid 60 km/h",
+    "short": "Maximumsnelheid 60 km/u",
+    "hint": "Harder dan 60 mag niet. Je ziet dit vooral op smallere wegen buiten de bebouwde kom.",
+    "look": "rond wit bord met rode rand en het getal 60",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-70": {
+    "name": "Maximumsnelheid 70 km/h",
+    "short": "Maximumsnelheid 70 km/u",
+    "hint": "Harder dan 70 mag niet, ook niet op een weg waar je normaal 80 mag.",
+    "look": "rond wit bord met rode rand en het getal 70",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-80": {
+    "name": "Maximumsnelheid 80 km/h",
+    "short": "Maximumsnelheid 80 km/u",
+    "hint": "Harder dan 80 mag niet. Op gewone wegen buiten de bebouwde kom geldt 80 ook zonder dit bord.",
+    "look": "rond wit bord met rode rand en het getal 80",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-90": {
+    "name": "Maximumsnelheid 90 km/h",
+    "short": "Maximumsnelheid 90 km/u",
+    "hint": "Harder dan 90 mag niet. Je ziet dit alleen op autosnelwegen.",
+    "look": "rond wit bord met rode rand en het getal 90",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-100": {
+    "name": "Maximumsnelheid 100 km/h",
+    "short": "Maximumsnelheid 100 km/u",
+    "hint": "Harder dan 100 mag niet. Staan er tijden onder, dan geldt het alleen op die uren.",
+    "look": "rond wit bord met rode rand en het getal 100",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-120": {
+    "name": "Maximumsnelheid 120 km/h",
+    "short": "Maximumsnelheid 120 km/u",
+    "hint": "Harder dan 120 mag niet. Staan er tijden onder, dan geldt het alleen op die uren.",
+    "look": "rond wit bord met rode rand en het getal 120",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-130": {
+    "name": "Maximumsnelheid 130 km/h",
+    "short": "Maximumsnelheid 130 km/u",
+    "hint": "130 is het hoogste maximum in Nederland en geldt alleen op autosnelwegen.",
+    "look": "rond wit bord met rode rand en het getal 130",
+    "category": "Snelheid en bebouwde kom",
+    "trainer": false,
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-30-ZB": {
+    "name": "Maximumsnelheid 30 km/h (begin zone)",
+    "short": "Begin van een 30-zone",
+    "hint": "Je mag maximaal 30 in het hele gebied, ook na een zijstraat, tot je het bord ‘einde zone’ ziet.",
+    "look": "wit bord met het woord zone en een rond bord met rode rand en het getal 30",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A1-60-ZB",
+      "A1-30-ZE"
+    ],
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-30-ZE": {
+    "name": "Einde maximumsnelheid 30 km/h (einde zone)",
+    "short": "Einde van een 30-zone",
+    "hint": "Vanaf hier geldt weer de gewone maximumsnelheid van de weg, bijvoorbeeld 50 in de bebouwde kom.",
+    "look": "wit bord met het woord zone en het getal 30 in grijs, met zwarte strepen erdoor",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A2",
+      "A5",
+      "A1-30-ZB",
+      "A1-60-ZB"
+    ],
+    "avoid": [
+      "A2"
+    ]
+  },
+  "A1-60-ZB": {
+    "name": "Maximumsnelheid 60 km/h (begin zone)",
+    "short": "Begin van een 60-zone",
+    "hint": "Je mag maximaal 60 in het hele gebied buiten de bebouwde kom, tot je het bord ‘einde zone’ ziet.",
+    "look": "wit bord met het woord zone en een rond bord met rode rand en het getal 60",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A1-30-ZB",
+      "A1-30-ZE",
+      "A1-60-ZE"
+    ],
+    "avoid": [
+      "A1"
+    ]
+  },
+  "A1-60-ZE": {
+    "name": "Einde maximumsnelheid 60 km/h (einde zone)",
+    "short": "Einde van een 60-zone",
+    "hint": "Vanaf hier geldt weer de gewone maximumsnelheid van de weg, buiten de bebouwde kom meestal 80.",
+    "look": "wit bord met het woord zone en het getal 60 in grijs, met zwarte strepen erdoor",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A1-60-ZB"
+    ],
+    "avoid": [
+      "A2"
+    ]
+  },
+  "A2": {
+    "name": "Einde maximumsnelheid",
+    "short": "Einde maximumsnelheid",
+    "hint": "Het getal geldt niet meer. Vanaf hier geldt de gewone maximumsnelheid van deze weg.",
+    "look": "rond wit bord met een grijs getal en drie zwarte strepen erdoor",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A5",
+      "A1-30-ZE",
+      "H1",
+      "H2",
+      "F8",
+      "F9"
+    ]
+  },
+  "A3": {
+    "name": "Maximumsnelheid op een elektronisch signaleringsbord",
+    "short": "Maximumsnelheid op een matrixbord",
+    "hint": "Dit is verplicht, geen advies. Hangt er ook een vast bord, dan geldt het laagste getal.",
+    "look": "donker elektronisch bord met een getal van witte lampjes",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A1",
+      "A4"
+    ],
+    "avoid": [
+      "A1",
+      "MTX-pijl-groen"
+    ]
+  },
+  "A4": {
+    "name": "Adviessnelheid",
+    "short": "Adviessnelheid",
+    "hint": "Dit is een veilig advies, bijvoorbeeld voor een scherpe bocht. Een rood rond bord is juist verplicht.",
+    "look": "vierkant blauw bord met een wit getal en km/h",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "A1",
+      "A3"
+    ]
+  },
+  "A5": {
+    "name": "Einde adviessnelheid",
+    "short": "Einde adviessnelheid",
+    "hint": "Het advies stopt hier. De maximumsnelheid van de weg gold al die tijd gewoon.",
+    "look": "vierkant blauw bord met een wit getal en km/h, met een rode streep erdoor",
+    "category": "Snelheid en bebouwde kom",
+    "core": false,
+    "confusedWith": [
+      "A2",
+      "A1-30-ZE"
+    ]
+  },
+  "H1": {
+    "name": "Bebouwde kom",
+    "short": "Begin bebouwde kom",
+    "hint": "Vanaf hier mag je maximaal 50, tenzij een bord iets anders zegt.",
+    "look": "blauw bord met een plaatsnaam in witte letters",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "H2",
+      "A2",
+      "G5",
+      "G6"
+    ]
+  },
+  "H2": {
+    "name": "Einde bebouwde kom",
+    "short": "Einde bebouwde kom",
+    "hint": "Vanaf hier mag je 80, tenzij een bord iets anders zegt of je op een autoweg of autosnelweg komt.",
+    "look": "blauw bord met een plaatsnaam in witte letters, met een rode streep erdoor",
+    "category": "Snelheid en bebouwde kom",
+    "confusedWith": [
+      "H1",
+      "A2"
+    ]
+  },
+  "B1": {
+    "name": "Voorrangsweg",
+    "short": "Voorrangsweg",
+    "hint": "Bestuurders uit zijwegen moeten jou voor laten gaan. Buiten de bebouwde kom mag je er niet op de rijbaan parkeren.",
+    "look": "geel vierkant op zijn punt met een witte rand",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B2",
+      "B3"
+    ],
+    "avoid": [
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "B2": {
+    "name": "Einde voorrangsweg",
+    "short": "Einde voorrangsweg",
+    "hint": "Je hebt niet meer vanzelf voorrang. Zonder andere borden gaat rechts weer voor.",
+    "look": "geel vierkant op zijn punt met een witte rand en zwarte strepen erdoor",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B1",
+      "B3"
+    ]
+  },
+  "B3": {
+    "name": "Voorrangskruispunt",
+    "short": "Jij hebt voorrang op dit kruispunt",
+    "hint": "Het geldt voor verkeer van links en van rechts, maar alleen op het eerstvolgende kruispunt.",
+    "look": "witte driehoek met rode rand, een dikke pijl omhoog en een dunne streep dwars erdoor",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B1",
+      "B2",
+      "J8",
+      "B4",
+      "B6",
+      "B7"
+    ],
+    "avoid": [
+      "B4",
+      "B5"
+    ]
+  },
+  "B4": {
+    "name": "Voorrangskruispunt Zijweg links",
+    "short": "Jij hebt voorrang; zijweg van links",
+    "hint": "Verkeer uit de zijweg links moet wachten. Dit geldt alleen op het eerstvolgende kruispunt.",
+    "look": "witte driehoek met rode rand, een dikke pijl omhoog en een dun streepje aan de linkerkant",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B3",
+      "J8",
+      "B5"
+    ],
+    "avoid": [
+      "B3"
+    ]
+  },
+  "B5": {
+    "name": "Voorrangskruispunt Zijweg rechts",
+    "short": "Jij hebt voorrang; zijweg van rechts",
+    "hint": "Verkeer uit de zijweg rechts moet wachten. Zonder dit bord zou rechts voorgaan.",
+    "look": "witte driehoek met rode rand, een dikke pijl omhoog en een dun streepje aan de rechterkant",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B4"
+    ],
+    "avoid": [
+      "B3"
+    ]
+  },
+  "B6": {
+    "name": "Verleen voorrang aan bestuurders op de kruisende weg",
+    "short": "Geef voorrang aan bestuurders op de kruisende weg",
+    "hint": "Laat verkeer van links én rechts voorgaan. Stoppen hoeft alleen als er iemand aankomt.",
+    "look": "witte driehoek met rode rand, met de punt naar beneden",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B7",
+      "B3",
+      "J8"
+    ]
+  },
+  "B7": {
+    "name": "Stop; verleen voorrang aan bestuurders op de kruisende weg",
+    "short": "Stop en geef voorrang op de kruisende weg",
+    "hint": "Je moet altijd helemaal stilstaan, ook als er niemand aankomt.",
+    "look": "rode achthoek met het woord STOP",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B6",
+      "B3"
+    ],
+    "avoid": [
+      "B6",
+      "F10"
+    ]
+  },
+  "F5": {
+    "name": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
+    "short": "Tegenliggers gaan voor",
+    "hint": "Wacht als er een tegenligger aankomt. De rode pijl is jouw richting: rood wacht.",
+    "look": "rond wit bord met rode rand, een zwarte pijl omlaag en een rode pijl omhoog",
+    "category": "Voorrang",
+    "confusedWith": [
+      "F6"
+    ],
+    "avoid": [
+      "J29"
+    ]
+  },
+  "F6": {
+    "name": "Bestuurders uit tegengestelde richting moeten verkeer dat van deze richting nadert voor laten gaan",
+    "short": "Jij gaat voor, tegenliggers wachten",
+    "hint": "Tegenliggers moeten jou voor laten gaan. Rijd niet door als er al iemand in de versmalling zit.",
+    "look": "vierkant blauw bord met links een rode pijl omlaag en rechts een witte pijl omhoog",
+    "category": "Voorrang",
+    "confusedWith": [
+      "F5",
+      "C5",
+      "J29"
+    ],
+    "avoid": [
+      "J29",
+      "C5"
+    ]
+  },
+  "J8": {
+    "name": "Gevaarlijk kruispunt",
+    "short": "Gevaarlijk kruispunt",
+    "hint": "Dit bord regelt geen voorrang: rechts gaat voor, tenzij andere borden of haaientanden iets anders zeggen.",
+    "look": "witte driehoek met rode rand en een zwart kruis",
+    "category": "Voorrang",
+    "confusedWith": [
+      "B3",
+      "B4",
+      "B6",
+      "J37"
+    ]
+  },
+  "C3": {
+    "name": "Eenrichtingsweg",
+    "short": "Eenrichtingsweg",
+    "hint": "Alle bestuurders rijden met jou mee. Let op een onderbord: fietsers mogen soms wel van de andere kant komen.",
+    "look": "vierkant blauw bord met een witte pijl omhoog",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "C5",
+      "D4",
+      "C4",
+      "D5"
+    ],
+    "avoid": [
+      "C4",
+      "F7"
+    ]
+  },
+  "C4": {
+    "name": "Eenrichtingsweg",
+    "short": "Eenrichtingsweg in de richting van de pijl",
+    "hint": "Dit bord zie je vanaf de kruisende weg. Je mag alleen in de richting van de pijl inrijden.",
+    "look": "liggend blauw bord met een witte pijl naar opzij",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D5",
+      "C3"
+    ],
+    "avoid": [
+      "C3"
+    ]
+  },
+  "C5": {
+    "name": "Inrijden toegestaan",
+    "short": "Inrijden toegestaan, met tegenliggers",
+    "hint": "Je mag deze weg in, maar er komt ook verkeer van de andere kant.",
+    "look": "vierkant blauw bord met een witte pijl omlaag en een witte pijl omhoog",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "C3",
+      "D4",
+      "F6",
+      "J29",
+      "J17"
+    ],
+    "avoid": [
+      "J29"
+    ]
+  },
+  "D1": {
+    "name": "Rotonde; verplichte rijrichting",
+    "short": "Rotonde, rijd met de pijlen mee",
+    "hint": "Rijd rechtsaf de rotonde op, tegen de klok in. Meestal heb je haaientanden en gaat het verkeer op de rotonde voor.",
+    "look": "rond blauw bord met drie witte pijlen in een cirkel",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "J9",
+      "D7"
+    ],
+    "avoid": [
+      "J9"
+    ]
+  },
+  "D2": {
+    "name": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+    "short": "Rijd langs de kant die de pijl aanwijst",
+    "hint": "Je ziet dit vaak op een vluchtheuvel: ga er aan de kant van de pijl langs.",
+    "look": "rond blauw bord met een witte pijl schuin naar beneden",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D3",
+      "D5"
+    ]
+  },
+  "D3": {
+    "name": "Bord mag aan beide zijden worden voorbijgegaan",
+    "short": "Je mag er links en rechts langs",
+    "hint": "Kies zelf een kant. Aan beide kanten kom je weer op dezelfde weg uit.",
+    "look": "rond blauw bord met twee witte pijlen schuin naar beneden, links en rechts",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D2"
+    ]
+  },
+  "D4": {
+    "name": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven",
+    "short": "Verplicht rechtdoor",
+    "hint": "Afslaan mag hier niet. Een blauw rond bord is altijd een gebod.",
+    "look": "rond blauw bord met een witte pijl recht omhoog",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "C3",
+      "C5",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "avoid": [
+      "F7"
+    ]
+  },
+  "D5": {
+    "name": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven",
+    "short": "Verplicht rechtsaf",
+    "hint": "Rechtdoor en linksaf mogen hier niet.",
+    "look": "rond blauw bord met een witte pijl die naar rechts afbuigt",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "C4",
+      "C3",
+      "D2",
+      "D4",
+      "D6",
+      "D7"
+    ],
+    "avoid": [
+      "F7"
+    ]
+  },
+  "D6": {
+    "name": "Gebod tot het volgen van één van de rijrichtingen die op het bord zijn aangegeven",
+    "short": "Verplicht rechtdoor of rechtsaf",
+    "hint": "Je kiest uit de twee pijlen. Linksaf mag dus niet.",
+    "look": "rond blauw bord met een witte pijl omhoog en een aftakking naar rechts",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D4",
+      "D5",
+      "D7"
+    ],
+    "avoid": [
+      "F7"
+    ]
+  },
+  "D7": {
+    "name": "Gebod tot het volgen van één van de rijrichtingen die op het bord zijn aangegeven",
+    "short": "Verplicht linksaf of rechtsaf",
+    "hint": "Je kiest uit de twee pijlen. Rechtdoor mag dus niet.",
+    "look": "rond blauw bord met een witte pijl die zich splitst naar links en rechts",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D1",
+      "J9",
+      "D4",
+      "D5",
+      "D6",
+      "F7"
+    ],
+    "avoid": [
+      "F7"
+    ]
+  },
+  "F7": {
+    "name": "Keerverbod",
+    "short": "Keren verboden",
+    "hint": "Omkeren mag hier niet. Linksaf een zijweg in mag wel.",
+    "look": "rond wit bord met rode rand en een zwarte pijl met een U-bocht",
+    "category": "Rijrichting",
+    "confusedWith": [
+      "D7",
+      "C2"
+    ]
+  },
+  "C1": {
+    "name": "Gesloten in beide richtingen voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    "short": "Gesloten voor alle voertuigen, van beide kanten",
+    "hint": "Je mag er van geen enkele kant in, ook niet op de fiets. Lopen mag wel.",
+    "look": "rond wit bord met rode rand, verder leeg",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C2",
+      "F10"
+    ],
+    "avoid": [
+      "C6",
+      "C7",
+      "C7a",
+      "C7b",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22"
+    ]
+  },
+  "C2": {
+    "name": "Eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    "short": "Verboden in te rijden: eenrichtingsweg",
+    "hint": "Jij mag er van deze kant niet in, maar er kan wel verkeer uitkomen.",
+    "look": "rood rond bord met een witte liggende balk",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "F7",
+      "C1",
+      "F10"
+    ],
+    "avoid": [
+      "C3",
+      "C4",
+      "C6",
+      "C7",
+      "C7a",
+      "C7b",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22"
+    ]
+  },
+  "C6": {
+    "name": "Gesloten voor motorvoertuigen op meer dan twee wielen",
+    "short": "Gesloten voor motorvoertuigen op meer dan 2 wielen",
+    "hint": "Auto’s, bussen en vrachtauto’s mogen er niet in. Een motor mag er wel in.",
+    "look": "rond wit bord met rode rand en de voorkant van een auto",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C12",
+      "C11",
+      "G3"
+    ],
+    "avoid": [
+      "C7",
+      "C7a",
+      "C7b",
+      "C8",
+      "C10",
+      "C22"
+    ]
+  },
+  "C7": {
+    "name": "Gesloten voor vrachtauto's",
+    "short": "Gesloten voor vrachtauto’s",
+    "hint": "Met een personenauto of bestelauto tot en met 3.500 kg mag je er wel in.",
+    "look": "rond wit bord met rode rand en een vrachtauto",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C7a",
+      "C7b",
+      "F21",
+      "F3",
+      "C22",
+      "K14",
+      "L10",
+      "L11"
+    ]
+  },
+  "C7a": {
+    "name": "Gesloten voor autobussen",
+    "short": "Gesloten voor autobussen",
+    "hint": "Een autobus heeft plaats voor meer dan acht passagiers. Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand en een bus",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C7",
+      "C7b"
+    ]
+  },
+  "C7b": {
+    "name": "Gesloten voor autobussen en vrachtauto’s",
+    "short": "Gesloten voor autobussen en vrachtauto’s",
+    "hint": "Met een personenauto of bestelauto mag je er wel in.",
+    "look": "rond wit bord met rode rand, een vrachtauto en een bus",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C7",
+      "C7a"
+    ],
+    "avoid": [
+      "C7",
+      "C7a"
+    ]
+  },
+  "C8": {
+    "name": "Gesloten voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines",
+    "short": "Gesloten voor trekkers en langzame motorvoertuigen",
+    "hint": "Je ziet dit vaak bij drukke wegen buiten de bebouwde kom. Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand en een trekker",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C9",
+      "F11"
+    ]
+  },
+  "C9": {
+    "name": "Gesloten voor ruiters, vee, wagens, landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid, mobiele machines, brommobielen, fietsen, snorfietsen, bromfietsen en gehandicaptenvoertuigen",
+    "short": "Gesloten voor trekkers, (brom)fietsers en ruiters",
+    "hint": "Langzaam verkeer mag er niet op. Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand, een trekker, een bromfiets en een fiets",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C8",
+      "F11",
+      "C15"
+    ],
+    "avoid": [
+      "C8",
+      "C13",
+      "C14",
+      "C15"
+    ]
+  },
+  "C10": {
+    "name": "Gesloten voor motorvoertuigen met aanhangwagen",
+    "short": "Gesloten voor motorvoertuigen met aanhangwagen",
+    "hint": "Rijd je met een aanhanger of caravan, dan mag je er niet in. Zonder mag het wel.",
+    "look": "rond wit bord met rode rand en een aanhangwagen",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C21"
+    ]
+  },
+  "C11": {
+    "name": "Gesloten voor motorfietsen",
+    "short": "Gesloten voor motorfietsen",
+    "hint": "Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand en een motorrijder",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C6",
+      "C12"
+    ]
+  },
+  "C12": {
+    "name": "Gesloten voor alle motorvoertuigen",
+    "short": "Gesloten voor alle motorvoertuigen",
+    "hint": "Auto’s, motoren, bussen en vrachtauto’s mogen er niet in. Fietsers en bromfietsers wel.",
+    "look": "rond wit bord met rode rand, een auto en een motorrijder",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C6",
+      "C11",
+      "C22e",
+      "C22f"
+    ],
+    "avoid": [
+      "C6",
+      "C7",
+      "C7a",
+      "C7b",
+      "C8",
+      "C10",
+      "C11",
+      "C22"
+    ]
+  },
+  "C13": {
+    "name": "Gesloten voor bromfietsen, snorfietsen en gehandicaptenvoertuigen, met in werking zijnde motor",
+    "short": "Gesloten voor bromfietsen en snorfietsen",
+    "hint": "Met de fiets en met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand en een bromfiets",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C14",
+      "C15"
+    ]
+  },
+  "C14": {
+    "name": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+    "short": "Gesloten voor fietsen",
+    "hint": "Met de auto mag je er wel in. Dit bord verbiedt; een blauw rond bord met een fiets is een fietspad.",
+    "look": "rond wit bord met rode rand en een fiets",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C13",
+      "C15",
+      "G11",
+      "G12",
+      "G13"
+    ]
+  },
+  "C15": {
+    "name": "Gesloten voor fietsen, bromfietsen en gehandicaptenvoertuigen",
+    "short": "Gesloten voor fietsen, bromfietsen en snorfietsen",
+    "hint": "Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand, een bromfiets en een fiets",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C9",
+      "C13",
+      "C14",
+      "G12a"
+    ],
+    "avoid": [
+      "C13",
+      "C14"
+    ]
+  },
+  "C16": {
+    "name": "Gesloten voor voetgangers",
+    "short": "Gesloten voor voetgangers",
+    "hint": "Lopen mag hier niet. Met de auto mag je er wel in.",
+    "look": "rond wit bord met rode rand en een lopend persoon",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "G7",
+      "J23"
+    ]
+  },
+  "C17": {
+    "name": "Gesloten voor voertuigen en samenstellen van voertuigen die, met inbegrip van de lading, langer zijn dan op het bord is aangegeven",
+    "short": "Gesloten voor voertuigen langer dan aangegeven",
+    "hint": "Reken de aanhangwagen en de lading mee.",
+    "look": "rond wit bord met rode rand, een aantal meters en een pijl naar links en rechts eronder",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C18",
+      "C19"
+    ]
+  },
+  "C18": {
+    "name": "Gesloten voor voertuigen die, met inbegrip van de lading, breder zijn dan op het bord is aangegeven",
+    "short": "Gesloten voor voertuigen breder dan aangegeven",
+    "hint": "Reken de lading mee. Je ziet dit ook bij smalle rijstroken langs wegwerk.",
+    "look": "rond wit bord met rode rand, een aantal meters en een zwarte punt links en rechts",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C17",
+      "C19"
+    ]
+  },
+  "C19": {
+    "name": "Gesloten voor voertuigen die, met inbegrip van de lading, hoger zijn dan op het bord is aangegeven",
+    "short": "Gesloten voor voertuigen hoger dan aangegeven",
+    "hint": "Reken de lading mee, zoals een dakkoffer of fietsen op het dak.",
+    "look": "rond wit bord met rode rand, een aantal meters en een zwarte punt boven en onder",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C17",
+      "C18",
+      "L1"
+    ]
+  },
+  "C20": {
+    "name": "Gesloten voor voertuigen waarvan de aslast hoger is dan op het bord is aangegeven",
+    "short": "Gesloten bij een hogere aslast dan aangegeven",
+    "hint": "Het gaat om het gewicht per as, niet om het hele voertuig.",
+    "look": "rond wit bord met rode rand, een aantal ton en een wielas eronder",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C21"
+    ]
+  },
+  "C21": {
+    "name": "Gesloten voor voertuigen en samenstellen van voertuigen, waarvan de totaalmassa of de som van de aslasten hoger is dan op het bord is aangegeven",
+    "short": "Gesloten voor voertuigen zwaarder dan aangegeven",
+    "hint": "Het gaat om het totale gewicht: voertuig, aanhangwagen en lading samen.",
+    "look": "rond wit bord met rode rand en een aantal ton",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C10",
+      "C20"
+    ]
+  },
+  "C22": {
+    "name": "Gesloten voor voertuigen met bepaalde gevaarlijke stoffen",
+    "short": "Gesloten voor bepaalde gevaarlijke stoffen",
+    "hint": "Alleen voor voertuigen met zulke lading, vooral bij tunnels. Met een gewone auto mag je er in.",
+    "look": "rond wit bord met rode rand en de achterkant van een rode vrachtauto",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "K14",
+      "C7"
+    ]
+  },
+  "C22e": {
+    "name": "Gesloten voor personenauto’s, bedrijfsauto’s, vrachtauto’s of autobussen vanwege emissie-eisen (milieuzone of nul-emissiezone)",
+    "short": "Milieuzone of nul-emissiezone",
+    "hint": "Op het onderbord staat wie er niet in mag: oude diesels, of bestel- en vrachtauto’s met uitstoot.",
+    "look": "rond wit bord met rode rand, een auto en rookwolkjes",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C22f",
+      "C12"
+    ],
+    "avoid": [
+      "C22e1",
+      "C22e5"
+    ]
+  },
+  "C22f": {
+    "name": "Einde geslotenverklaring vanwege emissie-eisen (milieuzone of nul-emissiezone)",
+    "short": "Einde milieuzone of nul-emissiezone",
+    "hint": "Vanaf hier mogen ook voertuigen met meer uitstoot weer rijden.",
+    "look": "rond wit bord met een grijze auto en rookwolkjes, met zwarte strepen erdoor",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "confusedWith": [
+      "C22e",
+      "C12"
+    ]
+  },
+  "C22e1": {
+    "name": "Onderbord bij C22e: nul-emissiezone voor bedrijfsauto’s en vrachtauto’s, toegankelijk voor emissieloze voertuigen",
+    "short": "Nul-emissiezone voor bestelauto’s en vrachtauto’s",
+    "hint": "Alleen bestel- en vrachtauto’s zonder uitstoot mogen erin; er zijn tijdelijke uitzonderingen. Met een personenauto mag je er gewoon in.",
+    "look": "wit onderbord met een bestelauto en een vrachtauto",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C22e5"
+    ],
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e4": {
+    "name": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s, toegankelijk voor emissieklasse 4 tot en met 6",
+    "short": "Milieuzone: geen dieselpersonenauto klasse 0 t/m 3",
+    "hint": "De getoonde emissieklassen worden geweigerd. Met een diesel van klasse 4 of hoger mag je erin.",
+    "look": "onderbord met het woord diesel, een personenauto en de cijfers 0 t/m 3",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e5": {
+    "name": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s, toegankelijk voor emissieklasse 5 en 6",
+    "short": "Milieuzone: geen dieselpersonenauto klasse 0 t/m 4",
+    "hint": "De getoonde emissieklassen worden geweigerd. Met een diesel van klasse 5 of 6 en met een benzineauto mag je erin.",
+    "look": "onderbord met het woord diesel, een personenauto en de cijfers 0 t/m 4",
+    "category": "Gesloten voor verkeer",
+    "confusedWith": [
+      "C22e1"
+    ],
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e6": {
+    "name": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s en bedrijfsauto’s, toegankelijk voor emissieklasse 4 tot en met 6",
+    "short": "Dieselauto en -bestelauto klasse 0 t/m 3 mogen er niet in",
+    "hint": "De getoonde emissieklassen worden geweigerd; klasse 4 en hoger mag erin.",
+    "look": "onderbord met het woord diesel, een personenauto, een bestelauto en de cijfers 0 t/m 3",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e7": {
+    "name": "Onderbord bij C22e: milieuzone voor dieselpersonenauto’s en bedrijfsauto’s, toegankelijk voor emissieklasse 5 en 6",
+    "short": "Dieselauto en -bestelauto klasse 0 t/m 4 mogen er niet in",
+    "hint": "De getoonde emissieklassen worden geweigerd; klasse 5 en 6 mogen erin.",
+    "look": "onderbord met het woord diesel, een personenauto, een bestelauto en de cijfers 0 t/m 4",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e8": {
+    "name": "Onderbord bij C22e: milieuzone voor vrachtauto’s, toegankelijk voor vrachtauto’s emissieklasse 6",
+    "short": "Dieselvrachtauto klasse 0 t/m 5 mag er niet in",
+    "hint": "Een dieselvrachtauto mag er alleen in met klasse 6. Voor personenauto's geldt dit onderbord niet.",
+    "look": "onderbord met het woord diesel, een vrachtauto en de cijfers 0 t/m 5",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e9": {
+    "name": "Onderbord bij C22e: milieuzone voor autobussen, toegankelijk voor autobussen emissieklasse 6",
+    "short": "Dieselbus klasse 0 t/m 5 mag er niet in",
+    "hint": "Een dieselbus mag er alleen in met klasse 6. Voor personenauto's geldt dit onderbord niet.",
+    "look": "onderbord met het woord diesel, een bus en de cijfers 0 t/m 5",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C22e10": {
+    "name": "Onderbord bij C22e: milieuzone voor vrachtauto’s en autobussen, toegankelijk voor vrachtauto’s en autobussen emissieklasse 6",
+    "short": "Dieselvrachtauto en -bus klasse 0 t/m 5 mogen er niet in",
+    "hint": "Een dieselvrachtauto of dieselbus mag er alleen in met klasse 6. Voor personenauto's geldt dit onderbord niet.",
+    "look": "onderbord met het woord diesel, een vrachtauto, een bus en de cijfers 0 t/m 5",
+    "category": "Gesloten voor verkeer",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "C22e"
+    ]
+  },
+  "C23-01": {
+    "name": "Spitsstrook open",
+    "short": "Spitsstrook open",
+    "hint": "De vluchtstrook is nu een gewone rijstrook. Rijd er, want ook hier houd je rechts.",
+    "look": "blauw bord met drie witte pijlen omhoog; de rechter staat achter een streep",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "C23-02",
+      "C23-03",
+      "L7"
+    ],
+    "avoid": [
+      "MTX-pijl-groen",
+      "L7"
+    ]
+  },
+  "C23-02": {
+    "name": "Spitsstrook vrijmaken",
+    "short": "Spitsstrook vrijmaken",
+    "hint": "De strook gaat zo dicht. Ga naar links zodra dat veilig kan.",
+    "look": "blauw bord met twee witte pijlen omhoog; achter een streep een pijl die naar links buigt",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "C23-01",
+      "C23-03",
+      "L5"
+    ],
+    "avoid": [
+      "MTX-pijl-wit",
+      "L5"
+    ]
+  },
+  "C23-03": {
+    "name": "Einde spitsstrook",
+    "short": "Einde spitsstrook",
+    "hint": "Vanaf hier is het weer een vluchtstrook, alleen voor noodgevallen.",
+    "look": "blauw bord met drie witte pijlen omhoog; door de rechter staat een rode streep",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "C23-01",
+      "C23-02"
+    ],
+    "avoid": [
+      "L5",
+      "MTX-kruis-rood"
+    ]
+  },
+  "L4": {
+    "name": "Voorsorteren",
+    "short": "Voorsorteren",
+    "hint": "Kies op tijd de rijstrook voor jouw richting. Op een strook met pijlen moet je die richting ook volgen.",
+    "look": "blauw bord met pijlen naar links, rechtdoor en rechtdoor of rechts",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "L6",
+      "L7",
+      "L5",
+      "K4",
+      "K11"
+    ],
+    "avoid": [
+      "L6"
+    ]
+  },
+  "L5": {
+    "name": "Einde rijstrook",
+    "short": "Einde rijstrook",
+    "hint": "Een rijstrook houdt op. Rits: laat om en om iemand invoegen.",
+    "look": "blauw bord met twee witte pijlen omhoog en een pijl die er van links naartoe buigt",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "L4",
+      "L6",
+      "L7",
+      "C23-02"
+    ],
+    "avoid": [
+      "MTX-pijl-wit",
+      "L7"
+    ]
+  },
+  "L6": {
+    "name": "Splitsing",
+    "short": "Splitsing van rijstroken",
+    "hint": "De rijstroken gaan uit elkaar. Kies op tijd de strook voor jouw richting.",
+    "look": "blauw bord met drie witte pijlen omhoog en rechts een pijl die afbuigt",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "L4",
+      "L7",
+      "L5"
+    ],
+    "avoid": [
+      "L4",
+      "L7"
+    ]
+  },
+  "L7": {
+    "name": "Aantal doorgaande rijstroken",
+    "short": "Aantal doorgaande rijstroken",
+    "hint": "Zoveel rijstroken gaan rechtdoor verder.",
+    "look": "blauw bord met drie gelijke witte pijlen omhoog",
+    "category": "Rijstroken",
+    "core": false,
+    "confusedWith": [
+      "L4",
+      "L6",
+      "L5",
+      "C23-01"
+    ],
+    "avoid": [
+      "L4"
+    ]
+  },
+  "L11": {
+    "name": "Verkeersbord geldt alleen voor de aangegeven rijstrook/rijstroken",
+    "short": "Verbod geldt alleen op de rijstrook met het bordje",
+    "hint": "Kijk bij welke pijl het rode bordje staat. Op de andere stroken geldt het niet.",
+    "look": "blauw bord met drie witte pijlen omhoog; in de linker staat een rood rond bordje",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "L12",
+      "L10",
+      "C7"
+    ],
+    "avoid": [
+      "L12"
+    ]
+  },
+  "L12": {
+    "name": "Verkeersbord geldt alleen voor de aangegeven rijstrook",
+    "short": "Verbod geldt voor de rijstrook onder de pijl",
+    "hint": "Het bord hangt boven één strook. Op de stroken ernaast geldt het niet.",
+    "look": "blauw bord met een rood rond bordje en een witte pijl omlaag",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "L11",
+      "L10"
+    ],
+    "avoid": [
+      "L11"
+    ]
+  },
+  "MTX-pijl-groen": {
+    "name": "Groene pijl: de rijstrook mag worden gebruikt",
+    "short": "Deze rijstrook mag je gebruiken",
+    "hint": "Een maximumsnelheid boven de strook betekent ook dat hij open is.",
+    "look": "donker matrixbord met een groene pijl omlaag",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "MTX-kruis-rood",
+      "MTX-pijl-wit"
+    ],
+    "avoid": [
+      "C23-01"
+    ]
+  },
+  "MTX-kruis-rood": {
+    "name": "Rood kruis: de rijstrook mag niet worden gebruikt. De vluchtstrook mag alleen in noodgevallen worden gebruikt",
+    "short": "Deze rijstrook is dicht",
+    "hint": "Je mag er niet rijden. Een vluchtstrook met rood kruis is alleen voor noodgevallen.",
+    "look": "donker matrixbord met een rood kruis",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "MTX-pijl-groen",
+      "MTX-pijl-wit"
+    ],
+    "avoid": [
+      "C23-02",
+      "C23-03",
+      "L5"
+    ]
+  },
+  "MTX-pijl-wit": {
+    "name": "Witte pijl: voorwaarschuwing rood kruis",
+    "short": "Strook gaat zo dicht: wissel van rijstrook",
+    "hint": "Verderop hangt een rood kruis. Ga in de richting van de pijl naar de andere strook.",
+    "look": "donker matrixbord met een witte pijl schuin naar beneden",
+    "category": "Rijstroken",
+    "confusedWith": [
+      "MTX-pijl-groen",
+      "MTX-kruis-rood"
+    ],
+    "avoid": [
+      "C23-02",
+      "L5"
+    ]
+  },
+  "MTX-50": {
+    "name": "Maximumsnelheid op een elektronisch signaleringsbord",
+    "short": "Matrixbord: maximaal 50 km/u",
+    "hint": "Dit is verplicht, geen advies. Vaak betekent het file of een ongeluk verderop.",
+    "look": "donker matrixbord met het getal 50 in witte lampjes",
+    "category": "Rijstroken",
+    "trainer": false,
+    "avoid": [
+      "A1",
+      "A3",
+      "MTX-pijl-groen"
+    ]
+  },
+  "E1": {
+    "name": "Parkeerverbod",
+    "short": "Parkeren verboden",
+    "hint": "Even stoppen om iemand in of uit te laten stappen mag wel. Het geldt alleen aan deze kant van de weg.",
+    "look": "rond blauw bord met rode rand en één rode streep",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "avoid": [
+      "E7"
+    ]
+  },
+  "E1-ZB": {
+    "name": "Parkeerverbod (begin zone)",
+    "short": "Begin van een zone waar je niet mag parkeren",
+    "hint": "Het geldt in alle straten tot ‘einde zone’. In parkeervakken mag het wel.",
+    "look": "wit bord met het woord zone en een rond blauw bord met rode rand en één rode streep",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1-ZE",
+      "E10"
+    ],
+    "avoid": [
+      "E1"
+    ]
+  },
+  "E1-ZE": {
+    "name": "Einde parkeerverbod (einde zone)",
+    "short": "Einde van een zone waar je niet mag parkeren",
+    "hint": "Vanaf hier gelden weer de gewone parkeerregels.",
+    "look": "wit bord met het woord zone en een grijs rond bord, met zwarte strepen erdoor",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1-ZB",
+      "E10",
+      "E11"
+    ]
+  },
+  "E2": {
+    "name": "Verbod stil te staan",
+    "short": "Stilstaan verboden",
+    "hint": "Ook even stoppen om iemand uit te laten stappen mag niet. Het geldt alleen aan deze kant van de weg.",
+    "look": "rond blauw bord met rode rand en een rood kruis",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1",
+      "E3"
+    ],
+    "avoid": [
+      "E1"
+    ]
+  },
+  "E3": {
+    "name": "Verbod fietsen en bromfietsen te plaatsen",
+    "short": "Fietsen en bromfietsen neerzetten verboden",
+    "hint": "Dit gaat niet over auto’s. Fietsen moeten ergens anders staan.",
+    "look": "rond blauw bord met rode rand, een rode streep, een fiets en een bromfiets",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1",
+      "E2"
+    ]
+  },
+  "E4": {
+    "name": "Parkeergelegenheid",
+    "short": "Parkeerplaats",
+    "hint": "Zijn er vakken, dan mag je alleen in een vak staan.",
+    "look": "vierkant blauw bord met een witte P",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1"
+    ]
+  },
+  "E5": {
+    "name": "Taxistandplaats",
+    "short": "Taxistandplaats",
+    "hint": "Alleen taxi’s mogen hier staan.",
+    "look": "blauw bord met een witte P en het woord taxi",
+    "category": "Parkeren en stilstaan",
+    "core": false,
+    "confusedWith": [
+      "E6",
+      "E9"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E6": {
+    "name": "Gehandicaptenparkeerplaats",
+    "short": "Gehandicaptenparkeerplaats",
+    "hint": "Alleen met een geldige gehandicaptenparkeerkaart, of met de auto waarvoor de plek is gereserveerd.",
+    "look": "blauw bord met een witte P en iemand in een rolstoel",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E9",
+      "E5"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E7": {
+    "name": "Gelegenheid bestemd voor het onmiddellijk laden en lossen van goederen",
+    "short": "Alleen direct laden en lossen",
+    "hint": "Parkeren mag hier niet. Stop alleen om meteen spullen in of uit te laden.",
+    "look": "blauw bord met een witte P, een vrachtauto en iemand met een steekwagen",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E8"
+    ],
+    "avoid": [
+      "E1"
+    ]
+  },
+  "E8": {
+    "name": "Parkeergelegenheid alleen bestemd voor de voertuigcategorie of groep voertuigen die op het bord is aangegeven",
+    "short": "Alleen personenauto’s parkeren",
+    "hint": "Het plaatje op het bord zegt welk soort voertuig er mag staan.",
+    "look": "blauw bord met een witte P en een personenauto",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E7",
+      "E8a",
+      "E8b",
+      "E8c"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E8a": {
+    "name": "Parkeergelegenheid alleen bestemd voor kampeerwagens",
+    "short": "Alleen campers parkeren",
+    "hint": "Met een gewone auto mag je hier niet parkeren.",
+    "look": "blauw bord met een witte P en een kampeerauto",
+    "category": "Parkeren en stilstaan",
+    "core": false,
+    "confusedWith": [
+      "E8",
+      "E8b",
+      "E8c"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E8b": {
+    "name": "Parkeergelegenheid voor het parkeren met twee wielen op het trottoir",
+    "short": "Parkeren met twee wielen op de stoep",
+    "hint": "Alleen waar dit bord staat, mag je half op de stoep parkeren.",
+    "look": "blauw bord met een witte P en een auto die schuin op een rand staat",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E8",
+      "E8a",
+      "E8c"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E8c": {
+    "name": "Parkeergelegenheid alleen bestemd voor het opladen van elektrische voertuigen",
+    "short": "Alleen parkeren om elektrisch te laden",
+    "hint": "Alleen als je echt laadt. Een elektrische auto zonder stekker hoort hier niet.",
+    "look": "blauw bord met een witte P, een laadpaal en een stekker",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E8",
+      "E8a",
+      "E8b",
+      "E9"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E9": {
+    "name": "Parkeergelegenheid alleen bestemd voor vergunninghouders",
+    "short": "Alleen parkeren met een vergunning",
+    "hint": "Zonder vergunning voor deze plek mag je er niet parkeren.",
+    "look": "blauw bord met een witte P en het woord vergunninghouders",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E6",
+      "E5",
+      "E8c"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E10": {
+    "name": "Parkeerschijf-zone met verplicht gebruik van parkeerschijf, tevens parkeerverbod indien er langer wordt geparkeerd dan de parkeerduur die op het bord is aangegeven",
+    "short": "Begin blauwe zone (parkeerschijf)",
+    "hint": "Parkeer op een aangegeven plek. Bij een blauwe streep hoort een parkeerschijf; staan er tijden onder, dan alleen op die uren.",
+    "look": "wit bord met het woord zone, een blauw vlak met een witte P, een schijf en max 2h",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E1-ZB",
+      "E1-ZE",
+      "E11"
+    ],
+    "avoid": [
+      "E1",
+      "E1-ZB",
+      "E4"
+    ]
+  },
+  "E11": {
+    "name": "Einde parkeerschijf-zone met verplicht gebruik van parkeerschijf",
+    "short": "Einde blauwe zone (parkeerschijf)",
+    "hint": "Vanaf hier is de parkeerschijf niet meer verplicht.",
+    "look": "wit bord met het woord zone, een grijs vlak met een P en max 2h, met zwarte strepen erdoor",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E10",
+      "E1-ZE"
+    ],
+    "avoid": [
+      "E1-ZE"
+    ]
+  },
+  "E12": {
+    "name": "Parkeergelegenheid ten behoeve van overstappers op het openbaar vervoer",
+    "short": "P+R: parkeren en overstappen op bus of trein",
+    "hint": "De plek is bedoeld voor wie verder reist met het openbaar vervoer.",
+    "look": "blauw bord met P+R in een wit vlak",
+    "category": "Parkeren en stilstaan",
+    "confusedWith": [
+      "E13",
+      "L3"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "E13": {
+    "name": "Parkeergelegenheid ten behoeve van carpoolers",
+    "short": "Carpoolplaats",
+    "hint": "Bedoeld om hier de auto te laten staan en samen verder te rijden.",
+    "look": "blauw bord met een witte P en het woord carpool",
+    "category": "Parkeren en stilstaan",
+    "core": false,
+    "confusedWith": [
+      "E12"
+    ],
+    "avoid": [
+      "E4"
+    ]
+  },
+  "F1": {
+    "name": "Verbod voor motorvoertuigen om elkaar onderling in te halen",
+    "short": "Inhalen verboden voor motorvoertuigen",
+    "hint": "Je mag geen auto, motor of trekker inhalen. Een fietser of bromfietser inhalen mag wel.",
+    "look": "rond wit bord met rode rand, links een rode auto en rechts een zwarte auto",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "avoid": [
+      "F3"
+    ]
+  },
+  "F2": {
+    "name": "Einde verbod voor motorvoertuigen om elkaar onderling in te halen",
+    "short": "Einde inhaalverbod voor motorvoertuigen",
+    "hint": "Inhalen mag weer, als het veilig kan en de streep het toelaat.",
+    "look": "rond wit bord met twee grijze auto’s en zwarte strepen erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "F1",
+      "F3",
+      "F4",
+      "F8"
+    ],
+    "avoid": [
+      "F4"
+    ]
+  },
+  "F3": {
+    "name": "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+    "short": "Inhalen verboden voor vrachtauto’s",
+    "hint": "Met een personenauto mag je hier wel inhalen.",
+    "look": "rond wit bord met rode rand, links een rode vrachtauto en rechts een zwarte auto",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "C7",
+      "F21",
+      "F1",
+      "F2",
+      "F4"
+    ]
+  },
+  "F4": {
+    "name": "Einde verbod voor vrachtauto's om motorvoertuigen in te halen",
+    "short": "Einde inhaalverbod voor vrachtauto’s",
+    "hint": "Vrachtauto’s mogen weer inhalen. Verwacht dat er een naar links komt.",
+    "look": "rond wit bord met een grijze vrachtauto, een grijze auto en zwarte strepen erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F1",
+      "F2",
+      "F3"
+    ]
+  },
+  "F8": {
+    "name": "Einde van alle door verkeersborden aangegeven verboden",
+    "short": "Einde van alle verboden op vaste borden",
+    "hint": "Bijvoorbeeld een lagere snelheid of een inhaalverbod stopt hier. De gewone verkeersregels blijven gelden.",
+    "look": "rond wit bord met alleen drie zwarte strepen schuin erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "F2",
+      "F9",
+      "A2"
+    ],
+    "avoid": [
+      "A2",
+      "F2",
+      "F4",
+      "A1-30-ZE",
+      "A1-60-ZE"
+    ]
+  },
+  "F9": {
+    "name": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden",
+    "short": "Einde van alle verboden op matrixborden",
+    "hint": "De maximumsnelheid op de matrixborden stopt hier. Vaste borden blijven gelden.",
+    "look": "donker elektronisch bord met een vierkant van lampjes en een schuine streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "F8",
+      "A2"
+    ],
+    "avoid": [
+      "A2"
+    ]
+  },
+  "F10": {
+    "name": "Stop. In het bord kan worden aangegeven door wie of waarom het bord wordt toegepast",
+    "short": "Stop, bijvoorbeeld voor politie of douane",
+    "hint": "Je moet stoppen. In het bord kan staan door wie of waarom.",
+    "look": "rond wit bord met rode rand en een zwarte liggende balk",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "C1",
+      "C2"
+    ]
+  },
+  "F11": {
+    "name": "Verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines",
+    "short": "Verplichte strook voor trekkers",
+    "hint": "Trekkers en andere langzame motorvoertuigen moeten hier rijden, zodat jij ze kunt inhalen.",
+    "look": "rond blauw bord met een witte trekker",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "C8",
+      "C9",
+      "F12"
+    ]
+  },
+  "F12": {
+    "name": "Einde verplicht gebruik passeerbaan of passeerstrook (rijbaan of -strook om ingehaald te kunnen worden), uitsluitend bestemd voor landbouw- en bosbouwtrekkers, motorrijtuigen met beperkte snelheid en mobiele machines",
+    "short": "Einde strook voor trekkers",
+    "hint": "De trekker komt weer op jouw rijbaan. Geef hem de ruimte.",
+    "look": "rond blauw bord met een witte trekker en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F11"
+    ]
+  },
+  "F13": {
+    "name": "Rijbaan of -strook uitsluitend ten behoeve van lijnbussen",
+    "short": "Busbaan of busstrook",
+    "hint": "Alleen voor lijnbussen. Met de auto mag je er niet rijden.",
+    "look": "rond blauw bord met een witte bus",
+    "category": "Inhalen en aparte rijbanen",
+    "confusedWith": [
+      "F14",
+      "L3",
+      "F17",
+      "F18"
+    ]
+  },
+  "F14": {
+    "name": "Einde busbaan of -strook",
+    "short": "Einde busbaan of busstrook",
+    "hint": "De aparte baan voor bussen stopt. Houd rekening met een bus die invoegt.",
+    "look": "rond blauw bord met een witte bus en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F13",
+      "L3"
+    ]
+  },
+  "F15": {
+    "name": "Rijbaan of -strook uitsluitend ten behoeve van trams",
+    "short": "Trambaan of tramstrook",
+    "hint": "Alleen voor trams. Met de auto mag je er niet rijden.",
+    "look": "rond blauw bord met een witte tram",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F16",
+      "J14"
+    ]
+  },
+  "F16": {
+    "name": "Einde trambaan of -strook",
+    "short": "Einde trambaan of tramstrook",
+    "hint": "De aparte baan voor trams stopt. Let op: de tram kan op jouw rijbaan verder rijden.",
+    "look": "rond blauw bord met een witte tram en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F15",
+      "J14"
+    ]
+  },
+  "F17": {
+    "name": "Rijbaan of -strook uitsluitend ten behoeve van lijnbussen en trams",
+    "short": "Baan voor bussen en trams",
+    "hint": "Alleen voor lijnbussen en trams. Met de auto mag je er niet rijden.",
+    "look": "rond blauw bord met een witte tram boven een witte bus",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F18",
+      "F13"
+    ],
+    "avoid": [
+      "F13",
+      "F15"
+    ]
+  },
+  "F18": {
+    "name": "Einde bus- en trambaan of -strook",
+    "short": "Einde baan voor bussen en trams",
+    "hint": "De aparte baan stopt. Bussen en trams kunnen op jouw rijbaan komen.",
+    "look": "rond blauw bord met een witte tram, een witte bus en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F17",
+      "F13"
+    ],
+    "avoid": [
+      "F14",
+      "F16"
+    ]
+  },
+  "F19": {
+    "name": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s en lijnbussen",
+    "short": "Baan voor vrachtauto’s en bussen",
+    "hint": "Alleen voor vrachtauto’s en lijnbussen. Met de auto mag je er niet rijden.",
+    "look": "rond blauw bord met een witte vrachtauto boven een witte bus",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F20",
+      "F21"
+    ],
+    "avoid": [
+      "F13",
+      "F21"
+    ]
+  },
+  "F20": {
+    "name": "Einde rijbaan of -strook voor vrachtauto’s en lijnbussen",
+    "short": "Einde baan voor vrachtauto’s en bussen",
+    "hint": "De aparte baan stopt. Vrachtauto’s en bussen kunnen op jouw rijbaan komen.",
+    "look": "rond blauw bord met een witte vrachtauto, een witte bus en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F19",
+      "F21"
+    ],
+    "avoid": [
+      "F14",
+      "F22"
+    ]
+  },
+  "F21": {
+    "name": "Rijbaan of -strook uitsluitend ten behoeve van vrachtauto’s",
+    "short": "Baan voor vrachtauto’s",
+    "hint": "Alleen voor vrachtauto’s. Een rood rond bord met een vrachtauto is juist een verbod.",
+    "look": "rond blauw bord met een witte vrachtauto",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "C7",
+      "F3",
+      "F19",
+      "F20",
+      "F22"
+    ]
+  },
+  "F22": {
+    "name": "Einde rijbaan of -strook voor vrachtauto’s",
+    "short": "Einde baan voor vrachtauto’s",
+    "hint": "De aparte baan stopt. Vrachtauto’s kunnen op jouw rijbaan komen.",
+    "look": "rond blauw bord met een witte vrachtauto en een rode streep erdoor",
+    "category": "Inhalen en aparte rijbanen",
+    "core": false,
+    "confusedWith": [
+      "F21"
+    ]
+  },
+  "G1": {
+    "name": "Autosnelweg",
+    "short": "Autosnelweg",
+    "hint": "Je mag maximaal 130, tenzij borden anders aangeven. Keren, achteruitrijden en stoppen zijn verboden.",
+    "look": "blauw bord met een witte weg in twee helften onder een viaduct",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G2",
+      "G3",
+      "G4"
+    ]
+  },
+  "G2": {
+    "name": "Einde Autosnelweg",
+    "short": "Einde autosnelweg",
+    "hint": "Let op je snelheid: na lang hard rijden voelt 80 of 50 veel langzamer.",
+    "look": "blauw bord met een witte weg en een viaduct, met een rode streep erdoor",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G1",
+      "G3"
+    ]
+  },
+  "G3": {
+    "name": "Autoweg",
+    "short": "Autoweg",
+    "hint": "Je mag maximaal 100, tenzij borden anders aangeven. Er kunnen kruispunten en tegenliggers zijn.",
+    "look": "vierkant blauw bord met de voorkant van een witte auto",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "C6",
+      "G1",
+      "G2",
+      "G4"
+    ]
+  },
+  "G4": {
+    "name": "Einde autoweg",
+    "short": "Einde autoweg",
+    "hint": "Buiten de bebouwde kom mag je nu 80, tenzij borden anders aangeven.",
+    "look": "vierkant blauw bord met een witte auto en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G3",
+      "G1"
+    ]
+  },
+  "G5": {
+    "name": "Erf",
+    "short": "Erf",
+    "hint": "Rijd hooguit 15. Voetgangers mogen de hele weg gebruiken en parkeren mag alleen op aangegeven plekken.",
+    "look": "blauw bord met spelende mensen, een auto en een huis",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G6",
+      "H1",
+      "J21",
+      "FIETSSTRAAT",
+      "G11"
+    ],
+    "avoid": [
+      "J21"
+    ]
+  },
+  "G6": {
+    "name": "Einde erf",
+    "short": "Einde erf",
+    "hint": "Verlaat je het erf over een uitrit, dan laat je al het andere verkeer voorgaan.",
+    "look": "blauw bord met spelende mensen, een auto en een huis, met een rode streep erdoor",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G5",
+      "H1"
+    ]
+  },
+  "G7": {
+    "name": "Voetpad",
+    "short": "Voetpad",
+    "hint": "Alleen voor voetgangers. Rijden en parkeren met de auto mag er niet.",
+    "look": "rond blauw bord met een volwassene en een kind",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "C16",
+      "J23",
+      "G8",
+      "L2"
+    ],
+    "avoid": [
+      "J23"
+    ]
+  },
+  "G8": {
+    "name": "Einde voetpad",
+    "short": "Einde voetpad",
+    "hint": "Voetgangers kunnen vanaf hier op een andere plek van de weg lopen.",
+    "look": "rond blauw bord met een volwassene, een kind en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "core": false,
+    "confusedWith": [
+      "G7",
+      "L2",
+      "L19",
+      "L18"
+    ]
+  },
+  "G9": {
+    "name": "Ruiterpad",
+    "short": "Ruiterpad",
+    "hint": "Ruiters moeten dit pad gebruiken. Met de auto mag je er niet op.",
+    "look": "rond blauw bord met een ruiter op een paard",
+    "category": "Soorten wegen",
+    "core": false,
+    "confusedWith": [
+      "G10"
+    ]
+  },
+  "G10": {
+    "name": "Einde ruiterpad",
+    "short": "Einde ruiterpad",
+    "hint": "Ruiters kunnen vanaf hier op de rijbaan of in de berm rijden.",
+    "look": "rond blauw bord met een ruiter op een paard en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "core": false,
+    "confusedWith": [
+      "G9"
+    ]
+  },
+  "G11": {
+    "name": "Verplicht fietspad",
+    "short": "Verplicht fietspad",
+    "hint": "Fietsers moeten hier rijden. Bromfietsers mogen er niet op en rijden dus bij jou op de rijbaan.",
+    "look": "rond blauw bord met een witte fiets",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "C14",
+      "G12",
+      "G13",
+      "G12a",
+      "G12b",
+      "FIETSSTRAAT",
+      "G5"
+    ]
+  },
+  "G12": {
+    "name": "Einde verplicht fietspad",
+    "short": "Einde verplicht fietspad",
+    "hint": "Verwacht fietsers op de rijbaan.",
+    "look": "rond blauw bord met een witte fiets en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G11",
+      "G13",
+      "C14"
+    ]
+  },
+  "G12a": {
+    "name": "Fiets/bromfietspad",
+    "short": "Fiets- en bromfietspad",
+    "hint": "Fietsers én bromfietsers moeten hier rijden, niet op de rijbaan.",
+    "look": "rond blauw bord met een witte bromfiets boven een witte fiets",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "C15",
+      "G12b",
+      "G11"
+    ],
+    "avoid": [
+      "G11"
+    ]
+  },
+  "G12b": {
+    "name": "Einde fiets/bromfietspad",
+    "short": "Einde fiets- en bromfietspad",
+    "hint": "Verwacht fietsers en bromfietsers op de rijbaan.",
+    "look": "rond blauw bord met een witte bromfiets, een witte fiets en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G12a",
+      "G11"
+    ],
+    "avoid": [
+      "G12"
+    ]
+  },
+  "G13": {
+    "name": "Onverplicht fietspad",
+    "short": "Onverplicht fietspad",
+    "hint": "Fietsers mogen dit pad gebruiken, maar het hoeft niet. Je kunt ze dus ook op de rijbaan tegenkomen.",
+    "look": "klein liggend blauw bord met het woord fietspad",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G11",
+      "G12",
+      "C14",
+      "G14"
+    ]
+  },
+  "G14": {
+    "name": "Einde onverplicht fietspad",
+    "short": "Einde onverplicht fietspad",
+    "hint": "Fietsers rijden vanaf hier op de rijbaan.",
+    "look": "klein liggend blauw bord met het woord fietspad en een rode streep erdoor",
+    "category": "Soorten wegen",
+    "core": false,
+    "confusedWith": [
+      "G13"
+    ]
+  },
+  "L8": {
+    "name": "Doodlopende weg",
+    "short": "Doodlopende weg",
+    "hint": "Aan het eind kun je niet verder. Je moet er dezelfde weg terug.",
+    "look": "blauw bord met een witte streep omhoog en een rode balk erbovenop",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "L9"
+    ]
+  },
+  "L9": {
+    "name": "Vooraanduiding doodlopende weg",
+    "short": "Zijweg rechts loopt dood",
+    "hint": "Rechtdoor kun je gewoon verder. De rode balk staat aan de kant die doodloopt.",
+    "look": "blauw bord met een witte pijl omhoog en naar rechts een streep met een rode balk",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "L8"
+    ],
+    "avoid": [
+      "L8"
+    ]
+  },
+  "FIETSSTRAAT": {
+    "name": "Fietsstraat, auto te gast. Geen bord uit het RVV 1990",
+    "short": "Fietsstraat",
+    "hint": "Fietsers zijn hier de hoofdgebruikers. De gewone regels blijven gelden, want dit bord staat niet in de wet.",
+    "look": "blauw bord met een fietser voor een rode auto en de woorden fietsstraat, auto te gast",
+    "category": "Soorten wegen",
+    "confusedWith": [
+      "G11",
+      "G5"
+    ]
+  },
+  "J1": {
+    "name": "Slecht wegdek",
+    "short": "Slecht wegdek",
+    "hint": "Rem voor de hobbels, niet erop. Houd je stuur goed vast.",
+    "look": "witte driehoek met rode rand en een zwarte streep met bulten",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J38",
+      "J25"
+    ]
+  },
+  "J2": {
+    "name": "Bocht naar rechts",
+    "short": "Bocht naar rechts",
+    "hint": "Rem vóór de bocht en rijd er rustig doorheen.",
+    "look": "witte driehoek met rode rand en een zwarte pijl die naar rechts buigt",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J3",
+      "J4",
+      "J5"
+    ]
+  },
+  "J3": {
+    "name": "Bocht naar links",
+    "short": "Bocht naar links",
+    "hint": "Rem vóór de bocht en houd rechts, dan snijd je geen tegenligger af.",
+    "look": "witte driehoek met rode rand en een zwarte pijl die naar links buigt",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J2",
+      "J4",
+      "J5"
+    ]
+  },
+  "J4": {
+    "name": "S-bocht(en), eerst naar rechts",
+    "short": "S-bocht, eerst naar rechts",
+    "hint": "Er volgen meer bochten. De onderkant van de pijl wijst de eerste bocht aan.",
+    "look": "witte driehoek met rode rand en een zwarte slingerpijl, eerst naar rechts",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J2",
+      "J3",
+      "J5",
+      "J20"
+    ],
+    "avoid": [
+      "J2",
+      "J3"
+    ]
+  },
+  "J5": {
+    "name": "S-bocht(en), eerst naar links",
+    "short": "S-bocht, eerst naar links",
+    "hint": "Er volgen meer bochten. De onderkant van de pijl wijst de eerste bocht aan.",
+    "look": "witte driehoek met rode rand en een zwarte slingerpijl, eerst naar links",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "avoid": [
+      "J3",
+      "J2"
+    ]
+  },
+  "J6": {
+    "name": "Steile helling",
+    "short": "Steile helling omhoog",
+    "hint": "Schakel op tijd terug, zodat de auto genoeg kracht houdt.",
+    "look": "witte driehoek met rode rand en een zwarte helling met percentage, oplopend naar rechts",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J7"
+    ]
+  },
+  "J7": {
+    "name": "Gevaarlijke daling",
+    "short": "Steile daling omlaag",
+    "hint": "Rijd in een lage versnelling en rem op de motor, anders worden je remmen te heet.",
+    "look": "witte driehoek met rode rand en een zwarte helling met percentage, aflopend naar rechts",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J6"
+    ]
+  },
+  "J9": {
+    "name": "Rotonde",
+    "short": "Rotonde in aantocht",
+    "hint": "Minder snelheid. Dit is een waarschuwing; op de rotonde zelf staat een blauw bord.",
+    "look": "witte driehoek met rode rand en drie zwarte pijlen in een cirkel",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "D1",
+      "D7"
+    ],
+    "avoid": [
+      "D1"
+    ]
+  },
+  "J10": {
+    "name": "Overweg met slagbomen",
+    "short": "Overweg met slagbomen",
+    "hint": "Rijd er alleen op als je er meteen weer af kunt.",
+    "look": "witte driehoek met rode rand en een zwart hek",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J11",
+      "J15"
+    ],
+    "avoid": [
+      "J12",
+      "J13"
+    ]
+  },
+  "J11": {
+    "name": "Overweg zonder slagbomen",
+    "short": "Overweg zonder slagbomen",
+    "hint": "Kijk zelf goed naar links en rechts. De trein gaat altijd voor.",
+    "look": "witte driehoek met rode rand en een zwarte stoomlocomotief",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J10",
+      "J14"
+    ],
+    "avoid": [
+      "J12",
+      "J13"
+    ]
+  },
+  "J12": {
+    "name": "Overweg met enkel spoor",
+    "short": "Overweg met één spoor",
+    "hint": "Dit kruis staat bij de overweg zelf. De trein gaat altijd voor.",
+    "look": "rood-witte paal met één liggend kruis",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J13"
+    ],
+    "avoid": [
+      "J10",
+      "J11"
+    ]
+  },
+  "J13": {
+    "name": "Overweg met twee of meer sporen",
+    "short": "Overweg met twee of meer sporen",
+    "hint": "Na de eerste trein kan er nog een komen. Wacht tot de lichten uit zijn.",
+    "look": "rood-witte paal met een dubbel liggend kruis",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J12"
+    ],
+    "avoid": [
+      "J10",
+      "J11"
+    ]
+  },
+  "J14": {
+    "name": "Tram(kruising)",
+    "short": "Tram kruist de weg",
+    "hint": "Op een kruispunt zonder borden of lichten gaat de tram altijd voor, ook van links.",
+    "look": "witte driehoek met rode rand en een zwarte tram",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "F15",
+      "F16",
+      "J11"
+    ]
+  },
+  "J15": {
+    "name": "Beweegbare brug",
+    "short": "Beweegbare brug",
+    "hint": "De brug kan opengaan. Stop bij rood licht en rijd niet tussen de slagbomen door.",
+    "look": "witte driehoek met rode rand en een brug die openstaat boven water",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J10",
+      "J26"
+    ]
+  },
+  "J16": {
+    "name": "Werk in uitvoering",
+    "short": "Werk in uitvoering",
+    "hint": "Verwacht mensen op de weg, smalle stroken en een lagere snelheid.",
+    "look": "witte driehoek met rode rand en iemand met een schep",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J37",
+      "J25"
+    ]
+  },
+  "J17": {
+    "name": "Rijbaanversmalling",
+    "short": "Weg wordt smaller aan beide kanten",
+    "hint": "Minder snelheid en kijk ver vooruit naar tegenliggers.",
+    "look": "witte driehoek met rode rand en twee strepen die naar elkaar toe gaan",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J18",
+      "J19",
+      "J29",
+      "C5"
+    ],
+    "avoid": [
+      "J18",
+      "J19"
+    ]
+  },
+  "J18": {
+    "name": "Rijbaanversmalling rechts",
+    "short": "Weg wordt smaller aan de rechterkant",
+    "hint": "Rijd op tijd iets naar links, maar let op tegenliggers.",
+    "look": "witte driehoek met rode rand en twee strepen; de rechter buigt naar binnen",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J17",
+      "J19"
+    ]
+  },
+  "J19": {
+    "name": "Rijbaanversmalling links",
+    "short": "Weg wordt smaller aan de linkerkant",
+    "hint": "De linkerkant valt weg. Let extra op verkeer dat naar jouw kant komt.",
+    "look": "witte driehoek met rode rand en twee strepen; de linker buigt naar binnen",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J17",
+      "J18"
+    ]
+  },
+  "J20": {
+    "name": "Slipgevaar",
+    "short": "Slipgevaar",
+    "hint": "Rijd langzamer en stuur en rem rustig, zeker bij nat weer.",
+    "look": "witte driehoek met rode rand en een auto met slingersporen",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J4",
+      "J36",
+      "J31"
+    ]
+  },
+  "J21": {
+    "name": "Kinderen",
+    "short": "Kinderen",
+    "hint": "Een school of speelplek is dichtbij. Kinderen kunnen ineens oversteken.",
+    "look": "witte driehoek met rode rand en twee rennende kinderen",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "G5",
+      "J23",
+      "J22",
+      "J24"
+    ],
+    "avoid": [
+      "J23"
+    ]
+  },
+  "J22": {
+    "name": "Voetgangersoversteekplaats",
+    "short": "Zebrapad in aantocht",
+    "hint": "Dit is de waarschuwing vooraf. Een vierkant blauw bord staat bij het zebrapad zelf.",
+    "look": "witte driehoek met rode rand en iemand die over witte en zwarte strepen loopt",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J21",
+      "J23",
+      "J24",
+      "L2"
+    ],
+    "avoid": [
+      "J23",
+      "L2"
+    ]
+  },
+  "J23": {
+    "name": "Voetgangers",
+    "short": "Voetgangers op of langs de weg",
+    "hint": "Er lopen mensen op of langs de weg. Er is geen zebrapad.",
+    "look": "witte driehoek met rode rand en een lopend persoon",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "C16",
+      "G7",
+      "J21",
+      "J22",
+      "J24"
+    ]
+  },
+  "J24": {
+    "name": "Fietsers en bromfietsers",
+    "short": "Fietsers en bromfietsers",
+    "hint": "Ze kunnen hier oversteken of op de rijbaan komen.",
+    "look": "witte driehoek met rode rand en een zwarte fiets",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J21",
+      "J23",
+      "J22"
+    ]
+  },
+  "J25": {
+    "name": "Losliggende stenen",
+    "short": "Losse stenen",
+    "hint": "Rijd langzamer en houd meer afstand, want steentjes kunnen je voorruit raken.",
+    "look": "witte driehoek met rode rand en een auto die steentjes opspat",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J16",
+      "J37",
+      "J1"
+    ]
+  },
+  "J26": {
+    "name": "Kade of rivieroever",
+    "short": "Kade of oever",
+    "hint": "Er is vaak geen hek. Let extra op bij donker en mist.",
+    "look": "witte driehoek met rode rand en een auto die van een kant in het water valt",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J15"
+    ]
+  },
+  "J27": {
+    "name": "Groot wild",
+    "short": "Overstekend wild",
+    "hint": "Vooral in de schemer. Na het eerste dier volgen er vaak meer.",
+    "look": "witte driehoek met rode rand en een springend hert",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J28"
+    ]
+  },
+  "J28": {
+    "name": "Vee",
+    "short": "Vee",
+    "hint": "Rijd er langzaam langs en toeter niet.",
+    "look": "witte driehoek met rode rand en een koe",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J27"
+    ]
+  },
+  "J29": {
+    "name": "Tegenliggers",
+    "short": "Tegenliggers",
+    "hint": "Vanaf hier komt er weer verkeer van de andere kant, bijvoorbeeld na een eenrichtingsweg.",
+    "look": "witte driehoek met rode rand, een pijl omlaag en een pijl omhoog",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "C5",
+      "F6",
+      "J17"
+    ],
+    "avoid": [
+      "C5"
+    ]
+  },
+  "J30": {
+    "name": "Laagvliegende vliegtuigen",
+    "short": "Laagvliegende vliegtuigen",
+    "hint": "Schrik niet van plotseling lawaai boven de weg.",
+    "look": "witte driehoek met rode rand en een vliegtuig",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J31"
+    ]
+  },
+  "J31": {
+    "name": "Zijwind",
+    "short": "Zijwind",
+    "hint": "Houd je stuur stevig vast, vooral op bruggen, bij het inhalen van een vrachtauto en met een aanhanger.",
+    "look": "witte driehoek met rode rand en een windzak",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J20",
+      "J36",
+      "J30"
+    ]
+  },
+  "J32": {
+    "name": "Verkeerslichten",
+    "short": "Verkeerslichten in aantocht",
+    "hint": "Je verwacht ze hier misschien niet. Rijd zo dat je op tijd kunt stoppen.",
+    "look": "witte driehoek met rode rand en drie gekleurde rondjes onder elkaar",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J33"
+    ]
+  },
+  "J33": {
+    "name": "File",
+    "short": "File",
+    "hint": "Rem op tijd en zet je alarmlichten aan als het verkeer voor je plotseling stilstaat.",
+    "look": "witte driehoek met rode rand en drie auto’s achter elkaar",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J32",
+      "J34"
+    ]
+  },
+  "J34": {
+    "name": "Ongeval",
+    "short": "Ongeval",
+    "hint": "Minder snelheid, laat ruimte voor hulpdiensten en kijk naar de weg, niet naar het ongeval.",
+    "look": "witte driehoek met rode rand en een auto op zijn kant",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J33"
+    ]
+  },
+  "J35": {
+    "name": "Slecht zicht door sneeuw, regen of mist",
+    "short": "Slecht zicht door sneeuw, regen of mist",
+    "hint": "Rijd langzamer en houd meer afstand. Zet je dimlicht aan.",
+    "look": "witte driehoek met rode rand en een auto met schuine stippellijnen",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J36"
+    ]
+  },
+  "J36": {
+    "name": "IJzel of sneeuw",
+    "short": "IJzel of sneeuw",
+    "hint": "De weg kan glad zijn. Rem, stuur en geef gas heel rustig.",
+    "look": "witte driehoek met rode rand en een zwart ijskristal",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J20",
+      "J31",
+      "J35"
+    ],
+    "avoid": [
+      "J20"
+    ]
+  },
+  "J37": {
+    "name": "Gevaar (de aard van het gevaar is aangegeven op het onderbord)",
+    "short": "Gevaar, kijk op het onderbord",
+    "hint": "Op het onderbord staat welk gevaar het is.",
+    "look": "witte driehoek met rode rand en een zwart uitroepteken",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J16",
+      "J25",
+      "J8"
+    ]
+  },
+  "J38": {
+    "name": "Verkeersdrempel",
+    "short": "Verkeersdrempel",
+    "hint": "Rem voor de drempel en rijd er rustig overheen.",
+    "look": "witte driehoek met rode rand en één zwarte bult",
+    "category": "Waarschuwing",
+    "confusedWith": [
+      "J1",
+      "J39"
+    ]
+  },
+  "J39": {
+    "name": "Waarschuwing voor elektrische in- en uitschuifbare paal in de rijbaan (poller) waarmee toegankelijkheid van straten en gebieden kan worden geregeld",
+    "short": "Beweegbare paal in de weg",
+    "hint": "De paal kan omhoogkomen. Rijd er nooit vlak achter een ander aan overheen.",
+    "look": "witte driehoek met rode rand en een auto die op een paal botst",
+    "category": "Waarschuwing",
+    "core": false,
+    "confusedWith": [
+      "J38"
+    ]
+  },
+  "K1": {
+    "name": "Lage beslissingwegwijzer langs autosnelweg voor de doorgaande richting, met interlokale doelen en routenummer autosnelweg",
+    "short": "Rechtdoor over de snelweg",
+    "hint": "Het rode vlakje is het nummer van de autosnelweg. De getallen zijn kilometers.",
+    "look": "blauw bord met een pijl omhoog, twee plaatsnamen met kilometers en een rood vlakje A44",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K2",
+      "K4",
+      "K6"
+    ],
+    "avoid": [
+      "K4",
+      "K6"
+    ]
+  },
+  "K2": {
+    "name": "Voorwegwijzer langs autosnelweg voor de afgaande richting, met afstandaanduiding, afritnummer, interlokale doelen (bovenste doel = afritnaam), verwijzing naar vliegveld/luchthaven en routenummer niet-autosnelweg",
+    "short": "Afrit in aantocht",
+    "hint": "Boven staat het nummer van de afrit. Kies op tijd de rechterrijstrook.",
+    "look": "blauw bord met een schuine pijl, het cijfer 7, plaatsnamen en een geel vlakje N470",
+    "category": "Bewegwijzering",
+    "confusedWith": [
+      "K1",
+      "K4",
+      "K3"
+    ]
+  },
+  "K3": {
+    "name": "Beslissingswegwijzer langs autosnelweg voor de afgaande richting naar een verzorgingsplaats, met de naam van de parkeerplaats en symbolen die de aard van de voorzieningen aangeven",
+    "short": "Afslag naar een verzorgingsplaats",
+    "hint": "De plaatjes laten zien wat er is, zoals eten en brandstof.",
+    "look": "blauw bord met een schuine pijl, een P, bestek en een benzinepomp",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K2"
+    ],
+    "avoid": [
+      "K2"
+    ]
+  },
+  "K4": {
+    "name": "Hoge beslissingswegwijzer langs autosnelweg met rijstrookpaneel voor de doorgaande richting en aftakkingspaneel voor de afgaande richting, met interlokale doelen, routenummers autosnelwegen en Europese hoofdroutes",
+    "short": "Welke rijstrook naar welke stad",
+    "hint": "Het bord hangt boven de weg. Kies de rijstrook onder jouw bestemming.",
+    "look": "breed blauw bord met twee plaatsnamen, een rood en een groen vlakje en pijlen omhoog",
+    "category": "Bewegwijzering",
+    "confusedWith": [
+      "K1",
+      "K2",
+      "K11",
+      "L4"
+    ],
+    "avoid": [
+      "K11",
+      "L4",
+      "L6",
+      "K1"
+    ]
+  },
+  "K5": {
+    "name": "Voorwegwijzer langs niet-autosnelweg, met interlokale doelen, routenummers, viaductsymbool en aanduiding industrieterrein",
+    "short": "Overzicht van het volgende knooppunt",
+    "hint": "Je ziet vooraf bij welke afslag je de snelweg op kunt.",
+    "look": "blauw bord met een plattegrond van pijlen, plaatsnamen en rode en gele vlakjes",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K10",
+      "K11"
+    ],
+    "avoid": [
+      "K2",
+      "K6",
+      "K10"
+    ]
+  },
+  "K6": {
+    "name": "Beslissingswegwijzer langs niet-autosnelweg met interlokale doelen en routenummer niet-autosnelweg",
+    "short": "Wegwijzer op een gewone weg",
+    "hint": "Een geel vlakje met een N is geen autosnelweg. De pijl wijst de afslag aan.",
+    "look": "twee blauwe pijlborden aan een paal, met plaatsnamen en een geel vlakje N212",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K1"
+    ],
+    "avoid": [
+      "K1",
+      "K5",
+      "K10"
+    ]
+  },
+  "K7": {
+    "name": "Wegwijzer voor fietsers en bromfietsers (handwijzer), met lokaal doel, interlokaal doel, stedelijk fietsroutenummer (boven), en met interlokale doelen en interlokaal fietsroutenummer (onder)",
+    "short": "Wegwijzer voor fietsers met pijlvorm",
+    "hint": "Rode letters op wit zijn voor fietsers. Volg deze niet met de auto.",
+    "look": "twee witte pijlborden met rode letters en een fietsroutenummer",
+    "category": "Bewegwijzering",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "K8"
+    ]
+  },
+  "K8": {
+    "name": "Wegwijzer voor fietsers en bromfietsers (stapelbord), met interlokale doelen en een via een alternatieve route te bereiken doel (cursief)",
+    "short": "Wegwijzer voor fietsers met twee vlakken",
+    "hint": "Rode letters op wit zijn voor fietsers. Volg deze niet met de auto.",
+    "look": "wit bord met rode letters, pijlen en fietsjes",
+    "category": "Bewegwijzering",
+    "core": false,
+    "trainer": false,
+    "avoid": [
+      "K7"
+    ]
+  },
+  "K9": {
+    "name": "Omleiding. Maatregel op voorwegwijzer langs niet-autosnelweg",
+    "short": "Bestemming doorgestreept: volg de gele borden",
+    "hint": "De gewone route is dicht. De omleiding staat op geel.",
+    "look": "blauw bord met pijlen; één plaatsnaam is geel doorgestreept en staat eronder op geel",
+    "category": "Bewegwijzering",
+    "confusedWith": [
+      "OMLEIDING"
+    ],
+    "avoid": [
+      "OMLEIDING",
+      "K5",
+      "K6"
+    ]
+  },
+  "K10": {
+    "name": "Voorwegwijzer binnen de bebouwde kom met interlokaal doel, lokaal doel, een dagrecreatiecentrum, objecten en stadsroutenummers",
+    "short": "Wegwijzer in de stad",
+    "hint": "Een S met een nummer is een stadsroute. Witte vlakken zijn bestemmingen in de stad.",
+    "look": "blauw bord met een pijlenkruis, witte vlakjes en nummers s101",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K5",
+      "K11"
+    ],
+    "avoid": [
+      "K5",
+      "K6",
+      "K11"
+    ]
+  },
+  "K11": {
+    "name": "Voorsorteren op niet-autosnelweg. Bord met interlokale doelen, routenummers en verwijzing naar autosnelweg",
+    "short": "Voorsorteren met plaatsnamen",
+    "hint": "Kies de rijstrook onder jouw bestemming. Rood is een autosnelweg, geel een N-weg.",
+    "look": "blauw bord in twee delen met plaatsnamen, pijlen en een geel en een rood vlakje",
+    "category": "Bewegwijzering",
+    "confusedWith": [
+      "K4",
+      "L4",
+      "K5",
+      "K10"
+    ],
+    "avoid": [
+      "L4",
+      "K4",
+      "K1",
+      "K6"
+    ]
+  },
+  "K12": {
+    "name": "Wijkwegwijzer binnen de bebouwde kom, met wijknamen (in verkeersgebieden)",
+    "short": "Wegwijzer naar wijken met een naam",
+    "hint": "Handig in een stad waar wijken eigen borden hebben.",
+    "look": "blauw bord met een wit vlak met vier wijknamen en een pijl",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K13"
+    ],
+    "avoid": [
+      "K6",
+      "K10"
+    ]
+  },
+  "K13": {
+    "name": "Wijkwegwijzer binnen de bebouwde kom, met wijknummers (in verkeersgebieden)",
+    "short": "Wegwijzer naar wijken met een nummer",
+    "hint": "Zoek het wijknummer van je bestemming en volg de pijl.",
+    "look": "blauw bord met een wit vlak met vier nummers en een pijl",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "K12"
+    ],
+    "avoid": [
+      "K6",
+      "K10"
+    ]
+  },
+  "K14": {
+    "name": "Route voor het vervoer van bepaalde gevaarlijke stoffen",
+    "short": "Route voor gevaarlijke stoffen",
+    "hint": "Alleen van belang voor voertuigen met zulke lading.",
+    "look": "oranje bord met een zwarte pijl omhoog en een zwarte stip",
+    "category": "Bewegwijzering",
+    "core": false,
+    "confusedWith": [
+      "C22",
+      "C7"
+    ]
+  },
+  "OMLEIDING": {
+    "name": "Tijdelijke omleidingsroute. Geen bord uit het RVV 1990",
+    "short": "Omleiding: volg de gele borden",
+    "hint": "De route is tijdelijk anders. Blijf de gele borden volgen, ook als je navigatie iets anders zegt.",
+    "look": "geel bord met het woord omleiding en een zwarte pijl naar rechts",
+    "category": "Bewegwijzering",
+    "confusedWith": [
+      "K9"
+    ],
+    "avoid": [
+      "K9",
+      "K6"
+    ]
+  },
+  "L1": {
+    "name": "Hoogte onderdoorgang",
+    "short": "Hoogte van de onderdoorgang",
+    "hint": "Dit is informatie, geen verbod. Is je voertuig met lading hoger, dan pas je er niet onderdoor.",
+    "look": "vierkant blauw bord met een aantal meters en witte punten boven en onder",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "C19",
+      "L13"
+    ]
+  },
+  "L2": {
+    "name": "Voetgangersoversteekplaats",
+    "short": "Zebrapad",
+    "hint": "Hier is het zebrapad zelf. Laat voetgangers voorgaan die oversteken of duidelijk willen oversteken.",
+    "look": "vierkant blauw bord met een witte driehoek en iemand die over strepen loopt",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "G7",
+      "G8",
+      "J22"
+    ]
+  },
+  "L3": {
+    "name": "Bushalte / tramhalte",
+    "short": "Halte voor bus en tram",
+    "hint": "Stoppen bij de haltemarkering mag alleen om iemand direct in of uit te laten stappen.",
+    "look": "vierkant blauw bord met een wit vlak met een tram en een bus",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "F13",
+      "F14",
+      "E12"
+    ],
+    "avoid": [
+      "L3b",
+      "L3c"
+    ]
+  },
+  "L3b": {
+    "name": "Bushalte",
+    "short": "Bushalte",
+    "hint": "Stoppen bij de haltemarkering mag alleen om iemand direct in of uit te laten stappen.",
+    "look": "vierkant blauw bord met een wit vlak met een bus",
+    "category": "Informatie en onderborden",
+    "trainer": false,
+    "avoid": [
+      "L3"
+    ]
+  },
+  "L3c": {
+    "name": "Tramhalte",
+    "short": "Tramhalte",
+    "hint": "Let op passagiers die oversteken van en naar de tram.",
+    "look": "vierkant blauw bord met een wit vlak met een tram",
+    "category": "Informatie en onderborden",
+    "trainer": false,
+    "avoid": [
+      "L3"
+    ]
+  },
+  "L10": {
+    "name": "Vooraanduiding verkeersmaatregel voor de aangegeven richting",
+    "short": "Beperking als je hier rechts afslaat",
+    "hint": "Rechtdoor merk je er niets van. Het rode bordje geldt pas in de zijweg.",
+    "look": "blauw bord met een witte pijl omhoog en een pijl naar rechts met een rood rond bordje",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L11",
+      "L12",
+      "C7"
+    ]
+  },
+  "L13": {
+    "name": "Verkeerstunnel",
+    "short": "Tunnel",
+    "hint": "Het getal is de lengte van de tunnel. Stilstaan in een tunnel is verboden.",
+    "look": "blauw bord met een tunnelingang en een afstand",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L1"
+    ]
+  },
+  "L14": {
+    "name": "Vluchthaven",
+    "short": "Vluchthaven",
+    "hint": "Een plek naast de weg voor pech of nood, niet om te rusten of te bellen.",
+    "look": "vierkant blauw bord met een witte lijn met een uitstulping naar rechts",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L15",
+      "L20"
+    ],
+    "avoid": [
+      "L20"
+    ]
+  },
+  "L15": {
+    "name": "Vluchthaven voorzien van een noodtelefoon en brandblusapparaat",
+    "short": "Vluchthaven met noodtelefoon en blusser",
+    "hint": "Bij pech of brand kun je hier hulp bellen en een blusser pakken.",
+    "look": "blauw bord met een witte uitstulping naar rechts en de letters SOS",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L14",
+      "L20"
+    ],
+    "avoid": [
+      "L14",
+      "L16",
+      "L17",
+      "L18",
+      "L20"
+    ]
+  },
+  "L16": {
+    "name": "Noodtelefoon",
+    "short": "Noodtelefoon",
+    "hint": "Hiermee bel je direct hulp. Ze weten meteen waar je staat.",
+    "look": "vierkant blauw bord met een zwarte telefoonhoorn en de letters SOS",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L17",
+      "L18"
+    ]
+  },
+  "L17": {
+    "name": "Brandblusapparaat",
+    "short": "Brandblusapparaat",
+    "hint": "Blus alleen een klein begin van brand. Lukt het niet, ga dan weg.",
+    "look": "vierkant blauw bord met een rode fles",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L16",
+      "L18"
+    ]
+  },
+  "L18": {
+    "name": "Noodtelefoon en brandblusapparaat",
+    "short": "Noodtelefoon en brandblusser",
+    "hint": "Je ziet dit in tunnels bij een deur of kast in de wand.",
+    "look": "liggend wit bord met een rode fles, de letters SOS en een zwarte telefoonhoorn",
+    "category": "Informatie en onderborden",
+    "core": false,
+    "confusedWith": [
+      "L16",
+      "L17",
+      "L19",
+      "G8"
+    ],
+    "avoid": [
+      "L16",
+      "L17"
+    ]
+  },
+  "L19": {
+    "name": "Dichtstbijzijnde uitgang of twee dichtstbijzijnde uitgangen in de op het bord aangegeven richting en afstand",
+    "short": "Richting en afstand naar de nooduitgang",
+    "hint": "Bij brand laat je de auto staan met de sleutel erin. Loop naar de dichtstbijzijnde uitgang.",
+    "look": "groen bord met een rennend persoon, een pijl, een deur en 50 m",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "G8",
+      "L18"
+    ]
+  },
+  "L20": {
+    "name": "Uitwijkplaats rechts van de weg",
+    "short": "Uitwijkplaats rechts",
+    "hint": "De weg is smal. Gebruik de plek rechts om een tegenligger langs te laten.",
+    "look": "vierkant blauw bord met een witte pijl omlaag en rechts een pijl omhoog die eromheen buigt",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "L14",
+      "L15",
+      "L21"
+    ]
+  },
+  "L21": {
+    "name": "Uitwijkplaats links van de weg",
+    "short": "Uitwijkplaats links",
+    "hint": "De weg is smal. Een tegenligger kan aan de linkerkant uitwijken.",
+    "look": "vierkant blauw bord met een witte pijl omhoog en links een pijl omlaag die eromheen buigt",
+    "category": "Informatie en onderborden",
+    "core": false,
+    "confusedWith": [
+      "L20"
+    ]
+  },
+  "OB-uitgezonderd-fiets": {
+    "name": "Onderbord met het woord ‘uitgezonderd’ en een symbool: het verkeersbord geldt niet voor de aangeduide weggebruikers",
+    "short": "Geldt niet voor fietsers",
+    "hint": "Voor alle anderen geldt het bord erboven wel, dus ook voor jou in de auto.",
+    "look": "wit onderbord met het woord uitgezonderd en een fiets",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "OB-alleen-vrachtauto"
+    ]
+  },
+  "OB-alleen-vrachtauto": {
+    "name": "Onderbord met alleen een symbool: het verkeersbord geldt slechts voor de aangeduide weggebruikers",
+    "short": "Geldt alleen voor vrachtauto’s",
+    "hint": "Alleen een plaatje, zonder het woord uitgezonderd: het bord erboven geldt dan juist voor die groep.",
+    "look": "wit onderbord met alleen een vrachtauto",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "OB-uitgezonderd-fiets"
+    ]
+  },
+  "OB-afstand": {
+    "name": "Onderbord met een afstand: nadere uitleg van het verkeersbord",
+    "short": "Begint over 200 meter",
+    "hint": "Wat het bord erboven aangeeft, komt pas na die afstand.",
+    "look": "wit onderbord met 200 m",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "OB-tijden"
+    ]
+  },
+  "OB-tijden": {
+    "name": "Onderbord met dagen en uren: het verkeersbord geldt alleen dan",
+    "short": "Geldt alleen op deze dagen en tijden",
+    "hint": "Buiten die tijden geldt het bord erboven niet.",
+    "look": "wit onderbord met dagen van de week en tijden",
+    "category": "Informatie en onderborden",
+    "confusedWith": [
+      "OB-afstand"
+    ]
+  },
+  "AG-1": {
+    "name": "Algemeen stopteken",
+    "short": "Algemeen stopteken: iedereen stopt",
+    "hint": "Het maakt niet uit van welke kant je komt. Wijst alleen de vinger omhoog, dan is het: kruispunt vrijmaken.",
+    "look": "agent van voren met één hand omhoog",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-6",
+      "AG-7"
+    ],
+    "avoid": [
+      "AG-2",
+      "AG-3",
+      "AG-4",
+      "AG-5",
+      "AG-6",
+      "VL-pijl-links-rood",
+      "VL-voetganger-rood"
+    ]
+  },
+  "AG-2": {
+    "name": "Stopteken voor het verkeer dat de verkeersregelaar van voren nadert",
+    "short": "Stop als je de agent van voren nadert",
+    "hint": "Kom je van een andere kant, dan geldt dit teken niet voor jou.",
+    "look": "agent van voren met zijn linkerarm opzij gestrekt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-3",
+      "AG-5"
+    ]
+  },
+  "AG-3": {
+    "name": "Stopteken voor het verkeer dat de verkeersregelaar van achteren nadert",
+    "short": "Stop als je de agent van achteren nadert",
+    "hint": "Zie je de rug van de agent en wijst de arm naar rechts? Dan stop je. Wijst de arm naar links, dan stopt het verkeer van voren.",
+    "look": "agent van voren met zijn rechterarm opzij gestrekt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-2",
+      "AG-5"
+    ]
+  },
+  "AG-4": {
+    "name": "Stopteken zowel voor het verkeer dat de verkeersregelaar van voren, als voor het verkeer dat hem van achteren nadert",
+    "short": "Stop als je van voren of van achteren nadert",
+    "hint": "Twee armen opzij houden twee richtingen tegen. Verkeer van opzij hoeft niet te stoppen.",
+    "look": "agent van voren met beide armen opzij gestrekt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-5",
+      "AG-6"
+    ],
+    "avoid": [
+      "AG-2",
+      "AG-3"
+    ]
+  },
+  "AG-5": {
+    "name": "Stopteken voor het verkeer dat de verkeersregelaar van rechts nadert",
+    "short": "Stop als je van de rechterkant van de agent komt",
+    "hint": "Eén arm recht naar voren houdt het verkeer tegen dat rechts van de agent vandaan komt.",
+    "look": "agent van opzij met één arm naar voren gestrekt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-2",
+      "AG-3",
+      "AG-4",
+      "AG-6"
+    ]
+  },
+  "AG-6": {
+    "name": "Stopteken voor het verkeer in de vrije richtingen. Opletten voor het verkeer in de stopgezette richtingen. Kruispunt vrijmaken",
+    "short": "Kruispunt vrijmaken",
+    "hint": "Wie mocht rijden, stopt. Wie al stilstond, let op. Sta je op het kruispunt, rijd dan door.",
+    "look": "agent van voren met één wijzende vinger omhoog",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-1",
+      "AG-7",
+      "AG-4",
+      "AG-5",
+      "AG-8"
+    ],
+    "avoid": [
+      "AG-1",
+      "AG-2",
+      "AG-3",
+      "AG-4",
+      "AG-5",
+      "VL-pijl-links-rood",
+      "VL-voetganger-rood"
+    ]
+  },
+  "AG-7": {
+    "name": "Teken tot snelheid verminderen",
+    "short": "Langzamer rijden",
+    "hint": "Stoppen hoeft niet. Rem rustig af en kijk wat er aan de hand is.",
+    "look": "agent van opzij die een gestrekte arm op en neer beweegt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-1",
+      "AG-6",
+      "AG-8"
+    ]
+  },
+  "AG-8": {
+    "name": "Stopteken door verkeersbrigadier met toepassing van bord F10",
+    "short": "Stopteken van een verkeersbrigadier",
+    "hint": "Je moet stoppen. Een verkeersbrigadier helpt vooral schoolkinderen oversteken.",
+    "look": "persoon in lange jas die een rond bord op een stok omhooghoudt",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "AG-6",
+      "AG-7"
+    ],
+    "avoid": [
+      "AG-1",
+      "AG-2",
+      "AG-3",
+      "AG-4"
+    ]
+  },
+  "VL-pijl-links-groen": {
+    "name": "Verlichte pijl: het licht geldt uitsluitend voor de aangegeven richting. Groen: doorgaan",
+    "short": "Linksaf mag je rijden",
+    "hint": "De pijl geldt alleen voor linksaf. Voor rechtdoor en rechtsaf hangt er een ander licht.",
+    "look": "verkeerslicht met een groene pijl naar links",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "VL-pijl-links-rood",
+      "VL-bus"
+    ]
+  },
+  "VL-pijl-links-rood": {
+    "name": "Verlichte pijl: het licht geldt uitsluitend voor de aangegeven richting. Rood: stop",
+    "short": "Linksaf moet je wachten",
+    "hint": "De pijl geldt alleen voor linksaf. Op een andere strook kan het licht groen zijn.",
+    "look": "verkeerslicht met een rode pijl naar links",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "VL-pijl-links-groen",
+      "VL-bus"
+    ]
+  },
+  "VL-rechtsaf-fietsers-vrij": {
+    "name": "Rechtsaf voor (brom)fietsers vrij: het gele en rode licht gelden niet voor rechts afslaande fietsers en bromfietsers",
+    "short": "(Brom)fietsers mogen door rood rechtsaf",
+    "hint": "Dit geldt alleen voor (brom)fietsers, niet voor jou. Zij moeten het andere verkeer voor laten gaan.",
+    "look": "rood verkeerslicht met een wit bord: rechtsaf voor (brom)fietsers vrij",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "VL-voetganger-rood"
+    ],
+    "avoid": [
+      "VL-pijl-links-rood"
+    ]
+  },
+  "VL-voetganger-rood": {
+    "name": "Voetgangerslicht rood: voetgangers mogen niet meer beginnen over te steken; reeds overstekende voetgangers moeten zo snel mogelijk doorlopen",
+    "short": "Voetgangers mogen niet meer oversteken",
+    "hint": "Wie al loopt, moet snel doorlopen. Geef ze die ruimte, ook als jij groen krijgt.",
+    "look": "verkeerslicht met een rood stilstaand mannetje",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "VL-rechtsaf-fietsers-vrij"
+    ]
+  },
+  "VL-bus": {
+    "name": "Tram/buslicht wit: doorgaan, alleen in de aangegeven richting",
+    "short": "Bus en tram mogen rechtdoor",
+    "hint": "Witte lampjes zijn voor bus en tram, niet voor jou. Let op je eigen licht.",
+    "look": "donker verkeerslicht met drie witte lampjes recht onder elkaar",
+    "category": "Aanwijzingen en verkeerslichten",
+    "confusedWith": [
+      "VL-pijl-links-groen",
+      "VL-pijl-links-rood"
+    ]
+  },
+  "DB-oliedruk": {
+    "name": "Te weinig oliedruk",
+    "short": "Te weinig oliedruk",
+    "hint": "Stop meteen op een veilige plek en zet de motor uit. Doorrijden maakt de motor kapot.",
+    "look": "rood lampje met een oliekannetje en een druppel",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-koelvloeistof",
+      "DB-accu"
+    ],
+    "avoid": [
+      "DB-motorstoring"
+    ]
+  },
+  "DB-koelvloeistof": {
+    "name": "Motor te heet",
+    "short": "Motor te heet",
+    "hint": "Stop op een veilige plek en laat de motor afkoelen. Open het koelsysteem nooit als het heet is.",
+    "look": "rood lampje met een thermometer in golfjes",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-oliedruk",
+      "DB-accu",
+      "DB-motorstoring"
+    ],
+    "avoid": [
+      "DB-motorstoring"
+    ]
+  },
+  "DB-accu": {
+    "name": "Accu laadt niet op",
+    "short": "Accu laadt niet op",
+    "hint": "De dynamo werkt waarschijnlijk niet. Stop veilig, want de auto kan stilvallen.",
+    "look": "rood lampje met een blokje met een plus en een min",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-oliedruk",
+      "DB-koelvloeistof",
+      "DB-motorstoring"
+    ]
+  },
+  "DB-remsysteem": {
+    "name": "Parkeerrem erop of storing in de remmen",
+    "short": "Parkeerrem erop of storing in de remmen",
+    "hint": "Brandt het nog als de parkeerrem eraf is? Stop veilig en rijd niet verder.",
+    "look": "rood lampje met een uitroepteken in een cirkel en haakjes eromheen",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-abs",
+      "DB-bandenspanning"
+    ]
+  },
+  "DB-airbag": {
+    "name": "Storing in de airbag",
+    "short": "Storing in de airbag",
+    "hint": "De airbag werkt misschien niet bij een botsing. Rijd voorzichtig naar een garage.",
+    "look": "rood lampje met iemand in een stoel en een grote cirkel ervoor",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-gordel"
+    ]
+  },
+  "DB-gordel": {
+    "name": "Iemand draagt geen gordel",
+    "short": "Iemand draagt geen gordel",
+    "hint": "Doe je gordel om voordat je wegrijdt en controleer je passagiers.",
+    "look": "rood lampje met een persoon en een schuine band over de borst",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-airbag"
+    ]
+  },
+  "DB-motorstoring": {
+    "name": "Storing in de motor",
+    "short": "Storing in de motor",
+    "hint": "Brandt het oranje lampje, laat de auto snel nakijken. Knippert het, neem dan gas terug en stop veilig.",
+    "look": "oranje lampje in de vorm van een motorblok",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-koelvloeistof",
+      "DB-accu"
+    ]
+  },
+  "DB-abs": {
+    "name": "Storing in het ABS",
+    "short": "Storing in het ABS",
+    "hint": "Je kunt nog gewoon remmen, maar bij hard remmen kunnen de wielen blokkeren.",
+    "look": "oranje lampje met de letters ABS in een cirkel met haakjes",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-remsysteem",
+      "DB-bandenspanning",
+      "DB-esp",
+      "DB-stuurbekrachtiging"
+    ]
+  },
+  "DB-esp": {
+    "name": "Antislipsysteem grijpt in of heeft storing",
+    "short": "Antislipsysteem grijpt in of heeft storing",
+    "hint": "Knippert het, dan is de weg glad: neem gas terug. Blijft het branden, laat het dan nakijken.",
+    "look": "oranje lampje met een auto en slingersporen",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-abs",
+      "DB-stuurbekrachtiging"
+    ]
+  },
+  "DB-bandenspanning": {
+    "name": "Bandenspanning te laag",
+    "short": "Bandenspanning te laag",
+    "hint": "Stop zodra dat veilig kan, bekijk de banden en breng ze op spanning.",
+    "look": "oranje lampje met een doorsnede van een band en een uitroepteken",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-remsysteem",
+      "DB-abs",
+      "DB-stuurbekrachtiging"
+    ]
+  },
+  "DB-stuurbekrachtiging": {
+    "name": "Storing in de stuurbekrachtiging",
+    "short": "Storing in de stuurbekrachtiging",
+    "hint": "Sturen gaat ineens zwaar. Houd het stuur stevig vast en stop op een veilige plek.",
+    "look": "rood lampje met een stuur en een uitroepteken",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-esp",
+      "DB-abs",
+      "DB-bandenspanning"
+    ]
+  },
+  "DB-dimlicht": {
+    "name": "Dimlicht staat aan",
+    "short": "Dimlicht staat aan",
+    "hint": "Dit gebruik je in het donker en bij slecht zicht overdag.",
+    "look": "groen lampje met een lamp en stralen schuin naar beneden",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-grootlicht",
+      "DB-mistlicht-voor",
+      "DB-mistachterlicht"
+    ]
+  },
+  "DB-grootlicht": {
+    "name": "Groot licht staat aan",
+    "short": "Groot licht staat aan",
+    "hint": "Dim voor tegenliggers en als je dicht achter iemand rijdt.",
+    "look": "blauw lampje met een lamp en rechte stralen",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-dimlicht",
+      "DB-mistlicht-voor",
+      "DB-mistachterlicht",
+      "DB-achterruitverwarming"
+    ]
+  },
+  "DB-mistlicht-voor": {
+    "name": "Mistlicht voor staat aan",
+    "short": "Mistlicht voor staat aan",
+    "hint": "Mag alleen als mist, sneeuw of regen je zicht ernstig belemmert.",
+    "look": "groen lampje met een lamp rechts en schuine stralen naar links met een golflijn erdoor",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-dimlicht",
+      "DB-grootlicht",
+      "DB-mistachterlicht"
+    ]
+  },
+  "DB-mistachterlicht": {
+    "name": "Mistachterlicht staat aan",
+    "short": "Mistachterlicht staat aan",
+    "hint": "Mag alleen bij mist of sneeuw en minder dan 50 meter zicht. Daarna meteen uitzetten.",
+    "look": "oranje lampje met een lamp links en rechte stralen naar rechts met een golflijn erdoor",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-dimlicht",
+      "DB-grootlicht",
+      "DB-mistlicht-voor",
+      "DB-achterruitverwarming"
+    ]
+  },
+  "DB-achterruitverwarming": {
+    "name": "Achterruitverwarming staat aan",
+    "short": "Achterruitverwarming staat aan",
+    "hint": "Zet hem uit als de ruit schoon is, want hij kost veel stroom.",
+    "look": "oranje lampje met een rechthoek en drie golvende pijlen",
+    "category": "Dashboardlampje",
+    "confusedWith": [
+      "DB-mistachterlicht",
+      "DB-grootlicht"
+    ]
+  }
+}

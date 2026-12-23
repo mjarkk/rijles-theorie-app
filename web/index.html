@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <!-- `flutter build web --base-href` fills this in. -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Leer de theorie voor je autorijbewijs">
+  <meta name="theme-color" content="#F1F5EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13181B" media="(prefers-color-scheme: dark)">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Rijles">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>Rijles</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; background: #F1F5EE; color: #1C2321; }
+    #laden {
+      position: fixed; inset: 0;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+      font: 600 17px/1.4 system-ui, sans-serif;
+    }
+    #laden img { border-radius: 22px; }
+    /* The same stretch of road as RoadProgress in the app. */
+    .weg {
+      width: 200px; height: 16px; border-radius: 8px;
+      background: linear-gradient(90deg, #fff 9px, transparent 0) 0 50% / 20px 2px repeat-x #4A5058;
+      animation: rijden .7s linear infinite;
+    }
+    @keyframes rijden { to { background-position-x: -20px; } }
+    @media (prefers-reduced-motion: reduce) { .weg { animation: none; } }
+    @media (prefers-color-scheme: dark) {
+      body { background: #13181B; color: #ECF1EF; }
+      .weg { background-color: #3B424B; }
+    }
+  </style>
+</head>
+<body>
+  <div id="laden" role="status">
+    <img src="icons/Icon-192.png" width="96" height="96" alt="">
+    <div class="weg"></div>
+    <span>Rijles wordt geladen…</span>
+  </div>
+  <noscript>Rijles heeft JavaScript nodig.</noscript>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('laden').remove(), { once: true });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

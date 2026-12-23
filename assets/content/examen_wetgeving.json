@@ -1,0 +1,267 @@
+{
+  "questions": [
+    {
+      "id": "examen-wetgeving-1",
+      "type": "janee",
+      "prompt": "Je auto heeft een toegestane maximummassa van 2.000 kg, je paardentrailer van 1.300 kg. Heb je genoeg aan rijbewijs B?",
+      "answer": true,
+      "explanation": "De trailer is zwaarder dan 750 kg, dus je telt op: 2.000 + 1.300 = 3.300 kg. Dat is niet meer dan 3.500 kg. Je hebt dus geen extra rijbewijs nodig.",
+      "source": "Reglement rijbewijzen art. 15"
+    },
+    {
+      "id": "examen-wetgeving-2",
+      "type": "keuze",
+      "prompt": "Je auto weegt hoogstens 2.500 kg en je aanhanger hoogstens 2.000 kg (toegestane maximummassa). Wat heb je nodig?",
+      "options": [
+        "Rijbewijs C",
+        "Rijbewijs B",
+        "Rijbewijs B+",
+        "Rijbewijs BE"
+      ],
+      "answer": 3,
+      "explanation": "Samen is dat 4.500 kg. B gaat tot 3.500 kg en B+ tot 4.250 kg, dus dat is te weinig. Rijbewijs C is voor zware vrachtauto's.",
+      "source": "Reglement rijbewijzen art. 15 en 21"
+    },
+    {
+      "id": "examen-wetgeving-3",
+      "type": "meerdere",
+      "prompt": "Je hebt alleen rijbewijs B gehaald. Welke voertuigen mag je besturen?",
+      "options": [
+        "Een bromfiets",
+        "Een camper van 3.400 kg",
+        "Een motor van 125 cc",
+        "Een vrachtauto van 5.000 kg"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Met rijbewijs B mag je ook op een bromfiets rijden. Voor een motor heb je een motorrijbewijs nodig. Kijk bij een camper altijd naar de toegestane maximummassa.",
+      "source": "Rijksoverheid, Rijbewijscategorieën"
+    },
+    {
+      "id": "examen-wetgeving-4",
+      "type": "janee",
+      "prompt": "Je bent 17 en hebt je rijbewijs via 2toDrive. Je gaat met je begeleider naar Duitsland. Mag je daar zelf rijden?",
+      "answer": false,
+      "explanation": "Tot je 18 bent, geldt je rijbewijs alleen in Nederland, ook met je begeleider naast je. Over de grens moet dus iemand anders rijden.",
+      "source": "WVW art. 111a; Rijksoverheid, 2toDrive"
+    },
+    {
+      "id": "examen-wetgeving-5",
+      "type": "getal",
+      "prompt": "Je haalt op je 18e je eerste rijbewijs. Tot welke leeftijd ben je beginnend bestuurder?",
+      "answer": 23,
+      "unit": "jaar",
+      "explanation": "Je bent vijf jaar beginner: 18 + 5 = 23. In die tijd is je alcohollimiet 0,2 promille en kun je strafpunten krijgen.",
+      "source": "WVW art. 8"
+    },
+    {
+      "id": "examen-wetgeving-6",
+      "type": "keuze",
+      "prompt": "Je haalde op je 17e je bromfietsrijbewijs en op je 22e rijbewijs B. Tot welke leeftijd ben je beginnend bestuurder?",
+      "options": [
+        "29 jaar",
+        "27 jaar",
+        "22 jaar",
+        "24 jaar"
+      ],
+      "answer": 3,
+      "explanation": "Wie voor zijn 18e een bromfietsrijbewijs kreeg, is zeven jaar beginner. Die tijd telt vanaf dat eerste rijbewijs: 17 + 7 = 24. Bij B begin je niet opnieuw.",
+      "source": "WVW art. 8"
+    },
+    {
+      "id": "examen-wetgeving-7",
+      "type": "janee",
+      "prompt": "Je hebt een geldig rijbewijs, maar het ligt nog thuis. Kun je bij een controle een boete krijgen?",
+      "answer": true,
+      "explanation": "Je moet je rijbewijs kunnen laten zien als de politie daarom vraagt. Alleen zeggen dat je het hebt, is niet genoeg. Neem ook je kentekenbewijs mee.",
+      "source": "WVW art. 160"
+    },
+    {
+      "id": "examen-wetgeving-8",
+      "type": "keuze",
+      "prompt": "Je benzineauto is negen jaar oud. Hoe vaak moet hij nu naar de APK?",
+      "options": [
+        "Elke twee jaar",
+        "Alleen als je hem verkoopt",
+        "Elk jaar",
+        "Elke vier jaar"
+      ],
+      "answer": 2,
+      "explanation": "De eerste keuring is na vier jaar. Daarna volgen er twee met twee jaar ertussen, dus bij zes en acht jaar. Vanaf dan moet het elk jaar.",
+      "source": "RDW, APK-termijnen"
+    },
+    {
+      "id": "examen-wetgeving-9",
+      "type": "janee",
+      "prompt": "Je autoverzekering is vorige week gestopt. Mag je nog een kort stukje naar de garage rijden?",
+      "answer": false,
+      "explanation": "Zonder WA-verzekering mag je de weg niet op, ook niet voor één kilometer. Veroorzaak je dan schade, dan moet je die zelf betalen.",
+      "source": "WAM art. 2"
+    },
+    {
+      "id": "examen-wetgeving-10",
+      "type": "keuze",
+      "prompt": "Je botst in het bos tegen een hert. Het hert loopt weg. Wat doe je?",
+      "options": [
+        "Het hert zelf gaan zoeken in het bos",
+        "Stoppen en de politie bellen",
+        "Doorrijden, want het hert leeft nog"
+      ],
+      "answer": 1,
+      "explanation": "Het dier kan gewond zijn. De politie regelt iemand die het zoekt. Zet je auto veilig neer en maak foto's van de schade. Doorrijden is strafbaar.",
+      "source": "ANWB, Aanrijding met een hert"
+    },
+    {
+      "id": "examen-wetgeving-11",
+      "type": "meerdere",
+      "prompt": "Je hebt een kleine aanrijding. Wat vullen jullie samen in op het schadeformulier?",
+      "options": [
+        "Een tekening van wat er gebeurde",
+        "Hoeveel strafpunten je hebt",
+        "Wie de reparatie moet betalen",
+        "De plaats en het tijdstip",
+        "De kentekens van beide auto's"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Op het formulier staat wat er gebeurd is. De verzekeraars bepalen daarna wie betaalt. Zijn jullie het niet eens, schrijf dan jouw kant van het verhaal erbij.",
+      "source": "ANWB, Direct na een aanrijding"
+    },
+    {
+      "id": "examen-wetgeving-12",
+      "type": "volgorde",
+      "prompt": "Je botst zachtjes tegen een andere auto. Zet de stappen in de goede volgorde.",
+      "items": [
+        "Stoppen op een veilige plek",
+        "Kijken of er iemand gewond is",
+        "Samen het schadeformulier invullen",
+        "Het formulier naar je verzekeraar sturen"
+      ],
+      "explanation": "Mensen gaan voor spullen. Zijn er gewonden, dan bel je eerst 112. Rijd nooit door zonder dat de ander weet wie je bent.",
+      "source": "WVW art. 7"
+    },
+    {
+      "id": "examen-wetgeving-13",
+      "type": "keuze",
+      "prompt": "Een ervaren bestuurder blaast 1,5 promille. Wat doet de politie met het rijbewijs?",
+      "options": [
+        "Het een uur bewaren en dan teruggeven",
+        "Het meteen innemen",
+        "Het teruggeven met een waarschuwing"
+      ],
+      "answer": 1,
+      "explanation": "Bij meer dan 1,3 promille moet de politie het rijbewijs innemen. Voor beginners is dat al bij meer dan 0,8. Daarna volgt vaak een straf én een maatregel van het CBR.",
+      "source": "WVW art. 164"
+    },
+    {
+      "id": "examen-wetgeving-14",
+      "type": "keuze",
+      "prompt": "De politie heeft je rijbewijs ingenomen. Wie beslist of je het snel terugkrijgt?",
+      "options": [
+        "De officier van justitie",
+        "De agent die je liet stoppen",
+        "De gemeente waar je woont",
+        "Je autoverzekeraar"
+      ],
+      "answer": 0,
+      "explanation": "De officier van justitie beslist binnen tien dagen. Tot je het terugkrijgt, mag je geen motorvoertuig besturen, en ook geen bromfiets.",
+      "source": "Rijksoverheid, Invordering rijbewijs"
+    },
+    {
+      "id": "examen-wetgeving-15",
+      "type": "janee",
+      "prompt": "Een agent geeft je een stopteken, maar je hebt niets fout gedaan. Moet je stoppen?",
+      "answer": true,
+      "explanation": "Je moet altijd doen wat een agent aanwijst. De politie mag je ook controleren als er niets aan de hand is, bijvoorbeeld op alcohol of op je papieren.",
+      "source": "RVV art. 82; WVW art. 160"
+    },
+    {
+      "id": "examen-wetgeving-16",
+      "type": "keuze",
+      "prompt": "Wie is volgens de verkeersregels een bestuurder?",
+      "options": [
+        "Iemand die een fiets aan de hand meeneemt",
+        "Iemand die op een skateboard rijdt",
+        "Iemand die een kinderwagen duwt",
+        "Iemand die een paard aan de hand meeneemt"
+      ],
+      "answer": 3,
+      "explanation": "Wie een paard begeleidt, hoort bij de bestuurders. Dat telt bij voorrang. Loop je met een fiets aan de hand of sta je op een skateboard, dan volg je de regels voor voetgangers.",
+      "source": "RVV art. 1"
+    },
+    {
+      "id": "examen-wetgeving-17",
+      "type": "janee",
+      "prompt": "In een straat mag je niet parkeren. Je wacht vijf minuten in je auto op een vriend die nog boven is. Mag dat?",
+      "answer": false,
+      "explanation": "Wachten telt als parkeren, ook als je achter het stuur blijft zitten met de motor aan. Stapt je vriend meteen in, dan sta je alleen stil en mag het wel.",
+      "source": "RVV art. 1"
+    },
+    {
+      "id": "examen-wetgeving-18",
+      "type": "janee",
+      "prompt": "Je rust uit op een parkeerplaats langs de autosnelweg. Hoort die parkeerplaats volgens de regels bij de autosnelweg?",
+      "answer": false,
+      "explanation": "Op de autosnelweg zelf mag je niet stilstaan. Parkeerplaatsen en tankstations erlangs horen er niet bij. Daar mag je dus wel stoppen en parkeren.",
+      "source": "RVV art. 1 en 43"
+    },
+    {
+      "id": "examen-wetgeving-19",
+      "type": "hotspot",
+      "prompt": "Dit bord staat aan het begin van een straat. Wie van deze weggebruikers mag die straat in?",
+      "signs": [
+        "C12"
+      ],
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "B",
+            "kind": "bromfiets",
+            "from": "o",
+            "to": "w"
+          },
+          {
+            "id": "M",
+            "kind": "motor",
+            "from": "w",
+            "to": "o"
+          },
+          {
+            "id": "V",
+            "kind": "vrachtwagen",
+            "from": "n",
+            "to": "z"
+          }
+        ]
+      },
+      "answer": "B",
+      "explanation": "Een bromfiets is volgens de verkeersregels geen motorvoertuig. Een motor is dat wel, net als een vrachtwagen en jouw auto.",
+      "source": "RVV art. 1"
+    },
+    {
+      "id": "examen-wetgeving-20",
+      "type": "keuze",
+      "prompt": "Een vriend heeft een rijontzegging en wil jouw auto lenen. Wat klopt?",
+      "options": [
+        "Je vriend mag niet rijden, ook niet in jouw auto",
+        "Het mag, een ontzegging geldt voor één auto",
+        "Het mag, als jij ernaast gaat zitten"
+      ],
+      "answer": 0,
+      "explanation": "Een rijontzegging hoort bij de persoon en geldt voor alle auto's, motoren en bromfietsen. Rijdt je vriend toch, dan is dat een misdrijf. Geef je sleutels dus niet mee.",
+      "source": "WVW art. 9 en 179"
+    }
+  ]
+}

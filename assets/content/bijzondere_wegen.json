@@ -1,0 +1,1908 @@
+{
+  "id": "bijzondere_wegen",
+  "title": "Bijzondere wegen, weggebruikers en manoeuvres",
+  "subtitle": "Van erf tot autosnelweg",
+  "lessons": [
+    {
+      "id": "bijzondere_wegen-1",
+      "title": "Erf, 30-zone en voetgangersgebied",
+      "tips": [
+        {
+          "title": "Erf",
+          "text": "In een erf mogen voetgangers de hele breedte van de weg gebruiken. Je rijdt maximaal 15 km/u en parkeert alleen op plekken die als parkeerplaats zijn aangegeven.",
+          "signs": [
+            "G5",
+            "G6"
+          ]
+        },
+        {
+          "title": "Kruispunten in erf en 30-zone",
+          "text": "Meestal staan er geen voorrangsborden. Dan heeft elke bestuurder van rechts voorrang, dus ook een fietser. Hier gaat A dus voor.",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "from": "o",
+                "to": "n"
+              }
+            ],
+            "erf": true
+          }
+        },
+        {
+          "title": "Uitrijden",
+          "text": "Rijd je via een uitrit een erf uit, dan laat je al het andere verkeer voorgaan: ook voetgangers op de stoep.",
+          "scene": {
+            "type": "kruising",
+            "arms": [
+              "o",
+              "z",
+              "w"
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "w"
+              },
+              {
+                "id": "A",
+                "kind": "voetganger",
+                "from": "o",
+                "to": "w",
+                "side": "links"
+              }
+            ],
+            "driveways": [
+              "z"
+            ]
+          }
+        },
+        {
+          "title": "Voetgangersgebied",
+          "text": "Hier mag je met je auto niet rijden. Op een onderbord kan een uitzondering staan, zoals laden en lossen op bepaalde uren. Buiten die uren geldt het verbod gewoon.",
+          "signs": [
+            "G7"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-1-1",
+          "type": "keuze",
+          "prompt": "Welk bord staat aan het begin van een erf?",
+          "options": [
+            "G7",
+            "J21",
+            "G5",
+            "H1"
+          ],
+          "answer": 2,
+          "optionSigns": true,
+          "explanation": "Het blauwe bord met een huis, een auto en spelende mensen geeft een erf aan. De driehoek met kinderen waarschuwt alleen.",
+          "source": "RVV bijlage 1, G5"
+        },
+        {
+          "id": "bijzondere_wegen-1-2",
+          "type": "keuze",
+          "prompt": "Je rijdt in een erf. Een voetganger loopt midden op de weg. Wat klopt?",
+          "signs": [
+            "G5"
+          ],
+          "options": [
+            "Dat mag alleen als er geen auto's rijden",
+            "Dat mag: voetgangers mogen de hele weg gebruiken",
+            "Dat mag niet: voetgangers moeten aan de kant lopen"
+          ],
+          "answer": 1,
+          "explanation": "In een erf mogen voetgangers over de volle breedte van de weg lopen en spelen. Jij past je snelheid aan en wacht als dat nodig is.",
+          "source": "RVV art. 44"
+        },
+        {
+          "id": "bijzondere_wegen-1-3",
+          "type": "getal",
+          "prompt": "Hoe hard mag je maximaal rijden in een erf?",
+          "signs": [
+            "G5"
+          ],
+          "answer": 15,
+          "unit": "km/u",
+          "explanation": "In een erf is het maximum 15 km/u. Spelende kinderen kunnen overal opduiken. Dat is dus nog langzamer dan in een 30-zone.",
+          "source": "RVV art. 45"
+        },
+        {
+          "id": "bijzondere_wegen-1-4",
+          "type": "janee",
+          "prompt": "In een erf is een brede plek langs de weg vrij. Er is geen parkeerplaats aangegeven. Mag je je auto daar parkeren?",
+          "answer": false,
+          "explanation": "Nee. In een erf mag je met een motorvoertuig alleen parkeren op plekken die als parkeerplaats zijn aangeduid, bijvoorbeeld met een P. Op andere plekken blokkeer je de ruimte voor voetgangers en kinderen.",
+          "source": "RVV art. 46"
+        },
+        {
+          "id": "bijzondere_wegen-1-5",
+          "type": "hotspot",
+          "prompt": "Je rijdt in een erf. Er zijn geen voorrangsborden of haaientanden. Tik aan wie als eerste mag.",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "from": "o",
+                "to": "z"
+              }
+            ],
+            "erf": true
+          },
+          "answer": "A",
+          "explanation": "Ook in een erf geldt: bestuurders van rechts gaan voor. Een fietser is ook een bestuurder. A komt voor jou van rechts, dus A gaat eerst.",
+          "source": "RVV art. 1 en 15"
+        },
+        {
+          "id": "bijzondere_wegen-1-6",
+          "type": "keuze",
+          "prompt": "Je rijdt via een uitrit een erf uit. Op de stoep komt voetganger A aan. Wie gaat voor?",
+          "scene": {
+            "type": "kruising",
+            "arms": [
+              "o",
+              "z",
+              "w"
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "o"
+              },
+              {
+                "id": "A",
+                "kind": "voetganger",
+                "from": "o",
+                "to": "w",
+                "side": "links"
+              }
+            ],
+            "driveways": [
+              "z"
+            ]
+          },
+          "options": [
+            "De voetganger",
+            "Jij",
+            "Wie het eerst bij de uitrit is"
+          ],
+          "answer": 0,
+          "explanation": "Uit een uitrit de weg oprijden is een bijzondere manoeuvre. Je laat dan al het verkeer voorgaan, ook voetgangers op de stoep en fietsers van links.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-1-7",
+          "type": "janee",
+          "prompt": "Je rijdt in een 30-zone op een kruispunt zonder borden of haaientanden. Moet je fietser A voorrang geven?",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "from": "w",
+                "to": "o"
+              }
+            ]
+          },
+          "answer": false,
+          "explanation": "Nee. Op een gelijkwaardig kruispunt heeft een bestuurder van rechts voorrang. A komt voor jou van links, dus A moet jou voor laten gaan. Let wel op of A dat ook doet.",
+          "source": "RVV art. 15"
+        },
+        {
+          "id": "bijzondere_wegen-1-8",
+          "type": "meerdere",
+          "prompt": "Waar moet je in een 30-zone rekening mee houden?",
+          "options": [
+            "Voetgangers die volgens de regels over de hele breedte van de weg mogen lopen",
+            "Fietsers van rechts die voorrang hebben op een kruispunt zonder borden",
+            "Kinderen die plotseling oversteken",
+            "Een maximumsnelheid van 15 km/u"
+          ],
+          "answers": [
+            1,
+            2
+          ],
+          "explanation": "Een 30-zone is geen erf. Voetgangers horen op de stoep en het maximum is 30 km/u. Wel zijn er vaak kinderen en kruispunten waar rechts voorrang heeft.",
+          "source": "RVV art. 4 en 15"
+        },
+        {
+          "id": "bijzondere_wegen-1-9",
+          "type": "keuze",
+          "prompt": "Bij een winkelstraat staat dit bord. Op het onderbord staat: \"uitgezonderd laden en lossen 7.00-11.00 uur\". Het is 14.00 uur en je wilt met je bestelauto een pakket afleveren. Wat doe je?",
+          "signs": [
+            "G7"
+          ],
+          "options": [
+            "Je rijdt erin, want laden en lossen mag altijd",
+            "Je parkeert buiten het gebied en brengt het pakket lopend",
+            "Je rijdt erin met je alarmlichten aan",
+            "Je rijdt stapvoets de straat in"
+          ],
+          "answer": 1,
+          "explanation": "Dit bord geeft een voetpad aan. De uitzondering voor laden en lossen geldt alleen van 7.00 tot 11.00 uur. Om 14.00 uur mag je er niet rijden, ook niet langzaam.",
+          "source": "RVV art. 10 en 67"
+        },
+        {
+          "id": "bijzondere_wegen-1-10",
+          "type": "volgorde",
+          "prompt": "Er staan geen snelheidsborden die iets anders aangeven. Zet de maximumsnelheden voor een personenauto van laag naar hoog.",
+          "items": [
+            "Erf",
+            "30-zone",
+            "Andere weg binnen de bebouwde kom",
+            "Gewone weg buiten de bebouwde kom",
+            "Autoweg"
+          ],
+          "explanation": "Het rijtje is 15, 30, 50, 80 en 100 km/u. Een erf is dus het langzaamst, nog onder de 30-zone.",
+          "source": "RVV art. 20, 21 en 45"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-2",
+      "title": "Stroken en paden",
+      "tips": [
+        {
+          "title": "Fietsstrook",
+          "text": "Is de streep doorgetrokken, dan mag je er met je auto niet op rijden. Is de streep onderbroken, dan mag dat wel als je fietsers niet hindert. Stilstaan mag nooit, ook niet op de rijbaan ernaast."
+        },
+        {
+          "title": "Bus of lijnbus",
+          "text": "Staat er LIJNBUS op de baan, dan is die voor lijnbussen en trams. Staat er BUS, dan mogen ook andere autobussen erop. Er zijn ook stroken voor alleen vrachtauto's.",
+          "signs": [
+            "F13",
+            "F21"
+          ]
+        },
+        {
+          "title": "Spitsstrook",
+          "text": "Drie rechte pijlen: de spitsstrook is open en je rijdt erop als op een gewone rijstrook. Buigt de rechterpijl naar links: ga van de spitsstrook af. Rode streep erdoor: einde. Een rood kruis erboven betekent dat de strook dicht is.",
+          "signs": [
+            "C23-01",
+            "C23-02",
+            "C23-03"
+          ]
+        },
+        {
+          "title": "Vluchtstrook en vluchthaven",
+          "text": "Die gebruik je alleen in noodgevallen, bijvoorbeeld als je auto niet verder kan.",
+          "signs": [
+            "L14"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-2-1",
+          "type": "koppel",
+          "prompt": "Koppel het bord aan de betekenis.",
+          "pairs": [
+            {
+              "sign": "G11",
+              "right": "Verplicht fietspad"
+            },
+            {
+              "sign": "G12a",
+              "right": "Fiets/bromfietspad"
+            },
+            {
+              "sign": "G13",
+              "right": "Onverplicht fietspad"
+            },
+            {
+              "sign": "F13",
+              "right": "Alleen voor lijnbussen"
+            },
+            {
+              "sign": "L14",
+              "right": "Vluchthaven"
+            }
+          ],
+          "explanation": "Het rechthoekige bord met het woord \"fietspad\" is niet verplicht: fietsers mogen daar ook op de rijbaan rijden. Een vluchthaven wordt ook wel pechhaven genoemd.",
+          "source": "RVV bijlage 1, F, G en L"
+        },
+        {
+          "id": "bijzondere_wegen-2-4",
+          "type": "keuze",
+          "prompt": "Je wilt een passagier laten uitstappen. Langs de rijbaan loopt een fietsstrook. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "cycleLane": true,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.35
+              }
+            ]
+          },
+          "options": [
+            "Je stopt op de rijbaan naast de fietsstrook",
+            "Je stopt op de fietsstrook",
+            "Je stopt half op de stoep en half op de fietsstrook",
+            "Je rijdt door naar een plek zonder fietsstrook"
+          ],
+          "answer": 3,
+          "explanation": "Op een fietsstrook én op de rijbaan ernaast mag je niet stilstaan, ook niet heel even. Fietsers zouden dan om je heen moeten.",
+          "source": "RVV art. 23"
+        },
+        {
+          "id": "bijzondere_wegen-2-5",
+          "type": "keuze",
+          "prompt": "Op een rijbaan staat het woord LIJNBUS. Wie mag er rijden?",
+          "options": [
+            "Een lijnbus of tram",
+            "Een touringcar met vakantiegangers",
+            "Een personenauto met vier inzittenden",
+            "Een bestelauto die pakketten bezorgt"
+          ],
+          "answer": 0,
+          "explanation": "Bij LIJNBUS mogen alleen lijnbussen en trams erop. Een touringcar is wel een autobus, maar geen lijnbus. Die mag alleen op een baan waar BUS staat.",
+          "source": "RVV art. 81"
+        },
+        {
+          "id": "bijzondere_wegen-2-7",
+          "type": "keuze",
+          "prompt": "Welk bord vertelt je dat de spitsstrook open is?",
+          "options": [
+            "C23-02",
+            "C23-01",
+            "C23-03",
+            "L6"
+          ],
+          "answer": 1,
+          "optionSigns": true,
+          "explanation": "Drie pijlen rechtdoor: je mag de spitsstrook gebruiken. Buigt de rechterpijl naar links, dan moet je de spitsstrook verlaten. Met een rode streep erdoor eindigt de spitsstrook.",
+          "source": "RVV bijlage 1, C23-01"
+        },
+        {
+          "id": "bijzondere_wegen-2-8",
+          "type": "janee",
+          "prompt": "De spitsstrook rechts van je is open. Tussen jouw rijstrook en de spitsstrook ligt een doorgetrokken streep. Mag je over die streep om de spitsstrook te gebruiken?",
+          "answer": true,
+          "explanation": "Ja. Normaal mag je niet over een doorgetrokken streep. Er is een uitzondering om een open spitsstrook te bereiken of te verlaten. Je houdt ook hier zoveel mogelijk rechts.",
+          "source": "RVV art. 3 en 76"
+        },
+        {
+          "id": "bijzondere_wegen-2-9",
+          "type": "keuze",
+          "prompt": "Je rijdt op een open spitsstrook en ziet dit bord. Wat doe je?",
+          "signs": [
+            "C23-02"
+          ],
+          "options": [
+            "Je rijdt door tot de volgende afrit",
+            "Je stopt op de spitsstrook",
+            "Je gaat meteen naar links, het andere verkeer moet ruimte maken",
+            "Je gaat naar links, zodra dat veilig kan"
+          ],
+          "answer": 3,
+          "explanation": "De spitsstrook moet vrijgemaakt worden. Je wisselt van rijstrook, dus jij laat het andere verkeer voorgaan. Blijf niet rijden of stilstaan op de strook.",
+          "source": "RVV bijlage 1, C23-02; art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-2-10",
+          "type": "keuze",
+          "prompt": "In welk geval mag je de vluchtstrook van de autosnelweg gebruiken?",
+          "options": [
+            "Je krijgt een belangrijk telefoontje",
+            "Je staat in de file en je afrit is al in zicht",
+            "Je wilt van bestuurder wisselen",
+            "Je motor valt uit en je kunt niet verder"
+          ],
+          "answer": 3,
+          "explanation": "De vluchtstrook is alleen voor noodgevallen. Bellen, wisselen van bestuurder of een file voorbijrijden is geen noodgeval. Rijd daarvoor naar een parkeerplaats of wacht op je beurt.",
+          "source": "RVV art. 43"
+        },
+        {
+          "id": "bijzondere_wegen-2-11",
+          "type": "janee",
+          "prompt": "Naast de rijbaan ligt een pad met dit bord. Mag een fietser toch op de rijbaan rijden?",
+          "signs": [
+            "G13"
+          ],
+          "answer": true,
+          "explanation": "Ja. Dit is een onverplicht fietspad: fietsers mogen het gebruiken, maar het hoeft niet. Je kunt ze dus op de rijbaan tegenkomen. Bij een rond blauw fietsbord moeten ze wel op het pad.",
+          "source": "RVV art. 5 en bijlage 1, bord G13"
+        },
+        {
+          "id": "bijzondere_wegen-2-12",
+          "type": "keuze",
+          "prompt": "Naast jouw rijstrook ligt een strook met dit bord. Wie mag daar rijden?",
+          "signs": [
+            "F21"
+          ],
+          "options": [
+            "Alle auto's met een aanhanger",
+            "Alleen vrachtauto's",
+            "Vrachtauto's en lijnbussen"
+          ],
+          "answer": 1,
+          "explanation": "Op het bord staat alleen een vrachtauto, dus de strook is alleen voor vrachtauto's. Mogen lijnbussen er ook rijden, dan staan er een vrachtauto én een bus op het bord.",
+          "source": "RVV bijlage 1, bord F21"
+        },
+        {
+          "id": "bijzondere_wegen-2-13",
+          "type": "janee",
+          "prompt": "Rechts van de fietsstrook liggen parkeervakken. De streep van de fietsstrook is onderbroken. Mag je de fietsstrook kruisen om te parkeren?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.5
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.15
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "cycleLane": true
+          },
+          "answer": true,
+          "explanation": "Ja. Over een onderbroken streep mag je heen, zolang je geen fietser hindert. Kijk over je schouder: een fietser gaat voor. Op de fietsstrook zelf stilstaan mag niet.",
+          "source": "RVV art. 10 en 23"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-3",
+      "title": "Autoweg en autosnelweg",
+      "tips": [
+        {
+          "title": "Twee verschillende wegen",
+          "text": "De maximumsnelheid is 100 km/u op de autoweg en 130 op de autosnelweg. Op de meeste autosnelwegen is het overdag (6.00-19.00 uur) maximaal 100. Je voertuig moet minstens 50 km/u kunnen en mogen rijden op de autoweg en 60 op de autosnelweg.",
+          "signs": [
+            "G1",
+            "G3"
+          ]
+        },
+        {
+          "title": "Verboden",
+          "text": "Op beide wegen mag je niet keren, niet achteruitrijden en niet stilstaan op de rijbaan. Let op: een autoweg kan wel gewone kruispunten en tegenliggers hebben."
+        },
+        {
+          "title": "Rechts houden",
+          "text": "Haal links in en ga daarna weer naar rechts. Rijd je onnodig links of in het midden, dan houd je anderen op.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.75,
+                "toLane": 1
+              },
+              {
+                "id": "A",
+                "kind": "vrachtwagen",
+                "lane": 1,
+                "pos": 0.25
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.15
+              }
+            ],
+            "lanes": 2,
+            "shoulder": true
+          }
+        },
+        {
+          "title": "Pech",
+          "text": "Ga zo ver mogelijk van het verkeer af. Alarmlichten aan, uitstappen aan de kant van de berm en achter de vangrail wachten. Loop niet over de rijbaan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-3-1",
+          "type": "keuze",
+          "prompt": "Welk bord geeft het begin van een autosnelweg aan?",
+          "options": [
+            "G1",
+            "G3",
+            "G2",
+            "C3"
+          ],
+          "answer": 0,
+          "optionSigns": true,
+          "explanation": "De weg met het viaduct is de autosnelweg. Het bord met de auto is de autoweg. Met een rode streep erdoor eindigt de autosnelweg.",
+          "source": "RVV bijlage 1, G1"
+        },
+        {
+          "id": "bijzondere_wegen-3-5",
+          "type": "keuze",
+          "prompt": "Je hebt op de autosnelweg je afrit net gemist. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.8
+              }
+            ],
+            "lanes": 2,
+            "exit": true
+          },
+          "options": [
+            "Je rijdt door naar de volgende afrit",
+            "Je stopt op de vluchtstrook om een nieuwe route te zoeken",
+            "Je gaat over het puntstuk alsnog de afrit op",
+            "Je rijdt voorzichtig achteruit over de vluchtstrook"
+          ],
+          "answer": 0,
+          "explanation": "Achteruitrijden is verboden, de vluchtstrook is alleen voor noodgevallen en over een puntstuk (het witte vlak waar twee wegen splitsen) mag je nooit rijden. Omrijden kost een paar minuten, een ongeval veel meer.",
+          "source": "RVV art. 43 en 77"
+        },
+        {
+          "id": "bijzondere_wegen-3-7",
+          "type": "janee",
+          "prompt": "Er staat file op de autosnelweg. De rechterrijstrook rijdt iets sneller dan de linker. Mag je de auto's links van je voorbijrijden?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "shoulder": true,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.25
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.4
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.75
+              },
+              {
+                "id": "C",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.8
+              }
+            ]
+          },
+          "answer": true,
+          "explanation": "Ja. Files mag je rechts inhalen. Je hoeft dan niet steeds de meest rechtse rijstrook te volgen. Wisselen om steeds een plekje te winnen is niet verstandig, en de vluchtstrook blijft verboden.",
+          "source": "RVV art. 13"
+        },
+        {
+          "id": "bijzondere_wegen-3-8",
+          "type": "volgorde",
+          "prompt": "Je krijgt pech op de autosnelweg en kunt niet doorrijden naar een veilige plek. Zet de stappen in de juiste volgorde.",
+          "items": [
+            "Zet je auto zo ver mogelijk rechts stil en doe de alarmlichten aan",
+            "Stap uit aan de rechterkant",
+            "Ga achter de vangrail staan",
+            "Bel de pechhulp"
+          ],
+          "explanation": "Eerst zorg je dat je auto opvalt en uit de weg staat. Daarna breng je jezelf in veiligheid. Bellen doe je pas vanaf een veilige plek, niet vanuit de auto.",
+          "source": "rijkswaterstaat.nl"
+        },
+        {
+          "id": "bijzondere_wegen-3-9",
+          "type": "meerdere",
+          "prompt": "Wat is op de autosnelweg verboden?",
+          "options": [
+            "Links inhalen",
+            "Naar een andere rijstrook gaan als dat veilig kan",
+            "Je auto op de rijbaan stilzetten om iemand te laten uitstappen",
+            "Keren",
+            "Achteruitrijden"
+          ],
+          "answers": [
+            2,
+            3,
+            4
+          ],
+          "explanation": "Keren, achteruitrijden en stilstaan op de rijbaan zijn verboden, omdat het andere verkeer daar niet op rekent. Links inhalen en veilig wisselen zijn normale handelingen.",
+          "source": "RVV art. 43"
+        },
+        {
+          "id": "bijzondere_wegen-3-10",
+          "type": "keuze",
+          "prompt": "Wie van deze bestuurders mag op een autoweg rijden?",
+          "signs": [
+            "G3"
+          ],
+          "options": [
+            "De bestuurder van een brommobiel die 45 mag",
+            "Een motorrijder met een motor die 120 kan",
+            "De bestuurder van een tractor die 40 mag",
+            "Iemand op een speedpedelec"
+          ],
+          "answer": 1,
+          "explanation": "Op de autoweg mag je alleen met een motorvoertuig dat minstens 50 km/u mag en kan rijden. Een brommobiel en een tractor halen dat niet. Een speedpedelec is een bromfiets, geen motorvoertuig.",
+          "source": "RVV art. 1, 22, 22a en 42"
+        },
+        {
+          "id": "bijzondere_wegen-3-11",
+          "type": "getal",
+          "prompt": "Je rijdt 's avonds langs dit bord. Je bent buiten de bebouwde kom en ziet geen andere borden. Hoe hard mag je maximaal met je auto?",
+          "signs": [
+            "G2"
+          ],
+          "answer": 80,
+          "unit": "km/u",
+          "explanation": "De autosnelweg stopt hier, dus ook de 130 km/u. Je komt op een gewone weg buiten de bebouwde kom en daar geldt 80. Kijk op je teller: na de snelweg rijd je snel te hard.",
+          "source": "RVV art. 21 en bijlage 1, bord G2"
+        },
+        {
+          "id": "bijzondere_wegen-3-12",
+          "type": "janee",
+          "prompt": "Je rijdt op een weg met dit bord. Kun je een kruispunt met verkeerslichten tegenkomen?",
+          "signs": [
+            "G3"
+          ],
+          "answer": true,
+          "explanation": "Ja. Op een autoweg kunnen gewone kruispunten zijn en soms ook tegenliggers. Op een autosnelweg is dat niet zo. Blijf dus ver vooruitkijken, ook bij 100 km/u.",
+          "source": "RVV bijlage 1, bord G3"
+        },
+        {
+          "id": "bijzondere_wegen-3-13",
+          "type": "keuze",
+          "prompt": "Jij haalt vrachtauto A in. Achter je komt auto B snel dichterbij. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.55
+              },
+              {
+                "id": "A",
+                "kind": "vrachtwagen",
+                "lane": 1,
+                "pos": 0.6
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.1
+              }
+            ],
+            "lanes": 2,
+            "shoulder": true
+          },
+          "options": [
+            "Je rijdt harder dan mag, zodat B er sneller langs kan",
+            "Je remt af zodat B afstand gaat houden",
+            "Je maakt het inhalen af en gaat dan naar rechts"
+          ],
+          "answer": 2,
+          "explanation": "Je mag inhalen en hoeft je niet te laten opjagen. Ga naar rechts zodra je genoeg ruimte hebt voor A. Afremmen of te hard rijden maakt het juist gevaarlijk.",
+          "source": "RVV art. 3 en 19"
+        },
+        {
+          "id": "bijzondere_wegen-3-14",
+          "type": "meerdere",
+          "prompt": "Je bent de achterste auto in een file die net ontstaat op de autosnelweg. Wat doe je?",
+          "options": [
+            "Je zet je alarmlichten aan",
+            "Je let in je spiegel op het verkeer achter je",
+            "Je gaat op de vluchtstrook staan",
+            "Je wisselt snel naar de kortste rij",
+            "Je houdt ruimte tot de auto voor je"
+          ],
+          "answers": [
+            0,
+            1,
+            4
+          ],
+          "explanation": "Achterop een file rijden is een veelvoorkomend ongeval. Met alarmlichten waarschuw je anderen. Met ruimte voor je kun je nog uitwijken als iemand achter je te laat remt.",
+          "source": "RVV art. 19 en 43"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-4",
+      "title": "Overwegen, tunnels en bruggen",
+      "tips": [
+        {
+          "title": "Overweg",
+          "text": "Rood knipperlicht: stoppen, ook als de slagbomen nog open zijn. Wit knipperlicht: er nadert geen trein. Rijd een overweg pas op als je hem helemaal kunt vrijmaken. Strand je op het spoor? Iedereen weg van het spoor en 112 bellen.",
+          "signs": [
+            "J12",
+            "J13"
+          ]
+        },
+        {
+          "title": "Tunnel",
+          "text": "In een tunnel mag je niet stilstaan, ook niet even. Kun je bij pech echt niet verder, zet je auto dan zo dicht mogelijk bij de wand met de alarmlichten aan. In een file houd je afstand en zet je de radio aan voor instructies.",
+          "signs": [
+            "L13"
+          ]
+        },
+        {
+          "title": "Brand in de tunnel",
+          "text": "Motor uit, sleutel in het contact laten en de auto verlaten. Loop van de brand weg naar de dichtstbijzijnde nooduitgang en volg de instructies uit de luidsprekers.",
+          "signs": [
+            "L19"
+          ]
+        },
+        {
+          "title": "Beweegbare brug",
+          "text": "Een rood licht of rood knipperlicht bij de brug betekent stoppen, ook als de slagbomen nog open zijn.",
+          "signs": [
+            "J15"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-4-1",
+          "type": "koppel",
+          "prompt": "Koppel het bord aan de betekenis.",
+          "pairs": [
+            {
+              "sign": "J10",
+              "right": "Overweg met slagbomen"
+            },
+            {
+              "sign": "J11",
+              "right": "Overweg zonder slagbomen"
+            },
+            {
+              "sign": "J12",
+              "right": "Overweg met één spoor"
+            },
+            {
+              "sign": "J13",
+              "right": "Overweg met twee of meer sporen"
+            },
+            {
+              "sign": "J15",
+              "right": "Beweegbare brug"
+            }
+          ],
+          "explanation": "De driehoeken waarschuwen vooraf. De rood-witte kruisen staan bij de overweg zelf: een dubbel kruis betekent dat er meer sporen zijn.",
+          "source": "RVV bijlage 1, hoofdstuk J"
+        },
+        {
+          "id": "bijzondere_wegen-4-2",
+          "type": "keuze",
+          "prompt": "Bij een overweg knippert een wit licht. Wat betekent dat?",
+          "options": [
+            "Er komt een trein aan",
+            "Er nadert geen trein",
+            "De overweglichten zijn defect",
+            "Je moet stoppen en uitkijken"
+          ],
+          "answer": 1,
+          "explanation": "Wit knipperlicht betekent dat er geen trein nadert. Je kijkt natuurlijk zelf ook. Pas bij rood knipperlicht komt er een trein aan en moet je stoppen.",
+          "source": "RVV art. 71"
+        },
+        {
+          "id": "bijzondere_wegen-4-3",
+          "type": "janee",
+          "prompt": "De rode lichten bij een overweg beginnen te knipperen. De slagbomen zijn nog open en je kunt rustig stoppen. Mag je nog doorrijden?",
+          "answer": false,
+          "explanation": "Nee. Rood knipperlicht betekent stoppen, ook als de slagbomen nog open zijn. Een trein kan niet snel stoppen. Nog even snel oversteken is levensgevaarlijk.",
+          "source": "RVV art. 71"
+        },
+        {
+          "id": "bijzondere_wegen-4-4",
+          "type": "keuze",
+          "prompt": "Achter een overweg staat het verkeer stil. Er is nog maar ruimte voor een halve auto. Wat doe je?",
+          "options": [
+            "Je rijdt de overweg op en wacht daar",
+            "Je rijdt door als de slagbomen open zijn",
+            "Je rijdt stapvoets de overweg op en sluit aan",
+            "Je wacht vóór de overweg tot er genoeg ruimte is"
+          ],
+          "answer": 3,
+          "explanation": "Je mag een overweg alleen oprijden als je direct kunt doorgaan en de overweg helemaal vrij kunt maken. Anders sta je vast als er een trein komt.",
+          "source": "RVV art. 15a"
+        },
+        {
+          "id": "bijzondere_wegen-4-5",
+          "type": "meerdere",
+          "prompt": "Op welke plekken mag je nooit stilstaan om iemand te laten uitstappen?",
+          "options": [
+            "Op een overweg",
+            "Op een kruispunt",
+            "In een parkeervak",
+            "In een tunnel",
+            "Op een parkeerplaats langs de autosnelweg"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Op een overweg, in een tunnel en op een kruispunt mag je je auto niet laten stilstaan. Een parkeervak en een parkeerplaats zijn er juist voor bedoeld.",
+          "source": "RVV art. 23"
+        },
+        {
+          "id": "bijzondere_wegen-4-6",
+          "type": "keuze",
+          "prompt": "Je wacht voor een overweg met dit bord. De trein is voorbij, maar de rode lichten blijven knipperen. Wat doe je?",
+          "signs": [
+            "J13"
+          ],
+          "options": [
+            "Je wacht nog tien tellen en rijdt dan door",
+            "Je blijft wachten: er kan nog een trein komen",
+            "Je rijdt langzaam om de slagbomen heen",
+            "Je rijdt door, want de trein is weg"
+          ],
+          "answer": 1,
+          "explanation": "Dit bord betekent dat er twee of meer sporen zijn. Uit de andere richting kan ook een trein komen. Zolang het rood knippert, moet je stoppen.",
+          "source": "RVV art. 71; bijlage 1, J13"
+        },
+        {
+          "id": "bijzondere_wegen-4-8",
+          "type": "keuze",
+          "prompt": "Bij welk bord vind je een noodtelefoon én een brandblusser?",
+          "options": [
+            "L16",
+            "L17",
+            "L14",
+            "L18"
+          ],
+          "answer": 3,
+          "optionSigns": true,
+          "explanation": "Dit bord laat een brandblusser en een telefoon samen zien. De andere borden wijzen op alleen een telefoon, alleen een blusser of een vluchthaven.",
+          "source": "RVV bijlage 1, L18"
+        },
+        {
+          "id": "bijzondere_wegen-4-9",
+          "type": "keuze",
+          "prompt": "Een auto voor je in de tunnel staat in brand. Het verkeer staat vast. Wat doe je?",
+          "options": [
+            "Motor uit en lopend naar de nooduitgang",
+            "Keren en de tunnel uitrijden",
+            "In je auto blijven met de ramen dicht",
+            "Langs de brand naar de uitgang lopen"
+          ],
+          "answer": 0,
+          "explanation": "Rook verspreidt zich snel, dus blijf niet zitten. Keren in een tunnel is levensgevaarlijk. Laat je sleutel in de auto, dan kunnen hulpverleners hem verplaatsen. Loop altijd van de brand weg.",
+          "source": "rijkswaterstaat.nl"
+        },
+        {
+          "id": "bijzondere_wegen-4-10",
+          "type": "keuze",
+          "prompt": "Je auto strandt op een overweg en je krijgt hem niet meer weg. De bellen klinken nog niet. Wat doe je?",
+          "options": [
+            "Je belt de pechhulp en wacht in de auto",
+            "Je wacht met bellen tot de rode lichten knipperen",
+            "Je zet een gevarendriehoek neer en blijft bij de auto op het spoor",
+            "Je zorgt dat iedereen van het spoor af is en belt 112"
+          ],
+          "answer": 3,
+          "explanation": "Door te bellen kan het treinverkeer worden gewaarschuwd. Wacht niet op de bellen: een trein heeft een lange remweg. Blijf niet in of bij de auto op het spoor.",
+          "source": "ProRail"
+        },
+        {
+          "id": "bijzondere_wegen-4-11",
+          "type": "meerdere",
+          "prompt": "Je komt in een tunnel in een file terecht. Wat doe je?",
+          "options": [
+            "Je keert zodra het kan",
+            "Je sluit dicht aan, dan past er meer verkeer in",
+            "Je zet je alarmlichten aan",
+            "Je zet de radio aan",
+            "Je houdt afstand tot de auto voor je"
+          ],
+          "answers": [
+            2,
+            3,
+            4
+          ],
+          "explanation": "Met afstand kun je nog uitwijken en komen hulpdiensten er beter langs. Via de radio hoor je instructies van de tunnel. Kijk ook alvast waar de dichtstbijzijnde nooduitgang is.",
+          "source": "rijkswaterstaat.nl"
+        },
+        {
+          "id": "bijzondere_wegen-4-12",
+          "type": "keuze",
+          "prompt": "Bij een beweegbare brug begint een rood licht te knipperen. De slagbomen zijn nog open. Wat doe je?",
+          "signs": [
+            "J15"
+          ],
+          "options": [
+            "Je rijdt door tot de slagbomen dichtgaan",
+            "Je rijdt nog snel over de brug",
+            "Je stopt voor de brug"
+          ],
+          "answer": 2,
+          "explanation": "Rood of rood knipperen betekent bij een brug altijd stoppen. Het licht gaat eerder aan dan de slagbomen, zodat niemand op de brug staat als die opengaat.",
+          "source": "RVV art. 72"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-5",
+      "title": "Kwetsbare weggebruikers",
+      "tips": [
+        {
+          "title": "Wie laat je altijd voorgaan?",
+          "text": "Blinden met een witte stok met rode ringen en mensen die zich moeilijk voortbewegen. Op een oversteekplaats ook elke voetganger en iemand in een gehandicaptenvoertuig, zoals een scootmobiel, als die oversteekt of dat duidelijk wil."
+        },
+        {
+          "title": "Dode hoek",
+          "text": "De bestuurder van een vrachtauto ziet weinig vlak voor, vlak achter en vooral rechts naast de cabine. Blijf ruim rechts achter een vrachtauto en houd minstens 3 meter afstand als hij stilstaat.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.12
+              },
+              {
+                "id": "A",
+                "kind": "vrachtwagen",
+                "lane": 0,
+                "pos": 0.6
+              }
+            ],
+            "lanes": 2
+          }
+        },
+        {
+          "title": "Bromfiets, snorfiets, speedpedelec",
+          "text": "Bromfietsers en speedpedelecs rijden op het fiets/bromfietspad (binnen de bebouwde kom 30 km/u). Is dat er niet, dan rijden ze op de rijbaan (45 km/u). Snorfietsers rijden maximaal 25 en volgen meestal de regels voor fietsers.",
+          "signs": [
+            "G12a"
+          ]
+        },
+        {
+          "title": "Ruiters",
+          "text": "Een ruiter is een bestuurder en mag op de rijbaan als er geen ruiterpad is. Een paard kan schrikken, dus rijd langzaam en houd ruim afstand.",
+          "signs": [
+            "G9"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-5-1",
+          "type": "keuze",
+          "prompt": "A heeft een witte stok met rode ringen en wil oversteken. Er is geen oversteekplaats. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.12
+              },
+              {
+                "id": "A",
+                "kind": "voetganger",
+                "lane": 0,
+                "pos": 0.6,
+                "side": "links",
+                "stil": true
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken"
+          },
+          "options": [
+            "Je stopt alleen als A al halverwege is",
+            "Je stopt en laat A voorgaan",
+            "Je claxonneert, zodat A je hoort",
+            "Je rijdt door als er geen oversteekplaats is"
+          ],
+          "answer": 1,
+          "explanation": "Blinden met zo'n stok laat je altijd voorgaan, ook zonder oversteekplaats. Claxonneren is alleen bedoeld om dreigend gevaar af te wenden en maakt iemand onzeker.",
+          "source": "RVV art. 28 en 49"
+        },
+        {
+          "id": "bijzondere_wegen-5-4",
+          "type": "meerdere",
+          "prompt": "Waar kan de bestuurder van een vrachtauto jou moeilijk of niet zien?",
+          "options": [
+            "Ruim achter de vrachtauto, waar je beide spiegels ziet",
+            "Vlak achter de vrachtauto",
+            "Vlak voor de vrachtauto",
+            "Rechts naast de cabine"
+          ],
+          "answers": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "De bestuurder zit hoog, dus vlak voor en naast de cabine is er weinig zicht. Vlak achter de vrachtauto ziet hij je ook niet. Zie jij beide spiegels, dan kan de bestuurder jou ook zien.",
+          "source": "anwb.nl"
+        },
+        {
+          "id": "bijzondere_wegen-5-5",
+          "type": "keuze",
+          "prompt": "In een woonstraat rolt een bal de weg op. Je ziet geen kind. Wat doe je?",
+          "options": [
+            "Je rijdt om de bal heen",
+            "Je remt en rekent op een kind",
+            "Je remt pas als je een kind ziet",
+            "Je claxonneert en rijdt door"
+          ],
+          "answer": 1,
+          "explanation": "Kinderen letten op hun spel en niet op het verkeer. Remmen als je het kind ziet, kan te laat zijn. Je moet kunnen stoppen binnen de afstand die je overziet.",
+          "source": "RVV art. 19"
+        },
+        {
+          "id": "bijzondere_wegen-5-6",
+          "type": "janee",
+          "prompt": "Je nadert een kruispunt van twee verharde wegen, zonder borden of haaientanden. Van rechts komt een ruiter te paard. Heeft de ruiter voorrang op jou?",
+          "answer": true,
+          "explanation": "Ja. Alle weggebruikers behalve voetgangers zijn bestuurders. Een ruiter hoort daar dus bij. Op een gelijkwaardig kruispunt heeft een bestuurder van rechts voorrang.",
+          "source": "RVV art. 1 en 15"
+        },
+        {
+          "id": "bijzondere_wegen-5-9",
+          "type": "koppel",
+          "prompt": "Koppel het voertuig aan de maximumsnelheid.",
+          "pairs": [
+            {
+              "left": "Snorfiets",
+              "right": "25 km/u"
+            },
+            {
+              "left": "Bromfiets op de rijbaan",
+              "right": "45 km/u"
+            },
+            {
+              "left": "Bromfiets op het fiets/bromfietspad binnen de bebouwde kom",
+              "right": "30 km/u"
+            },
+            {
+              "left": "Scootmobiel op de stoep",
+              "right": "6 km/u"
+            }
+          ],
+          "explanation": "Als je de snelheden kent, kun je beter inschatten hoe snel iemand bij je is. Op een fiets/bromfietspad buiten de bebouwde kom mag een bromfiets 40.",
+          "source": "RVV art. 20, 21 en 22"
+        },
+        {
+          "id": "bijzondere_wegen-5-10",
+          "type": "keuze",
+          "prompt": "Naast de rijbaan ligt een pad met dit bord. Waar rijdt een bromfietser?",
+          "signs": [
+            "G11"
+          ],
+          "options": [
+            "Op de stoep",
+            "Op het fietspad",
+            "Naar keuze op het fietspad of op de rijbaan",
+            "Op de rijbaan"
+          ],
+          "answer": 3,
+          "explanation": "Dit is een verplicht fietspad voor fietsers. Bromfietsers moeten alleen naar een fiets/bromfietspad. Is dat er niet, dan rijden ze op de rijbaan. Je kunt ze daar dus verwachten.",
+          "source": "RVV art. 6"
+        },
+        {
+          "id": "bijzondere_wegen-5-11",
+          "type": "janee",
+          "prompt": "Bij een oversteekplaats wil iemand in een scootmobiel oversteken. Moet je stoppen?",
+          "signs": [
+            "L2"
+          ],
+          "answer": true,
+          "explanation": "Ja. Op een oversteekplaats gaan niet alleen voetgangers voor. Ook iemand in een gehandicaptenvoertuig die oversteekt of dat duidelijk wil, laat je voorgaan.",
+          "source": "RVV art. 49"
+        },
+        {
+          "id": "bijzondere_wegen-5-12",
+          "type": "janee",
+          "prompt": "Binnen de bebouwde kom rijdt een speedpedelec voor je op de rijbaan. Er is alleen een fietspad met dit bord. Mag de speedpedelec op de rijbaan rijden?",
+          "signs": [
+            "G11"
+          ],
+          "answer": true,
+          "explanation": "Ja. Een speedpedelec is voor de wet een bromfiets. Zonder fiets/bromfietspad hoort hij op de rijbaan. Houd afstand en haal pas in als je genoeg ruimte hebt.",
+          "source": "RVV art. 6"
+        },
+        {
+          "id": "bijzondere_wegen-5-13",
+          "type": "keuze",
+          "prompt": "Je wilt een ruiter te paard inhalen. Hoe doe je dat?",
+          "options": [
+            "Vlot, dan ben je er snel voorbij",
+            "Langzaam en met veel ruimte",
+            "Na een korte claxon, zodat het paard je hoort"
+          ],
+          "answer": 1,
+          "explanation": "Een paard kan schrikken van lawaai of snelheid en dan plotseling opzij springen. Met een lage snelheid en veel ruimte kun je dat opvangen. Geef pas gas als je ruim voorbij bent.",
+          "source": "RVV art. 11 en 28"
+        },
+        {
+          "id": "bijzondere_wegen-5-14",
+          "type": "hotspot",
+          "prompt": "Vrachtauto A slaat rechtsaf. Fietser B rijdt ernaast in de dode hoek en gaat rechtdoor. Jij slaat linksaf. Tik aan wie volgens de regels als eerste mag.",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "n",
+                "to": "o"
+              },
+              {
+                "id": "A",
+                "kind": "vrachtwagen",
+                "from": "z",
+                "to": "o"
+              },
+              {
+                "id": "B",
+                "kind": "fiets",
+                "from": "z",
+                "to": "n"
+              }
+            ]
+          },
+          "answer": "B",
+          "explanation": "Wie afslaat, laat verkeer op dezelfde weg dat rechtdoor gaat voorgaan. A en jij wachten dus allebei op B. Reken er niet op dat A de fietser ziet en geef zelf ook ruimte.",
+          "source": "RVV art. 18"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-6",
+      "title": "Bijzondere manoeuvres en aanhangers",
+      "tips": [
+        {
+          "title": "Bijzondere manoeuvre",
+          "text": "Wegrijden, achteruitrijden, keren, van rijstrook wisselen, in- en uitvoegen, een inrit in of een uitrit uit: je laat al het andere verkeer voorgaan, ook voetgangers.",
+          "scene": {
+            "type": "kruising",
+            "arms": [
+              "n",
+              "o",
+              "w"
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "o",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "voetganger",
+                "from": "w",
+                "to": "o",
+                "side": "links"
+              }
+            ],
+            "driveways": [
+              "n"
+            ]
+          }
+        },
+        {
+          "title": "Invoegen",
+          "text": "Gebruik de invoegstrook om de snelheid van het verkeer op de doorgaande rijbaan te halen. Kijk in je spiegels en opzij, geef richting aan en voeg in als er ruimte is."
+        },
+        {
+          "title": "Aanhanger",
+          "text": "Is je auto met aanhanger of caravan samen langer dan 7 meter? Gebruik dan op een autosnelweg met drie of meer rijstroken alleen de twee rechter. Alleen om voor te sorteren mag je verder naar links.",
+          "signs": [
+            "C10"
+          ]
+        },
+        {
+          "title": "Slepen",
+          "text": "Tussen de achterkant van de trekkende auto en de voorkant van de gesleepte auto mag maximaal 5 meter zitten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-6-2",
+          "type": "keuze",
+          "prompt": "Je rijdt op de invoegstrook van een autosnelweg. Wat is de beste manier om in te voegen?",
+          "options": [
+            "Je geeft richting aan en gaat; het andere verkeer moet ruimte maken",
+            "Je stopt aan het einde van de strook en wacht op een gat",
+            "Je gaat meteen aan het begin van de strook naar links",
+            "Je past je snelheid aan en voegt in als er ruimte is"
+          ],
+          "answer": 3,
+          "explanation": "De invoegstrook is er om op snelheid te komen. Met ongeveer dezelfde snelheid voeg je vlot in. Jij moet het verkeer op de doorgaande rijbaan voor laten gaan.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-6-5",
+          "type": "keuze",
+          "prompt": "Jij slaat rechtsaf een inrit in. Voetganger A loopt op de stoep en wil voor de inrit langs. Wat doe je?",
+          "scene": {
+            "type": "kruising",
+            "arms": [
+              "o",
+              "z",
+              "w"
+            ],
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "w",
+                "to": "z"
+              },
+              {
+                "id": "A",
+                "kind": "voetganger",
+                "from": "o",
+                "to": "w",
+                "side": "links"
+              }
+            ],
+            "driveways": [
+              "z"
+            ]
+          },
+          "options": [
+            "Je rijdt door als er geen oversteekplaats is",
+            "Je laat de voetganger voorgaan",
+            "Je rijdt door zolang de voetganger op de stoep loopt",
+            "Je rijdt door als je richting hebt aangegeven"
+          ],
+          "answer": 1,
+          "explanation": "Een inrit oprijden is een bijzondere manoeuvre. Je laat dan al het andere verkeer voorgaan, uit elke richting. Een voetganger hoort bij het verkeer.",
+          "source": "RVV art. 1 en 54"
+        },
+        {
+          "id": "bijzondere_wegen-6-6",
+          "type": "getal",
+          "prompt": "Je sleept een andere auto. Hoeveel meter mag er maximaal zitten tussen de achterkant van jouw auto en de voorkant van de gesleepte auto?",
+          "answer": 5,
+          "unit": "m",
+          "explanation": "De afstand mag niet groter zijn dan 5 meter. Zo blijft de combinatie goed zichtbaar en probeert niemand ertussendoor te gaan.",
+          "source": "RVV art. 53"
+        },
+        {
+          "id": "bijzondere_wegen-6-9",
+          "type": "keuze",
+          "prompt": "Je rijdt op deze autosnelweg met een caravan achter je auto (niet getekend). Auto en caravan zijn samen 11 meter lang. Je hoeft niet voor te sorteren. Welke rijstroken mag je gebruiken?",
+          "scene": {
+            "type": "weg",
+            "lanes": 3,
+            "shoulder": true,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 2,
+                "pos": 0.4
+              }
+            ]
+          },
+          "options": [
+            "Alle drie de rijstroken",
+            "Alleen de twee rechterrijstroken",
+            "Alleen de rechterrijstrook",
+            "Alle drie de rijstroken, als je maar 90 rijdt"
+          ],
+          "answer": 1,
+          "explanation": "Is de combinatie langer dan 7 meter en zijn er drie of meer rijstroken, dan mag je alleen de twee meest rechtse gebruiken. Inhalen via de middelste rijstrook mag dus wel.",
+          "source": "RVV art. 43"
+        },
+        {
+          "id": "bijzondere_wegen-6-10",
+          "type": "keuze",
+          "prompt": "Je wilt keren op deze weg buiten de bebouwde kom. Er komt geen verkeer aan. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "doorgetrokken",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.35
+              }
+            ]
+          },
+          "options": [
+            "Je keert hier, want er is geen verkeer",
+            "Je rijdt door en keert verderop",
+            "Je keert hier met je alarmlichten aan",
+            "Je rijdt achteruit tot de streep onderbroken is"
+          ],
+          "answer": 1,
+          "explanation": "Over de doorgetrokken streep mag je niet heen, ook niet als de weg leeg is. Hier keren kan dus niet. Verderop een geschikte plek zoeken is veiliger dan een lang stuk achteruitrijden.",
+          "source": "RVV art. 54 en 76"
+        },
+        {
+          "id": "bijzondere_wegen-6-11",
+          "type": "janee",
+          "prompt": "Je staat geparkeerd langs de weg en wilt wegrijden. Van achteren komt een auto die duidelijk te hard rijdt. Moet je die voor laten gaan?",
+          "answer": true,
+          "explanation": "Ja. Wegrijden is een bijzondere manoeuvre: je laat al het andere verkeer voorgaan. Dat de ander een fout maakt, geeft jou geen voorrang. Schat snelheid goed in en wacht liever even.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-6-12",
+          "type": "janee",
+          "prompt": "Je wilt keren op een weg in de stad. De streep is onderbroken. Een tegenligger moet even afremmen als jij nu draait. Mag je keren?",
+          "answer": false,
+          "explanation": "Nee. Keren is een bijzondere manoeuvre: je laat al het andere verkeer voorgaan. Als iemand voor jou moet remmen, hinder je die. Wacht tot de weg aan beide kanten vrij is.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-6-13",
+          "type": "keuze",
+          "prompt": "Je rijdt achteruit een parkeervak uit. Een voetganger loopt achter je auto langs. Wat doe je?",
+          "options": [
+            "Je claxonneert kort en rijdt door",
+            "Je wacht tot de voetganger voorbij is",
+            "Je rijdt door, de voetganger ziet je achteruitrijlicht"
+          ],
+          "answer": 1,
+          "explanation": "Achteruitrijden is een bijzondere manoeuvre: je laat al het andere verkeer voorgaan. Kijk over beide schouders. Een camera laat niet alles zien, vooral niet wie van opzij komt.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-6-14",
+          "type": "janee",
+          "prompt": "Je wilt keren op een autoweg waar het heel rustig is. Er staat dit bord. Mag dat?",
+          "signs": [
+            "G3"
+          ],
+          "answer": false,
+          "explanation": "Nee. Op een autoweg mag je nooit keren, ook niet als er geen verkeer is. Er wordt 100 km/u gereden en niemand verwacht een auto dwars op de weg. Neem de volgende afrit.",
+          "source": "RVV art. 43"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-7",
+      "title": "Fietsstraat en suggestiestrook",
+      "tips": [
+        {
+          "title": "Fietsstraat",
+          "text": "In een fietsstraat is de auto te gast. Fietsers rijden er vaak over de hele rijbaan. Het bord verandert de regels niet: voorrang en snelheid volgen uit de gewone regels en de andere borden. Inhalen mag, maar alleen met genoeg ruimte.",
+          "signs": [
+            "FIETSSTRAAT"
+          ]
+        },
+        {
+          "title": "Suggestiestrook",
+          "text": "Een strook aan de zijkant zonder afbeelding van een fiets is een suggestiestrook. Dat is geen fietsstrook. Je mag er met je auto rijden, stilstaan en parkeren, als geen bord of streep dat verbiedt. Geef fietsers er wel de ruimte.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.3
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.7
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "suggestionLane": true
+          }
+        },
+        {
+          "title": "Fietsstrook",
+          "text": "Staan er afbeeldingen van een fiets op de strook, dan is het een echte fietsstrook. Daar mag je nooit stilstaan. Of je er overheen mag rijden, hangt af van de streep.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.3
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.7
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "cycleLane": true
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-7-1",
+          "type": "keuze",
+          "prompt": "Je wilt met je auto een straat met dit bord in. Wat klopt?",
+          "signs": [
+            "FIETSSTRAAT"
+          ],
+          "options": [
+            "Je mag er niet in, de straat is alleen voor fietsers",
+            "Je mag erin, maar je past je aan fietsers aan",
+            "Je mag erin en fietsers gaan voor je opzij"
+          ],
+          "answer": 1,
+          "explanation": "Een fietsstraat is vooral bedoeld voor fietsers, maar auto's mogen er ook rijden. Pas je snelheid aan en duw fietsers niet opzij door er dicht achter te rijden.",
+          "source": "Verkeersregels; fietsersbond.nl"
+        },
+        {
+          "id": "bijzondere_wegen-7-2",
+          "type": "janee",
+          "prompt": "In deze straat rijden twee fietsers naast elkaar voor je. Je kunt er niet langs. Mag je claxonneren zodat ze ruimte maken?",
+          "signs": [
+            "FIETSSTRAAT"
+          ],
+          "answer": false,
+          "explanation": "Nee. Fietsers mogen met z'n tweeën naast elkaar rijden. Claxonneren mag alleen bij dreigend gevaar. Blijf rustig erachter tot er genoeg ruimte is om in te halen.",
+          "source": "RVV art. 3 en 28"
+        },
+        {
+          "id": "bijzondere_wegen-7-3",
+          "type": "janee",
+          "prompt": "Verbiedt dit bord je om een fietser in te halen?",
+          "signs": [
+            "FIETSSTRAAT"
+          ],
+          "answer": false,
+          "explanation": "Nee. Het bord is geen inhaalverbod. Je mag een fietser inhalen als je genoeg ruimte hebt en niemand in gevaar brengt. Vaak is het rustiger om er even achter te blijven.",
+          "source": "Verkeersregels; fietsersbond.nl"
+        },
+        {
+          "id": "bijzondere_wegen-7-4",
+          "type": "janee",
+          "prompt": "Jij rijdt in een fietsstraat. Op dit kruispunt staan geen voorrangsborden en liggen geen haaientanden. Heb jij voorrang op auto A?",
+          "scene": {
+            "type": "kruising",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "from": "z",
+                "to": "n"
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "from": "o",
+                "to": "n"
+              }
+            ]
+          },
+          "answer": false,
+          "explanation": "Nee. Een fietsstraat is geen voorrangsweg. Zonder borden of haaientanden gaat rechts voor. A komt van rechts, dus jij wacht. Vaak regelen haaientanden de voorrang wel: kijk ernaar.",
+          "source": "RVV art. 15"
+        },
+        {
+          "id": "bijzondere_wegen-7-5",
+          "type": "keuze",
+          "prompt": "Wat voor strook ligt er rechts van jou?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.35
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "suggestionLane": true
+          },
+          "options": [
+            "Een fietsstrook",
+            "Een vluchtstrook",
+            "Een suggestiestrook",
+            "Een busstrook"
+          ],
+          "answer": 2,
+          "explanation": "Er staan geen fietsen op deze strook. Daarom is het geen fietsstrook, ook al rijden fietsers er vaak wel. Een fietsstrook herken je aan de afbeelding van een fiets.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "bijzondere_wegen-7-6",
+          "type": "janee",
+          "prompt": "Er komt een brede tegenligger aan. Mag je over de strook rechts van je rijden om ruimte te maken?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "vrachtwagen",
+                "lane": 0,
+                "pos": 0.8,
+                "oncoming": true
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "suggestionLane": true
+          },
+          "answer": true,
+          "explanation": "Ja. Dit is een suggestiestrook en die hoort gewoon bij de rijbaan. Kijk wel eerst in je rechterspiegel: een fietser die daar rijdt, mag je niet in gevaar brengen.",
+          "source": "RVV art. 1 en 10"
+        },
+        {
+          "id": "bijzondere_wegen-7-7",
+          "type": "meerdere",
+          "prompt": "Waaraan herken je een echte fietsstrook?",
+          "options": [
+            "Het asfalt is rood",
+            "Er loopt een streep langs",
+            "Er staan afbeeldingen van een fiets op",
+            "Er rijdt een fietser op"
+          ],
+          "answers": [
+            1,
+            2
+          ],
+          "explanation": "De afbeelding van een fiets maakt het een fietsstrook. Rood asfalt zegt niets: ook een suggestiestrook kan rood zijn. Zonder fietssymbool gelden de regels voor fietsstroken dus niet.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "bijzondere_wegen-7-8",
+          "type": "janee",
+          "prompt": "Je wilt een passagier laten uitstappen op deze strook. Er zijn geen borden of gele strepen. Mag je hier even stilstaan?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.5
+              },
+              {
+                "id": "A",
+                "kind": "fiets",
+                "lane": 0,
+                "pos": 0.1
+              }
+            ],
+            "lanes": 1,
+            "oncomingLanes": 1,
+            "centerLine": "onderbroken",
+            "suggestionLane": true
+          },
+          "answer": true,
+          "explanation": "Ja. Op een suggestiestrook mag je stilstaan, omdat het geen fietsstrook is. Laat je passagier wel eerst omkijken: een open deur is gevaarlijk voor fietsers.",
+          "source": "RVV art. 1 en 23"
+        },
+        {
+          "id": "bijzondere_wegen-7-9",
+          "type": "keuze",
+          "prompt": "Je volgt een fietser in een fietsstraat van 30 km/u. Er komen tegenliggers aan. Wat doe je?",
+          "signs": [
+            "FIETSSTRAAT"
+          ],
+          "options": [
+            "Je haalt snel in, vlak langs de fietser",
+            "Je rijdt dicht achter de fietser, zodat die harder fietst",
+            "Je blijft op afstand achter de fietser"
+          ],
+          "answer": 2,
+          "explanation": "Inhalen kan pas als je ruim om de fietser heen kunt. Met tegenliggers lukt dat niet. Dicht erachter rijden is gevaarlijk: valt de fietser, dan kun je niet meer stoppen.",
+          "source": "RVV art. 11 en 19"
+        }
+      ]
+    },
+    {
+      "id": "bijzondere_wegen-8",
+      "title": "Ritsen, trajectcontrole en pech",
+      "tips": [
+        {
+          "title": "Ritsen",
+          "text": "Houdt een rijstrook op, dan rijd je bij druk verkeer door tot dicht bij het einde. Daar voeg je om en om in. Ritsen is een afspraak. Volgens de regels laat wie van strook wisselt het andere verkeer voorgaan.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.45,
+                "toLane": 0
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.75
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.15
+              }
+            ],
+            "lanes": 2,
+            "laneEnds": "rechts"
+          }
+        },
+        {
+          "title": "Strepen en vlakken bij de afrit",
+          "text": "Korte, dikke strepen (blokmarkering) scheiden de in- of uitrijstrook van de doorgaande rijbaan. Waar de wegen splitsen, begint het witte puntstuk. Daar mag je nooit overheen. Kies dus op tijd.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.2
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.6
+              }
+            ],
+            "lanes": 2,
+            "exit": true
+          }
+        },
+        {
+          "title": "Weten waar je bent",
+          "text": "Om de 100 meter staat een groen hectometerpaaltje met het wegnummer, een getal en Re of Li. Geef dat door als je hulp nodig hebt. Bij trajectcontrole meten camera's je gemiddelde snelheid over een heel stuk weg."
+        },
+        {
+          "title": "Pech op een spitsstrook",
+          "text": "Een open spitsstrook is een gewone rijstrook. Kom je daar stil te staan, dan is dat direct gevaar: bel 112. Rijd bij pech als het kan altijd door naar een vluchthaven, parkeerplaats of tankstation.",
+          "signs": [
+            "C23-01",
+            "L14"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bijzondere_wegen-8-1",
+          "type": "keuze",
+          "prompt": "Het is druk en jouw rijstrook houdt verderop op. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.15
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.35
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.75
+              }
+            ],
+            "lanes": 2,
+            "laneEnds": "rechts"
+          },
+          "options": [
+            "Je rijdt door tot dicht bij het einde en voegt dan in",
+            "Je remt nu hard af om meteen links in te voegen",
+            "Je stopt aan het einde en wacht op een lege weg"
+          ],
+          "answer": 0,
+          "explanation": "Zo worden beide rijstroken goed gebruikt en blijft de file korter. Pas je snelheid aan die van de andere strook aan. Invoegen is wel wisselen van strook, dus dwing niets af.",
+          "source": "RVV art. 54; anwb.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-2",
+          "type": "hotspot",
+          "prompt": "Jouw rijstrook houdt op en jij wilt nu invoegen. Tik aan wie volgens de regels als eerste mag.",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.45,
+                "toLane": 0
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.2
+              }
+            ],
+            "lanes": 2,
+            "laneEnds": "rechts"
+          },
+          "answer": "A",
+          "explanation": "Jij wisselt van rijstrook. Dat is een bijzondere manoeuvre, dus jij laat A voorgaan. Bij het ritsen krijg je vaak ruimte, maar je hebt er geen recht op.",
+          "source": "RVV art. 54"
+        },
+        {
+          "id": "bijzondere_wegen-8-3",
+          "type": "keuze",
+          "prompt": "Naast jou houdt een rijstrook op. Auto A wil voor jou invoegen in druk verkeer. Wat doe je?",
+          "scene": {
+            "type": "weg",
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.15
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.5,
+                "toLane": 0
+              }
+            ],
+            "lanes": 2,
+            "laneEnds": "rechts"
+          },
+          "options": [
+            "Je stopt tot de hele andere strook leeg is",
+            "Je sluit dicht aan zodat A niet kan invoegen",
+            "Je laat A ertussen"
+          ],
+          "answer": 2,
+          "explanation": "Ritsen werkt als iedereen één auto voor laat gaan. Je bent het niet verplicht, maar zo rijdt het door. Laat je de hele rij voor, dan staat het verkeer achter jou stil.",
+          "source": "anwb.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-4",
+          "type": "keuze",
+          "prompt": "Op een stuk snelweg staat \"trajectcontrole\". Wat wordt er gemeten?",
+          "options": [
+            "Je afstand tot de auto voor je",
+            "Je snelheid op één punt",
+            "Je gemiddelde snelheid over het hele stuk"
+          ],
+          "answer": 2,
+          "explanation": "Camera's leggen vast wanneer je het stuk op- en afrijdt. Daaruit volgt je gemiddelde snelheid. Alleen even afremmen bij een camera helpt dus niet.",
+          "source": "om.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-5",
+          "type": "getal",
+          "prompt": "Je hebt pech op de snelweg en zoekt een hectometerpaaltje. Om de hoeveel meter staat er een?",
+          "answer": 100,
+          "unit": "m",
+          "explanation": "Een hectometer is 100 meter. Je bent dus nooit ver van een paaltje. Loop erheen achter de vangrail, niet over de vluchtstrook.",
+          "source": "rijksoverheid.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-6",
+          "type": "meerdere",
+          "prompt": "Je belt om hulp op de snelweg. Wat lees je op het hectometerpaaltje en geef je door?",
+          "options": [
+            "De naam van de volgende afrit",
+            "Het wegnummer, zoals A12",
+            "Re of Li",
+            "Het getal, zoals 50,8",
+            "De maximumsnelheid"
+          ],
+          "answers": [
+            1,
+            2,
+            3
+          ],
+          "explanation": "Met die gegevens weten hulpdiensten op welke weg, waar precies en aan welke kant je staat. Een afrit in de buurt is veel minder nauwkeurig en staat er niet op.",
+          "source": "rijksoverheid.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-7",
+          "type": "keuze",
+          "prompt": "Je auto valt stil op een open spitsstrook en je kunt niet verder. Je zit veilig achter de vangrail. Wie bel je als eerste?",
+          "options": [
+            "De pechhulp",
+            "112",
+            "Een vriend die je kan slepen"
+          ],
+          "answer": 1,
+          "explanation": "Op een open spitsstrook rijdt het verkeer gewoon door. Je auto staat dus in de weg en dat is direct gevaar. De verkeerscentrale kan de strook afsluiten. De pechhulp komt daarna.",
+          "source": "rijkswaterstaat.nl"
+        },
+        {
+          "id": "bijzondere_wegen-8-8",
+          "type": "janee",
+          "prompt": "Jij volgt de uitrijstrook, maar je wilt bij nader inzien rechtdoor. Voor je begint het puntstuk. Mag je er nog overheen terug?",
+          "answer": false,
+          "explanation": "Nee. Over een puntstuk (het witte vlak waar twee wegen splitsen) mag je nooit rijden. Neem de afrit en kom via de oprit terug op de snelweg.",
+          "source": "RVV art. 77"
+        },
+        {
+          "id": "bijzondere_wegen-8-9",
+          "type": "keuze",
+          "prompt": "Wat vertelt een blokmarkering, dus korte dikke strepen, tussen twee rijstroken?",
+          "options": [
+            "Dat je niet van strook mag wisselen",
+            "Dat de strook ernaast een in- of uitrijstrook is",
+            "Dat de strook ernaast voor bussen is"
+          ],
+          "answer": 1,
+          "explanation": "Blokmarkering ligt tussen de doorgaande rijbaan en een in- of uitrijstrook. Je mag eroverheen om in of uit te voegen. Een doorgetrokken streep verbiedt wisselen wel.",
+          "source": "RVV art. 1 en 11"
+        }
+      ]
+    }
+  ]
+}

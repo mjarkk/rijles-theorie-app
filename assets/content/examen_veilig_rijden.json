@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "examen-veilig_rijden-1",
+      "type": "keuze",
+      "prompt": "Je rijdt achter vrachtwagen V. Je ziet geen van de buitenspiegels van V. Wat betekent dat?",
+      "scene": {
+        "type": "weg",
+        "lanes": 2,
+        "shoulder": true,
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.12
+          },
+          {
+            "id": "V",
+            "kind": "vrachtwagen",
+            "lane": 1,
+            "pos": 0.58
+          }
+        ]
+      },
+      "options": [
+        "De spiegels van V zijn ingeklapt",
+        "De chauffeur kan jou ook niet zien",
+        "Je afstand tot V is precies goed"
+      ],
+      "answer": 1,
+      "explanation": "Recht achter een vrachtwagen ziet de chauffeur niets. Jij ziet bovendien niet wat er vóór V gebeurt. Vergroot je afstand tot je de spiegels ziet.",
+      "source": "ANWB, Dode hoeken van een vrachtauto"
+    },
+    {
+      "id": "examen-veilig_rijden-2",
+      "type": "keuze",
+      "prompt": "Bij 40 km/u is je remweg ongeveer 8 meter. Hoe lang is die op dezelfde weg ongeveer bij 80 km/u?",
+      "options": [
+        "24 meter",
+        "12 meter",
+        "32 meter",
+        "16 meter"
+      ],
+      "answer": 2,
+      "explanation": "Je rijdt twee keer zo hard, dus je remweg wordt vier keer zo lang: 4 × 8 = 32 meter. Wie denkt dat hij verdubbelt, rekent zijn remweg veel te kort.",
+      "source": "ANWB, Rijden bij gladheid"
+    },
+    {
+      "id": "examen-veilig_rijden-3",
+      "type": "janee",
+      "prompt": "Je bent moe en reageert na twee seconden in plaats van één. Wordt je remweg daardoor langer?",
+      "answer": false,
+      "explanation": "Alleen je reactieafstand wordt langer. De remweg begint pas als je remt en hangt af van je snelheid, de weg en je banden. Je stopafstand wordt wel langer.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-veilig_rijden-4",
+      "type": "getal",
+      "prompt": "Je rijdt 100 km/u. Je reactieafstand is 30 meter en je remweg 50 meter. Na hoeveel meter sta je stil?",
+      "answer": 80,
+      "unit": "m",
+      "explanation": "Je stopafstand is je reactieafstand plus je remweg: 30 + 50 = 80 meter. Kijk daarom altijd ver vooruit.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-veilig_rijden-5",
+      "type": "keuze",
+      "prompt": "De mist trekt op. Je kunt weer 150 meter ver kijken. Wat doe je met je mistachterlicht?",
+      "options": [
+        "Meteen uitzetten",
+        "Aan laten zolang de weg nat is",
+        "Aan laten tot je bestemming"
+      ],
+      "answer": 0,
+      "explanation": "Het mistachterlicht mag alleen als je door mist of sneeuw minder dan 50 meter ver kijkt. Bij beter zicht verblind je er de bestuurders achter je mee.",
+      "source": "RVV art. 34"
+    },
+    {
+      "id": "examen-veilig_rijden-6",
+      "type": "meerdere",
+      "prompt": "De weg is spiegelglad door ijzel en je moet toch rijden. Wat doe je?",
+      "options": [
+        "Je volgafstand verdubbelen",
+        "De banden zachter maken voor extra grip",
+        "Je snelheid halveren",
+        "Bij een noodstop met ABS pompend remmen"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Rustig rijden en veel ruimte houden helpen echt. Zachte banden maken je auto juist minder stabiel. Met ABS trap je bij een noodstop het pedaal hard in en houd je het daar.",
+      "source": "ANWB, Rijden bij gladheid"
+    },
+    {
+      "id": "examen-veilig_rijden-7",
+      "type": "janee",
+      "prompt": "Je rijdt een scherpe bocht in en merkt dat je te hard gaat. Is het verstandig om nu hard te remmen?",
+      "answer": false,
+      "explanation": "Je banden gebruiken hun grip al om te sturen. Rem je ook nog hard, dan kan de auto gaan schuiven. Laat het gas los, kijk waar je heen wilt en stuur rustig door.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-veilig_rijden-8",
+      "type": "volgorde",
+      "prompt": "Je krijgt pech in een tunnel. Er is geen brand. Zet de stappen in de goede volgorde.",
+      "items": [
+        "Alarmlichten aan en naar de tunnelwand sturen",
+        "Motor uitzetten en de sleutel laten zitten",
+        "Uitstappen en langs de wand naar de hulppost lopen",
+        "Bellen met de noodtelefoon"
+      ],
+      "explanation": "Eerst waarschuw je anderen en maak je de rijbaan vrij. Daarna breng je jezelf in veiligheid. In de hulppost bel je de verkeerscentrale, die een rijstrook kan afsluiten.",
+      "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+    },
+    {
+      "id": "examen-veilig_rijden-9",
+      "type": "hotspot",
+      "prompt": "Vrachtwagen V slaat rechtsaf. Wie loopt nu het meeste gevaar?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "V",
+            "kind": "vrachtwagen",
+            "from": "n",
+            "to": "w"
+          },
+          {
+            "id": "F",
+            "kind": "fiets",
+            "from": "n",
+            "to": "z"
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "from": "o",
+            "to": "w"
+          },
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          }
+        ]
+      },
+      "answer": "F",
+      "explanation": "F gaat rechtdoor en fietst rechts bij V. De chauffeur ziet daar weinig, en V draait over het pad van F. Houd er rekening mee dat V of F ineens stopt.",
+      "source": "RVV art. 18; ANWB, Dode hoeken van een vrachtauto"
+    },
+    {
+      "id": "examen-veilig_rijden-10",
+      "type": "keuze",
+      "prompt": "Een basisschool gaat net uit. Er lopen veel kinderen op de stoep. Je mag hier 30 km/u. Hoe hard rijd je?",
+      "options": [
+        "Langzamer dan 30, klaar om te stoppen",
+        "Precies 30, dat is hier de goede snelheid",
+        "30, en ik rem zodra een kind oversteekt"
+      ],
+      "answer": 0,
+      "explanation": "De maximumsnelheid is geen advies. Kinderen letten op elkaar en niet op jou. Hoe langzamer je rijdt, hoe korter je stopafstand is als er ineens een kind de weg op stapt.",
+      "source": "RVV art. 19; algemeen rijadvies"
+    },
+    {
+      "id": "examen-veilig_rijden-11",
+      "type": "keuze",
+      "prompt": "Een tegenligger haalt in en rijdt recht op je af. Rechts van je is een vlakke berm. Wat doe je?",
+      "options": [
+        "Naar de linkerkant van de weg uitwijken",
+        "Je groot licht aandoen en je snelheid vasthouden",
+        "Krachtig remmen en zo ver mogelijk naar rechts gaan"
+      ],
+      "answer": 2,
+      "explanation": "Door te remmen geef je de ander meer tijd en ruimte. Ga niet naar links: de ander kan op het laatste moment terug naar die kant sturen.",
+      "source": "Algemeen rijadvies"
+    },
+    {
+      "id": "examen-veilig_rijden-12",
+      "type": "keuze",
+      "prompt": "Voor je rijdt een auto steeds langzamer. De bestuurder kijkt naar de huisnummers. Waar houd je rekening mee?",
+      "options": [
+        "De auto kan ineens stoppen of afslaan",
+        "De auto gaat zo weer harder rijden",
+        "De auto maakt ruimte zodat jij kunt inhalen"
+      ],
+      "answer": 0,
+      "explanation": "Wie een adres zoekt, let minder op het verkeer en vergeet soms richting aan te geven. Houd extra afstand. Inhalen is nu gevaarlijk, want de auto kan zo naar links gaan.",
+      "source": "CBR theorie-examenplan auto"
+    },
+    {
+      "id": "examen-veilig_rijden-13",
+      "type": "keuze",
+      "prompt": "In de schemering steekt een hert de weg over, ver voor je auto. De weg is weer leeg. Wat doe je?",
+      "options": [
+        "Langzaam rijden, er kunnen er meer volgen",
+        "Stoppen en uitstappen om te kijken",
+        "Weer gewoon doorrijden, het hert is weg"
+      ],
+      "answer": 0,
+      "explanation": "Herten steken vaak niet alleen over. In de schemering zie je de volgende pas laat. Staat er toch een vlak voor je, rem dan hard en houd je stuur recht.",
+      "source": "ANWB, Aanrijding met een hert"
+    },
+    {
+      "id": "examen-veilig_rijden-14",
+      "type": "keuze",
+      "prompt": "Je hoort op de radio dat er een spookrijder op jouw autosnelweg rijdt. Wat doe je?",
+      "options": [
+        "Rechts rijden en niet inhalen",
+        "Links rijden en goed vooruitkijken",
+        "Omkeren zodra de weg leeg is",
+        "Op de rijbaan stoppen en wachten"
+      ],
+      "answer": 0,
+      "explanation": "Een spookrijder rijdt vaak op de strook die voor jou links is. Zie je hem, waarschuw dan met je lichten. Bel daarna op een veilige plek 112.",
+      "source": "Rijkswaterstaat, Spookrijden"
+    },
+    {
+      "id": "examen-veilig_rijden-15",
+      "type": "keuze",
+      "prompt": "In een tunnel staat het verkeer stil. Een stuk vóór je zie je rook en vlammen. Wat doe je?",
+      "signs": [
+        "L19"
+      ],
+      "options": [
+        "In de auto wachten met de ramen dicht",
+        "Motor uit en te voet naar de nooduitgang gaan",
+        "Keren en zo snel mogelijk naar buiten rijden"
+      ],
+      "answer": 1,
+      "explanation": "Rook vult een tunnel heel snel, en ook je auto. Loop langs de wand van de brand weg. Als iemand keert, kunnen de hulpdiensten er niet meer door.",
+      "source": "Rijkswaterstaat, Pech of brand in een tunnel"
+    },
+    {
+      "id": "examen-veilig_rijden-16",
+      "type": "keuze",
+      "prompt": "Aan de andere kant van de snelweg is een ongeval gebeurd. De hulpdiensten zijn er al. Wat doe je?",
+      "options": [
+        "Op de vluchtstrook stoppen om hulp aan te bieden",
+        "Doorrijden en op het verkeer voor je letten",
+        "Langzaam rijden om te zien wat er is gebeurd"
+      ],
+      "answer": 1,
+      "explanation": "Wie naar het ongeval kijkt, ziet niet dat de auto ervoor remt. Zo ontstaan nieuwe botsingen. Op de vluchtstrook breng je jezelf in gevaar.",
+      "source": "WVW art. 5; RVV art. 43"
+    },
+    {
+      "id": "examen-veilig_rijden-17",
+      "type": "keuze",
+      "prompt": "Je staat met een lekke band op de vluchtstrook van een autosnelweg. In de kofferbak ligt een reservewiel. Wat doe je?",
+      "options": [
+        "Het wiel verwisselen als het niet druk is",
+        "Achter de vangrail gaan staan en hulp bellen",
+        "Zelf snel het wiel verwisselen"
+      ],
+      "answer": 1,
+      "explanation": "Bij het wisselen zit je vlak naast verkeer dat 100 km/u of harder rijdt. Eén kleine fout van een ander is dan dodelijk. Pechhulp kan de plek goed beveiligen.",
+      "source": "ANWB, Wiel verwisselen; Rijkswaterstaat, Pech op de snelweg"
+    },
+    {
+      "id": "examen-veilig_rijden-18",
+      "type": "meerdere",
+      "prompt": "Je belt 112 na een ongeval met een fietser. Wat vertel je meteen?",
+      "options": [
+        "Wat er aan de hand is",
+        "Waar je auto verzekerd is",
+        "Waar je hulp nodig hebt",
+        "Welke hulpdienst er moet komen",
+        "Wie volgens jou de schuld heeft"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Zo kan de meldkamer snel de juiste hulp sturen. De schuldvraag komt later. Blijf aan de lijn tot de medewerker zegt dat je mag ophangen.",
+      "source": "Rijksoverheid, Alarmnummer 112"
+    },
+    {
+      "id": "examen-veilig_rijden-19",
+      "type": "janee",
+      "prompt": "De zijruiten van je auto zijn van gelaagd glas. Je raakt te water en de ramen gaan niet open. Is de achterruit dan een goede uitweg?",
+      "answer": true,
+      "explanation": "Gelaagd glas sla je niet kapot. De achterruit is bijna nooit van gelaagd glas en de achterkant blijft het langst boven water. Zoek van tevoren uit welk glas jouw auto heeft.",
+      "source": "ANWB, Auto te water"
+    },
+    {
+      "id": "examen-veilig_rijden-20",
+      "type": "keuze",
+      "prompt": "Je hebt langs een drukke straat geparkeerd en wilt uitstappen. Wat doe je eerst?",
+      "options": [
+        "Snel uitstappen, zodat je portier kort open is",
+        "In je spiegel en over je schouder kijken",
+        "Je portier een stukje opendoen en dan kijken"
+      ],
+      "answer": 1,
+      "explanation": "Een fietser kan vlak langs je auto rijden en niet meer uitwijken. Ook een portier dat maar een stukje open staat, kan iemand raken. Kijk dus voordat je iets opendoet.",
+      "source": "WVW art. 5; algemeen rijadvies"
+    }
+  ]
+}

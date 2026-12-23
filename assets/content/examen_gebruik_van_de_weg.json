@@ -1,0 +1,411 @@
+{
+  "questions": [
+    {
+      "id": "examen-gebruik_van_de_weg-1",
+      "type": "keuze",
+      "prompt": "Je rijdt op de middelste rijstrook en hebt bus A net ingehaald. Verderop rijdt niemand. Wat doe je?",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.8
+          },
+          {
+            "id": "A",
+            "kind": "bus",
+            "lane": 2,
+            "pos": 0.25
+          }
+        ],
+        "lanes": 3,
+        "shoulder": true
+      },
+      "options": [
+        "Je blijft in het midden, want je rijdt al op de maximumsnelheid",
+        "Je gaat terug naar de rechterrijstrook",
+        "Je blijft in het midden tot er iemand achter je komt"
+      ],
+      "answer": 1,
+      "explanation": "Je houdt altijd zoveel mogelijk rechts. Zodra je klaar bent met inhalen en genoeg afstand hebt, ga je terug. Wachten tot iemand achter je zit, is te laat.",
+      "source": "RVV art. 3"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-2",
+      "type": "janee",
+      "prompt": "Auto A heeft links voorgesorteerd, geeft linksaf aan en wacht. Je kunt er rechts langs over deze fietsstrook. Er rijdt geen fietser. Mag dat?",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.2
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.6,
+            "stil": true
+          }
+        ],
+        "lanes": 1,
+        "oncomingLanes": 1,
+        "centerLine": "onderbroken",
+        "cycleLane": true
+      },
+      "answer": true,
+      "explanation": "Ja. De streep van deze fietsstrook is onderbroken, dus je mag erover rijden als je geen fietser hindert. A heeft links voorgesorteerd en geeft linksaf aan. Die mag je rechts inhalen.",
+      "source": "RVV art. 10 en 11"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-3",
+      "type": "keuze",
+      "prompt": "Je sorteert voor om rechtsaf te slaan. Hoe rijd je?",
+      "options": [
+        "Eerst iets naar links voor een ruime bocht",
+        "Zo ver mogelijk naar rechts",
+        "Midden op je weghelft"
+      ],
+      "answer": 1,
+      "explanation": "Voor rechtsaf ga je op tijd zoveel mogelijk rechts rijden. Dan kan er geen fietser tussen jou en de stoep komen en ziet het verkeer achter je wat je gaat doen.",
+      "source": "RVV art. 17"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-4",
+      "type": "hotspot",
+      "prompt": "De tegenligger wil inhalen. Tik op de auto die over de middenstrepen mag.",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.2
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.8,
+            "oncoming": true
+          }
+        ],
+        "lanes": 1,
+        "oncomingLanes": 1,
+        "centerLine": "linksDoorgetrokken"
+      },
+      "answer": "jij",
+      "explanation": "De streep aan jouw kant is onderbroken, dus jij mag eroverheen. Aan de kant van tegenligger A ligt de doorgetrokken streep. A moet dus op zijn eigen weghelft blijven.",
+      "source": "RVV art. 76"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-5",
+      "type": "meerdere",
+      "prompt": "Welke voertuigen mag je hier inhalen, als de weg vrij is?",
+      "signs": [
+        "F1"
+      ],
+      "options": [
+        "Een speedpedelec",
+        "Een motor",
+        "Een tractor",
+        "Een paard met wagen",
+        "Een fietser"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Bij dit bord mogen motorvoertuigen elkaar niet inhalen. Een motor en een tractor zijn motorvoertuigen. Een fiets, een paard met wagen en een speedpedelec (een soort bromfiets) zijn dat niet.",
+      "source": "RVV art. 1 en bijlage 1, bord F1"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-6",
+      "type": "getal",
+      "prompt": "Je rijdt om 22.00 uur op een autosnelweg met een aanhanger van 1.000 kg. Op de borden staat 100 met \"6-19 h\". Hoe hard mag je maximaal?",
+      "signs": [
+        "G1"
+      ],
+      "answer": 90,
+      "unit": "km/u",
+      "explanation": "Het bord met 100 geldt om 22.00 uur niet meer, dus voor de meeste auto's is het dan 130. Met een aanhanger tot en met 3.500 kg blijft 90 km/u jouw maximum.",
+      "source": "RVV art. 21, 22 en 67"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-7",
+      "type": "keuze",
+      "prompt": "Je rijdt om 6.30 uur op een autosnelweg. Er staat een bord 120 met \"19-6 h\" en een bord 100 met \"6-19 h\". Hoe hard mag je maximaal?",
+      "signs": [
+        "G1"
+      ],
+      "options": [
+        "130 km/u",
+        "100 km/u",
+        "120 km/u"
+      ],
+      "answer": 1,
+      "explanation": "Om 6.30 uur geldt het bord met \"6-19 h\": 100 km/u. Het bord met 120 geldt alleen 's avonds en 's nachts. De standaard van 130 geldt pas als er geen ander maximum is aangegeven.",
+      "source": "RVV art. 62 en 67"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-8",
+      "type": "janee",
+      "prompt": "Je hebt een zone van 30 km/u verlaten langs dit eindbord. Je bent nog binnen de bebouwde kom. Mag je nu 50 km/u rijden?",
+      "signs": [
+        "A1-30-ZE"
+      ],
+      "answer": true,
+      "explanation": "Ja. Na het eindbord geldt weer de gewone maximumsnelheid. Binnen de bebouwde kom is dat 50 km/u, zolang er geen ander snelheidsbord staat.",
+      "source": "RVV art. 20 en 66"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-9",
+      "type": "volgorde",
+      "prompt": "Een personenauto zonder aanhanger rijdt langs deze plekken. Zet de maximumsnelheden van hoog naar laag. Er staan geen andere borden.",
+      "items": [
+        "Autosnelweg om 21.00 uur",
+        "Autoweg",
+        "Gewone weg buiten de bebouwde kom",
+        "Doorgaande weg in een dorp"
+      ],
+      "explanation": "Het rijtje is 130, 100, 80 en 50 km/u. Overdag geldt op de meeste autosnelwegen 100 km/u, maar die borden gelden na 19.00 uur niet meer.",
+      "source": "RVV art. 20 en 21"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-10",
+      "type": "keuze",
+      "prompt": "Je wilt een passagier afzetten bij het station. Waar mag je daarvoor even stoppen?",
+      "options": [
+        "Op de rijbaan naast een fietsstrook, met alarmlichten aan",
+        "Op de fietsstrook, als er geen fietser aankomt",
+        "Bij een bushalte, als de bus er niet door wordt gehinderd"
+      ],
+      "answer": 2,
+      "explanation": "Bij een bushalte mag je iemand direct laten in- of uitstappen, als je de bus niet hindert. Op een fietsstrook en op de rijbaan ernaast mag je nooit stilstaan, ook niet heel kort.",
+      "source": "RVV art. 23"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-11",
+      "type": "getal",
+      "prompt": "Je zoekt een parkeerplek bij een kruispunt. Tot de hoek is het nog 3 meter. Hoeveel meter moet je minstens verder naar achteren?",
+      "answer": 2,
+      "unit": "m",
+      "explanation": "Je moet minstens 5 meter van een kruispunt af blijven. Je staat op 3 meter, dus er moet nog 2 meter bij. Anders kan het verkeer uit de zijstraat jou en de weg niet goed zien.",
+      "source": "RVV art. 24"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-12",
+      "type": "keuze",
+      "prompt": "Je komt om 9.40 uur aan in een blauwe zone waar je twee uur mag parkeren. Je zet je parkeerschijf zo laat als mag. Hoe laat moet je uiterlijk weg zijn?",
+      "signs": [
+        "E10"
+      ],
+      "options": [
+        "11.30 uur",
+        "12.00 uur",
+        "11.40 uur"
+      ],
+      "answer": 1,
+      "explanation": "Je mag de aankomsttijd naar boven afronden op het eerstvolgende hele of halve uur. Dat is 10.00 uur. Met twee uur parkeertijd moet je dus om 12.00 uur weg zijn.",
+      "source": "RVV art. 25"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-13",
+      "type": "janee",
+      "prompt": "Je stopt langs deze weg om een kast uit te laden die je meteen naar binnen draagt. Mag dat?",
+      "signs": [
+        "E1"
+      ],
+      "answer": true,
+      "explanation": "Ja. Dit bord verbiedt parkeren. Direct laden of lossen is geen parkeren, zolang je er zonder pauze mee bezig bent. Ga je daarna binnen koffie drinken, dan parkeer je wel.",
+      "source": "RVV art. 1 en bijlage 1, bord E1"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-14",
+      "type": "janee",
+      "prompt": "Je bezoekt een vriend met een parkeervergunning voor zijn eigen auto. Mag jij je auto op deze plek zetten?",
+      "signs": [
+        "E9"
+      ],
+      "answer": false,
+      "explanation": "Nee. De vergunning moet voor jouw auto gelden. Dat je vriend er een heeft voor een andere auto, helpt je niet. Zoek een plek zonder dit bord of regel een bezoekersvergunning.",
+      "source": "RVV art. 24 en bijlage 1, bord E9"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-15",
+      "type": "janee",
+      "prompt": "Het regent hard en het zicht is nog 120 meter. Mag je je mistachterlicht aanzetten?",
+      "answer": false,
+      "explanation": "Nee. Het mistachterlicht mag alleen bij mist of sneeuwval, en pas als het zicht minder is dan 50 meter. In de regen verblind je er het verkeer achter je mee. Je dimlicht is genoeg.",
+      "source": "RVV art. 34"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-16",
+      "type": "keuze",
+      "prompt": "Je rijdt 's nachts met groot licht op een donkere weg. Fietser A komt je tegemoet. Wat doe je?",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.15
+          },
+          {
+            "id": "A",
+            "kind": "fiets",
+            "lane": 0,
+            "pos": 0.8,
+            "oncoming": true
+          }
+        ],
+        "lanes": 1,
+        "oncomingLanes": 1,
+        "centerLine": "onderbroken"
+      },
+      "options": [
+        "Je schakelt over op stadslicht",
+        "Je houdt groot licht aan om de fietser goed te zien",
+        "Je schakelt over op dimlicht"
+      ],
+      "answer": 2,
+      "explanation": "Groot licht verblindt elke tegenligger, ook een fietser. Met dimlicht zie je de weg nog en verblind je niemand. Stadslicht is 's nachts te weinig om mee te rijden.",
+      "source": "RVV art. 32"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-17",
+      "type": "hotspot",
+      "prompt": "Jij hebt een vrachtauto ingehaald en wilt terug naar rechts. Motor A rijdt daar schuin achter je. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.6,
+            "toLane": 2
+          },
+          {
+            "id": "A",
+            "kind": "motor",
+            "lane": 2,
+            "pos": 0.32
+          }
+        ],
+        "lanes": 3,
+        "shoulder": true
+      },
+      "answer": "A",
+      "explanation": "Ook naar rechts gaan is van rijstrook wisselen. Jij laat motor A dus voorgaan. Dat je zoveel mogelijk rechts moet houden, geeft je geen voorrang.",
+      "source": "RVV art. 3 en 54"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-18",
+      "type": "meerdere",
+      "prompt": "Je rijdt op een autosnelweg. Waarvoor mag je op de vluchtstrook gaan staan?",
+      "signs": [
+        "G1"
+      ],
+      "options": [
+        "Je passagier wordt plotseling ernstig ziek",
+        "Je motor valt uit",
+        "Je moet de route opnieuw instellen",
+        "Je kinderen moeten naar het toilet",
+        "Je wilt je telefoon opnemen"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "De vluchtstrook is alleen voor noodgevallen, zoals een defect of iemand die acuut hulp nodig heeft. Voor al het andere rijd je door naar een parkeerplaats of tankstation.",
+      "source": "RVV art. 43"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-19",
+      "type": "keuze",
+      "prompt": "Auto A rijdt 60 waar je 80 mag. Je kunt er niet langs. Wat doe je?",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.15
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.6
+          },
+          {
+            "id": "B",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.85,
+            "oncoming": true
+          }
+        ],
+        "lanes": 1,
+        "oncomingLanes": 1,
+        "centerLine": "doorgetrokken"
+      },
+      "options": [
+        "Je knippert een keer met je groot licht",
+        "Je houdt afstand en wacht op een veilige plek",
+        "Je gaat dicht achter de auto rijden"
+      ],
+      "answer": 1,
+      "explanation": "Lichtsignalen mag je alleen geven om dreigend gevaar af te wenden. Langzaam rijden is dat niet. Dicht erachter rijden neemt je zicht en je remafstand weg.",
+      "source": "RVV art. 19 en 28"
+    },
+    {
+      "id": "examen-gebruik_van_de_weg-20",
+      "type": "janee",
+      "prompt": "Je rijdt op een weg met twee rijstroken in jouw richting. Er staat een file. De rechterrijstrook gaat sneller dan de linker. Mag je rechts blijven doorrijden?",
+      "scene": {
+        "type": "weg",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.45
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.15
+          },
+          {
+            "id": "B",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.5
+          },
+          {
+            "id": "C",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.85
+          }
+        ],
+        "lanes": 2
+      },
+      "answer": true,
+      "explanation": "Ja. Een file mag je rechts inhalen. Je hoeft je snelheid niet aan te passen aan de linkerrijstrook. Wissel niet steeds van strook om een plekje te winnen.",
+      "source": "RVV art. 13"
+    }
+  ]
+}

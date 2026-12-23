@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Shown until Flutter draws its first frame. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/achtergrond</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/achtergrond</item>
+    </style>
+    <!-- Behind the Flutter UI while the app runs. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/achtergrond</item>
+    </style>
+</resources>

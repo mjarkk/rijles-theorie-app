@@ -1,0 +1,1269 @@
+{
+  "id": "voertuigkennis",
+  "title": "Voertuigkennis",
+  "subtitle": "Ken je auto en zijn systemen",
+  "lessons": [
+    {
+      "id": "voertuigkennis-1",
+      "title": "Banden, lichten en lampjes",
+      "tips": [
+        {
+          "title": "Banden",
+          "text": "De hoofdgroeven zijn rondom minstens 1,6 mm diep. Een band met een bult is afgekeurd, ook met genoeg profiel. Winterbanden zijn in Nederland niet verplicht, wel verstandig: het rubber blijft zacht bij kou."
+        },
+        {
+          "title": "Bandenspanning",
+          "text": "Meet bij koude banden, want warme banden geven een te hoge waarde. De juiste spanning staat in het instructieboekje of op een sticker in je auto. Een te zachte band wordt heet, slijt sneller, remt slechter en kan klappen."
+        },
+        {
+          "title": "Kleuren op je dashboard",
+          "text": "Rood: stop zo snel mogelijk op een veilige plek. Brandt alleen het airbaglampje, dan mag je nog rustig naar een garage. Geel of oranje: rijd rustig en laat het snel nakijken. Knippert het motorlampje, stop dan ook. Groen en blauw: er staat iets aan, zoals je lichten."
+        },
+        {
+          "title": "Welk licht wanneer?",
+          "text": "In het donker rijd je met dimlicht. Groot licht (blauw lampje) mag alleen als je er niemand mee verblindt. Dim dus bij een tegenligger en als je dicht achter iemand rijdt. Dagrijlicht is alleen voor overdag."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-1-1",
+          "type": "keuze",
+          "prompt": "Hoe diep moeten de hoofdgroeven van je autobanden minstens zijn?",
+          "options": [
+            "1,0 mm",
+            "2,6 mm",
+            "4,0 mm",
+            "1,6 mm"
+          ],
+          "answer": 3,
+          "explanation": "1,6 mm is de wettelijke ondergrens, rondom de hele band. Dieper is beter: met weinig profiel voert een band water slecht af.",
+          "source": "Regeling voertuigen art. 5.2.27"
+        },
+        {
+          "id": "voertuigkennis-1-2",
+          "type": "koppel",
+          "prompt": "Welk licht hoort bij welke situatie?",
+          "pairs": [
+            {
+              "left": "Dimlicht",
+              "right": "Standaard als het nacht is"
+            },
+            {
+              "left": "Groot licht",
+              "right": "Donkere weg zonder ander verkeer in de buurt"
+            },
+            {
+              "left": "Mistachterlicht",
+              "right": "Mist met minder dan 50 meter zicht"
+            },
+            {
+              "left": "Dagrijlicht",
+              "right": "Overdag bij goed zicht"
+            },
+            {
+              "left": "Alarmlichten",
+              "right": "Pech op een gevaarlijke plek"
+            }
+          ],
+          "explanation": "Het verkeerde licht verblindt anderen of maakt je slecht zichtbaar. Dagrijlicht is niet genoeg in het donker: je achterlichten kunnen dan uit zijn.",
+          "source": "RVV art. 32, 34, 41 en 58"
+        },
+        {
+          "id": "voertuigkennis-1-3",
+          "type": "keuze",
+          "prompt": "Tijdens het rijden gaat het rode oliedruklampje branden. Wat doe je?",
+          "options": [
+            "Voorzichtig naar huis rijden en daar olie bijvullen",
+            "Rustig doorrijden tot de volgende onderhoudsbeurt",
+            "Zo snel mogelijk veilig stoppen en de motor uitzetten"
+          ],
+          "answer": 2,
+          "explanation": "Zonder genoeg oliedruk worden bewegende delen niet gesmeerd. De motor kan dan snel kapotgaan. Een rood lampje vraagt bijna altijd om direct stoppen.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-1-4",
+          "type": "janee",
+          "prompt": "Zijn winterbanden in Nederland wettelijk verplicht als het sneeuwt?",
+          "answer": false,
+          "explanation": "Nederland kent geen winterbandenplicht. Ze zijn wel verstandig: het rubber blijft soepel bij kou en geeft meer grip. In sommige andere landen zijn ze wel verplicht.",
+          "source": "ANWB, Winterbanden"
+        },
+        {
+          "id": "voertuigkennis-1-5",
+          "type": "keuze",
+          "prompt": "Wanneer meet je je bandenspanning het best?",
+          "options": [
+            "Als de banden nog koud zijn",
+            "Direct na een lange snelwegrit",
+            "Na een kwartier rijden, als de banden warm zijn"
+          ],
+          "answer": 0,
+          "explanation": "Rijden warmt de lucht in de band op, waardoor de druk stijgt. Meet je dan, dan lijkt de spanning in orde terwijl die te laag kan zijn.",
+          "source": "ANWB, Bandenspanning controleren"
+        },
+        {
+          "id": "voertuigkennis-1-6",
+          "type": "meerdere",
+          "prompt": "Wat zijn gevolgen van een te lage bandenspanning?",
+          "options": [
+            "Je verbruikt meer brandstof",
+            "Je remweg kan langer worden",
+            "Je banden gaan langer mee",
+            "De kans op een klapband neemt toe",
+            "Je auto ligt stabieler in de bocht"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Een zachte band vervormt en wordt heet. Daardoor slijt hij sneller en kan hij klappen. Ook stuurt en remt je auto slechter.",
+          "source": "ANWB, Bandenspanning controleren"
+        },
+        {
+          "id": "voertuigkennis-1-7",
+          "type": "janee",
+          "prompt": "Een band heeft nog 4 mm profiel, maar er zit een bult in de zijkant. Is de band dan afgekeurd?",
+          "answer": true,
+          "explanation": "Een band mag geen uitstulpingen hebben, hoeveel profiel er ook op zit. Een bult betekent dat de band van binnen beschadigd is en kan klappen.",
+          "source": "Regeling voertuigen art. 5.2.27"
+        },
+        {
+          "id": "voertuigkennis-1-8",
+          "type": "keuze",
+          "prompt": "Op je dashboard brandt een blauw lampje. Er komt 's nachts een tegenligger aan. Wat doe je?",
+          "options": [
+            "Je mistlichten uitzetten",
+            "Overschakelen naar dimlicht",
+            "Meteen stoppen, want de motor is te heet"
+          ],
+          "answer": 1,
+          "explanation": "Blauw betekent dat je groot licht aan staat. Bij een tegenligger is dat verboden, omdat je de ander verblindt. Een te hete motor geeft een rode waarschuwing.",
+          "source": "RVV art. 32"
+        },
+        {
+          "id": "voertuigkennis-1-9",
+          "type": "keuze",
+          "prompt": "Het rode acculampje blijft tijdens het rijden branden. Wat is er waarschijnlijk aan de hand?",
+          "options": [
+            "De accu wordt niet goed opgeladen",
+            "De accu is helemaal vol",
+            "Je hebt te veel lampen aan"
+          ],
+          "answer": 0,
+          "explanation": "Bij het starten brandt het lampje even, daarna hoort het uit te gaan. Blijft het aan, dan werkt bijvoorbeeld de dynamo niet. Stop veilig, want je auto kan stilvallen.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-1-10",
+          "type": "keuze",
+          "prompt": "Het oranje motorlampje brandt niet meer constant, maar gaat knipperen. Wat doe je?",
+          "options": [
+            "Doorrijden tot de volgende onderhoudsbeurt",
+            "Harder rijden om de motor schoon te rijden",
+            "Veilig stoppen en hulp bellen"
+          ],
+          "answer": 2,
+          "explanation": "Bij een constant oranje lampje kun je meestal voorzichtig naar een garage. Knippert het, dan is het probleem ernstiger en kan doorrijden de motor beschadigen.",
+          "source": "ANWB, Waarschuwingslampjes"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-6",
+      "title": "Lampjes herkennen",
+      "tips": [
+        {
+          "title": "Rood: stoppen",
+          "text": "Bij deze lampjes stop je zo snel mogelijk op een veilige plek en zet je de motor uit. Brandt het remlampje? Kijk dan eerst of de parkeerrem (handrem) er nog op staat.",
+          "signs": [
+            "DB-oliedruk",
+            "DB-koelvloeistof",
+            "DB-accu",
+            "DB-remsysteem"
+          ]
+        },
+        {
+          "title": "Geel of oranje: laten nakijken",
+          "text": "Rijd rustig en ga naar een garage. Knippert het motorlampje, stop dan direct. Knippert ESP kort, dan helpt het je tegen slippen. Bij het bandenlampje stop je eerst om je banden te bekijken.",
+          "signs": [
+            "DB-motorstoring",
+            "DB-abs",
+            "DB-esp",
+            "DB-bandenspanning"
+          ]
+        },
+        {
+          "title": "Airbag, gordel en stuur",
+          "text": "Brandt het airbaglampje, dan mag je nog rustig naar een garage. Bij het gordellampje zit iemand niet vast. Valt de stuurbekrachtiging uit, dan draait je stuur heel zwaar.",
+          "signs": [
+            "DB-airbag",
+            "DB-gordel",
+            "DB-stuurbekrachtiging"
+          ]
+        },
+        {
+          "title": "Licht en ruiten",
+          "text": "Deze lampjes vertellen wat er aan staat. Blauw is altijd groot licht. Bij mistlicht loopt er een golf door de strepen.",
+          "signs": [
+            "DB-dimlicht",
+            "DB-grootlicht",
+            "DB-mistlicht-voor",
+            "DB-mistachterlicht",
+            "DB-achterruitverwarming"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-6-1",
+          "type": "koppel",
+          "prompt": "Wat betekenen deze rode lampjes?",
+          "pairs": [
+            {
+              "sign": "DB-oliedruk",
+              "right": "De oliedruk is te laag"
+            },
+            {
+              "sign": "DB-koelvloeistof",
+              "right": "De motor wordt te heet"
+            },
+            {
+              "sign": "DB-accu",
+              "right": "De accu laadt niet op"
+            },
+            {
+              "sign": "DB-remsysteem",
+              "right": "Parkeerrem aan of remmen defect"
+            }
+          ],
+          "explanation": "Bij deze rode lampjes stop je zo snel mogelijk op een veilige plek. Rijd je door, dan kan de motor kapotgaan of kunnen je remmen uitvallen.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-2",
+          "type": "keuze",
+          "prompt": "Je rijdt weg en dit rode lampje blijft branden. Wat controleer je als eerste?",
+          "signs": [
+            "DB-remsysteem"
+          ],
+          "options": [
+            "Of je groot licht nog aan staat",
+            "Of de parkeerrem er nog op staat",
+            "Of een deur nog openstaat"
+          ],
+          "answer": 1,
+          "explanation": "Dit lampje hoort bij de remmen en de parkeerrem. Staat de parkeerrem eraf en brandt het nog steeds? Stop dan direct: er kan iets mis zijn met je remmen.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-3",
+          "type": "keuze",
+          "prompt": "Tijdens het rijden gaat dit rode lampje branden. Wat doe je?",
+          "signs": [
+            "DB-koelvloeistof"
+          ],
+          "options": [
+            "Doorrijden naar huis en morgen kijken",
+            "Harder rijden, want dan koelt de motor af",
+            "Veilig stoppen en de motor laten afkoelen"
+          ],
+          "answer": 2,
+          "explanation": "De motor is te heet. Rijd je door, dan kan hij kapotgaan. Draai de dop van de koelvloeistof niet open: er kan hete vloeistof uit spuiten.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-4",
+          "type": "keuze",
+          "prompt": "Welk lampje brandt als iemand de gordel niet om heeft?",
+          "options": [
+            "DB-accu",
+            "DB-stuurbekrachtiging",
+            "DB-airbag",
+            "DB-gordel"
+          ],
+          "optionSigns": true,
+          "answer": 3,
+          "explanation": "Het lampje toont een persoon met een gordel. Het airbaglampje lijkt erop, maar daar zie je een ronde ballon voor de persoon.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-5",
+          "type": "keuze",
+          "prompt": "Onder het rijden gaat dit lampje aan. Wat doe je?",
+          "signs": [
+            "DB-bandenspanning"
+          ],
+          "options": [
+            "Verder rijden, het systeem pompt de band op",
+            "Harder rijden, zodat de band warm wordt",
+            "Op een veilige plek stoppen en je banden bekijken"
+          ],
+          "answer": 2,
+          "explanation": "Een band heeft te weinig lucht of is lek. Met een zachte band stuur en rem je slechter en kan de band klappen. Pomp hem zo snel mogelijk op.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-6",
+          "type": "keuze",
+          "prompt": "In een gladde bocht knippert dit lampje kort. Wat gebeurt er?",
+          "signs": [
+            "DB-esp"
+          ],
+          "options": [
+            "Je remmen zijn te heet geworden",
+            "Je banden hebben te weinig lucht",
+            "Je auto helpt je om niet te slippen"
+          ],
+          "answer": 2,
+          "explanation": "Knippert het lampje, dan is ESP aan het werk: het remt wielen apart af. Je rijdt dus te hard voor deze weg. Blijft het lampje branden, dan is er een storing.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-7",
+          "type": "keuze",
+          "prompt": "Dit lampje gaat branden. Wat merk je waarschijnlijk?",
+          "signs": [
+            "DB-stuurbekrachtiging"
+          ],
+          "options": [
+            "Je stuur draait een stuk zwaarder",
+            "Je motor maakt veel meer toeren",
+            "Je rempedaal zakt helemaal weg"
+          ],
+          "answer": 0,
+          "explanation": "De stuurbekrachtiging helpt je bij het draaien. Valt die uit, dan kun je nog sturen, maar kost het veel kracht. Zet je auto veilig stil en laat hem nakijken.",
+          "source": "ANWB, Waarschuwingslampjes; instructieboekje"
+        },
+        {
+          "id": "voertuigkennis-6-8",
+          "type": "keuze",
+          "prompt": "Dit gele lampje blijft branden. Waar moet je bij hard remmen rekening mee houden?",
+          "signs": [
+            "DB-abs"
+          ],
+          "options": [
+            "De auto remt helemaal niet meer",
+            "De wielen kunnen blokkeren",
+            "De auto remt vanzelf voor je"
+          ],
+          "answer": 1,
+          "explanation": "De gewone remmen werken nog wel, maar ABS niet meer. Blokkeren de wielen, dan kun je niet sturen. Houd meer afstand en ga naar de garage.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-9",
+          "type": "koppel",
+          "prompt": "Welk licht staat aan?",
+          "pairs": [
+            {
+              "sign": "DB-dimlicht",
+              "right": "Dimlicht"
+            },
+            {
+              "sign": "DB-grootlicht",
+              "right": "Groot licht"
+            },
+            {
+              "sign": "DB-mistlicht-voor",
+              "right": "Mistlicht aan de voorkant"
+            },
+            {
+              "sign": "DB-mistachterlicht",
+              "right": "Mistachterlicht"
+            }
+          ],
+          "explanation": "Bij dimlicht wijzen de strepen schuin naar beneden, bij groot licht recht vooruit. Door de strepen van mistlicht loopt een golf. Mistlicht voor is groen, mistachterlicht is geel of oranje.",
+          "source": "Algemeen rijadvies; ANWB"
+        },
+        {
+          "id": "voertuigkennis-6-10",
+          "type": "keuze",
+          "prompt": "Je achterruit is beslagen. Bij welk lampje hoort de knop die je nodig hebt?",
+          "options": [
+            "DB-koelvloeistof",
+            "DB-achterruitverwarming",
+            "DB-airbag",
+            "DB-mistachterlicht"
+          ],
+          "optionSigns": true,
+          "answer": 1,
+          "explanation": "Je ziet een rechthoek met drie golfjes: dat is de achterruit. Het symbool voor de voorruit is ronder, als een waaier. Zet de verwarming uit als de ruit weer schoon is.",
+          "source": "Algemeen rijadvies; ANWB"
+        },
+        {
+          "id": "voertuigkennis-6-11",
+          "type": "janee",
+          "prompt": "Alleen dit lampje brandt. Mag je nog rustig naar een garage rijden?",
+          "signs": [
+            "DB-airbag"
+          ],
+          "answer": true,
+          "explanation": "Dit is een uitzondering: het lampje is rood, maar je auto rijdt en remt nog normaal. Direct stoppen hoeft dus niet. Laat het wel snel nakijken. Bij een botsing gaat de airbag misschien niet open.",
+          "source": "ANWB, Waarschuwingslampjes"
+        },
+        {
+          "id": "voertuigkennis-6-12",
+          "type": "keuze",
+          "prompt": "Bij welk lampje stop je zo snel mogelijk?",
+          "options": [
+            "DB-oliedruk",
+            "DB-achterruitverwarming",
+            "DB-motorstoring",
+            "DB-grootlicht"
+          ],
+          "optionSigns": true,
+          "answer": 0,
+          "explanation": "Rood betekent bijna altijd stoppen. Zonder oliedruk gaat de motor snel kapot. Bij een geel motorlampje dat niet knippert, mag je rustig naar de garage. Blauw en groen zeggen alleen dat iets aan staat.",
+          "source": "ANWB, Waarschuwingslampjes"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-7",
+      "title": "Klaar voor vertrek",
+      "tips": [
+        {
+          "title": "Rondje om de auto",
+          "text": "Kijk naar je banden, lichten en ruiten en of er iets onder de auto ligt of lekt. Met je dimlicht branden ook je achterlichten en het licht bij je kentekenplaat. Haal bij een elektrische auto de laadkabel los."
+        },
+        {
+          "title": "Spiegels",
+          "text": "In je binnenspiegel zie je de hele achterruit, zover dat kan. In je buitenspiegels zie je een klein randje van je eigen auto. Zet eerst je stoel goed en daarna pas je spiegels."
+        },
+        {
+          "title": "Ruiten",
+          "text": "Maak alle ruiten helemaal vrij van ijs en sneeuw. Een kijkgat is niet genoeg. Beslaat de ruit van binnen, zet dan de airco aan en de blazers op de voorruit. Een barst die je zicht hindert, laat je eerst maken."
+        },
+        {
+          "title": "Starten, parkeren en een lekke band",
+          "text": "Kijk na het starten of de rode lampjes uitgaan. Stap je uit, gebruik dan altijd de parkeerrem. Een wiel verwissel je op een vlakke, veilige plek: moeren iets los, opkrikken, wiel eraf, nieuw wiel erop, zakken, vastdraaien."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-7-1",
+          "type": "keuze",
+          "prompt": "Hoe staat je buitenspiegel goed?",
+          "options": [
+            "Je ziet de helft van je eigen auto",
+            "Je ziet je eigen gezicht",
+            "Je ziet een klein randje van je eigen auto"
+          ],
+          "answer": 2,
+          "explanation": "Met dat randje weet je waar anderen rijden ten opzichte van jou. Zie je veel van je eigen auto, dan mis je juist wat ernaast gebeurt.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-7-2",
+          "type": "keuze",
+          "prompt": "Wat wil je zien in je binnenspiegel?",
+          "options": [
+            "De rijstrook links naast je auto",
+            "De passagiers op de achterbank",
+            "De hele achterruit, zover dat kan"
+          ],
+          "answer": 2,
+          "explanation": "Zo zie je het verkeer achter je. Zet je spiegels goed voordat je wegrijdt en nadat je je stoel hebt versteld. Voor de rijstrook naast je heb je de buitenspiegels en je schouder.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-7-3",
+          "type": "meerdere",
+          "prompt": "Het regent en je voorruit beslaat van binnen. Wat helpt?",
+          "options": [
+            "De airco aanzetten",
+            "De blazers op de voorruit zetten",
+            "De ruitenwissers sneller zetten",
+            "Een extra laag kleren aandoen"
+          ],
+          "answers": [
+            0,
+            1
+          ],
+          "explanation": "Het vocht zit aan de binnenkant, dus ruitenwissers helpen niet. De airco droogt de lucht in de auto. Leg natte jassen in de kofferbak.",
+          "source": "ANWB, Beslagen autoruiten"
+        },
+        {
+          "id": "voertuigkennis-7-4",
+          "type": "janee",
+          "prompt": "Je voorruit is bevroren. Je krabt een klein kijkgat vrij voor je ogen. Mag je zo wegrijden?",
+          "answer": false,
+          "explanation": "Je moet genoeg zicht hebben naar voren en opzij. Maak dus alle ruiten, je spiegels en je lichten helemaal schoon. Anders zie je een fietser naast je niet.",
+          "source": "Regeling voertuigen art. 5.18.4; ANWB"
+        },
+        {
+          "id": "voertuigkennis-7-5",
+          "type": "keuze",
+          "prompt": "Het vriest 10 graden. Wat is het voordeel van winterbanden?",
+          "options": [
+            "Je mag er harder mee rijden dan anders",
+            "Het rubber blijft zacht en houdt grip",
+            "Je hoeft geen extra afstand te houden"
+          ],
+          "answer": 1,
+          "explanation": "Rubber van zomerbanden wordt hard bij kou. Je remweg wordt dan langer. Ook met winterbanden rijd je rustiger en houd je meer afstand als het glad is.",
+          "source": "ANWB, Winterbanden"
+        },
+        {
+          "id": "voertuigkennis-7-6",
+          "type": "janee",
+          "prompt": "Je zet je auto op een vlakke weg neer en stapt uit. Gebruik je dan de parkeerrem?",
+          "answer": true,
+          "explanation": "Ook een weg die vlak lijkt, kan iets aflopen. Met de parkeerrem erop kan je auto niet wegrollen. Op een helling zet je hem ook in een versnelling, of in P bij een automaat.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-7-7",
+          "type": "volgorde",
+          "prompt": "Je start een handgeschakelde auto met een contactsleutel. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Controleren of de parkeerrem erop staat",
+            "Contact aanzetten en de lampjes bekijken",
+            "De koppeling intrappen en de motor starten",
+            "Kijken of de rode lampjes uitgaan"
+          ],
+          "explanation": "Bij het aanzetten van het contact branden de lampjes even: zo weet je dat ze werken. Blijft er na het starten een rood lampje aan, dan rijd je niet weg.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-7-8",
+          "type": "keuze",
+          "prompt": "Je dimlicht staat aan. Welk licht moet dan ook altijd branden?",
+          "options": [
+            "Je achterlichten en het licht bij je kentekenplaat",
+            "Het lampje aan het plafond van je auto",
+            "Je mistlichten aan de voor- en de achterkant"
+          ],
+          "answer": 0,
+          "explanation": "In het donker moeten anderen je ook van achteren zien. Loop af en toe om je auto heen om te kijken of alle lampen het doen. Een kapotte lamp zie je van binnen niet.",
+          "source": "RVV art. 32"
+        },
+        {
+          "id": "voertuigkennis-7-9",
+          "type": "keuze",
+          "prompt": "In je voorruit zit een grote barst, recht voor je ogen. Wat klopt?",
+          "options": [
+            "Je mag doorrijden tot de volgende APK",
+            "Je mag er alleen overdag mee rijden",
+            "De ruit moet eerst gemaakt worden"
+          ],
+          "answer": 2,
+          "explanation": "Schade mag je zicht niet hinderen. Door een barst kan licht schitteren en de ruit is minder sterk. Een klein sterretje kun je vaak nog laten vullen.",
+          "source": "Regeling voertuigen art. 5.2.42"
+        },
+        {
+          "id": "voertuigkennis-7-10",
+          "type": "janee",
+          "prompt": "Je elektrische auto staat aan een laadpaal. Haal je eerst de kabel los voordat je instapt om te vertrekken?",
+          "answer": true,
+          "explanation": "Kijk altijd even rondom je auto. De meeste auto's rijden niet weg met de kabel erin, maar vertrouw daar niet op. Een losse kabel op straat is ook gevaarlijk voor voetgangers.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-7-11",
+          "type": "volgorde",
+          "prompt": "Je verwisselt een wiel op een veilige, vlakke plek. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Parkeerrem erop en auto in de versnelling",
+            "Wielmoeren een klein beetje losdraaien",
+            "Auto opkrikken en het wiel verwisselen",
+            "Auto laten zakken en de moeren vastdraaien"
+          ],
+          "explanation": "Met het wiel op de grond kun je veel kracht zetten zonder dat de auto van de krik valt. Draai de moeren kruislings vast. Op de vluchtstrook verwissel je nooit zelf een wiel.",
+          "source": "ANWB, Wiel verwisselen"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-2",
+      "title": "Controle, remmen en vloeistoffen",
+      "tips": [
+        {
+          "title": "Vaste controle",
+          "text": "Kijk regelmatig naar je banden, lichten, ruiten, olie, koelvloeistof, remvloeistof en ruitensproeiervloeistof. In de winter hoort er antivries in de sproeiervloeistof. Kijk ook of er iets onder de auto lekt."
+        },
+        {
+          "title": "Olie peilen",
+          "text": "Zet de auto vlak en laat de motor minstens 10 minuten uit staan. Veeg de peilstok eerst schoon. Het peil hoort tussen MIN en MAX te staan."
+        },
+        {
+          "title": "Remmen",
+          "text": "Trap na het starten op het rempedaal: je hoort tegendruk te voelen. Voelt het zacht of zakt het ver weg, rijd dan niet. Gezakte remvloeistof kan komen door slijtage of een lek. Laat dat nakijken."
+        },
+        {
+          "title": "Te hete motor of remmen",
+          "text": "Laat een te hete motor eerst afkoelen en houd de dop van de koelvloeistof dicht. Rem op een lange afdaling af op de motor, in een lage versnelling. Zo worden je remmen niet te heet."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-2-1",
+          "type": "keuze",
+          "prompt": "Je peilt de olie. Hoe hoog hoort het peil op de peilstok te staan?",
+          "options": [
+            "Precies onder MIN",
+            "Tussen MIN en MAX",
+            "Ruim boven MAX"
+          ],
+          "answer": 1,
+          "explanation": "Te weinig olie smeert de motor niet goed. Te veel olie kan ook schade geven. Vul daarom in kleine beetjes bij en peil steeds opnieuw.",
+          "source": "ANWB, Olie peilen"
+        },
+        {
+          "id": "voertuigkennis-2-2",
+          "type": "keuze",
+          "prompt": "Waarom zit er in de winter antivries in de ruitensproeiervloeistof?",
+          "options": [
+            "Zodat de vloeistof niet bevriest",
+            "Zodat de motor sneller warm wordt",
+            "Zodat de ruitenwissers soepel blijven"
+          ],
+          "answer": 0,
+          "explanation": "Bevroren sproeiers kunnen je ruit niet schoonmaken. Juist in de winter krijg je veel pekel en vuil op je ruit en heb je de sproeiers hard nodig.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-2-3",
+          "type": "volgorde",
+          "prompt": "Je controleert het oliepeil met een peilstok. Zet de stappen in de goede volgorde.",
+          "items": [
+            "Auto vlak zetten en motor uitzetten",
+            "Minstens 10 minuten wachten",
+            "Peilstok eruit halen en schoonvegen",
+            "Peilstok er weer helemaal in steken",
+            "Peilstok eruit halen en aflezen"
+          ],
+          "explanation": "De olie moet eerst terugzakken naar beneden. De eerste keer zit de peilstok vol spetters. Veeg hem dus schoon en meet daarna pas.",
+          "source": "ANWB, Olie peilen"
+        },
+        {
+          "id": "voertuigkennis-2-4",
+          "type": "keuze",
+          "prompt": "Je motor is te heet geworden. Je staat veilig stil. Wat doe je met de dop van het koelvloeistofreservoir?",
+          "options": [
+            "Meteen losdraaien om de druk eraf te halen",
+            "Losdraaien terwijl de motor draait",
+            "Dicht laten tot de motor is afgekoeld"
+          ],
+          "answer": 2,
+          "explanation": "Het koelsysteem staat onder druk. Open je het te vroeg, dan kan gloeiend hete vloeistof eruit spuiten en krijg je ernstige brandwonden.",
+          "source": "ANWB, Oververhitte motor"
+        },
+        {
+          "id": "voertuigkennis-2-5",
+          "type": "meerdere",
+          "prompt": "Wat controleer je vóór een lange rit?",
+          "options": [
+            "De bandenspanning",
+            "De verlichting",
+            "Het oliepeil",
+            "De ruitensproeiervloeistof",
+            "De datum van je rijbewijsexamen"
+          ],
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Banden, lichten en vloeistoffen bepalen of je veilig aankomt. Je examendatum maakt niet uit. Wel moet je rijbewijs nog geldig zijn.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-2-6",
+          "type": "janee",
+          "prompt": "Je rempedaal voelt sponzig en zakt verder weg dan normaal. Kun je nog veilig verder rijden?",
+          "answer": false,
+          "explanation": "Er kan lucht in het remsysteem zitten of remvloeistof weglekken. Je remmen kunnen dan ineens uitvallen. Stop veilig en laat de auto nakijken.",
+          "source": "ANWB, Autoproblemen herkennen"
+        },
+        {
+          "id": "voertuigkennis-2-7",
+          "type": "keuze",
+          "prompt": "Het peil van je remvloeistof is duidelijk gezakt. Wat kan de oorzaak zijn?",
+          "options": [
+            "Vaak afremmen op de motor",
+            "Versleten remblokken of een lek",
+            "Een te hoge bandenspanning"
+          ],
+          "answer": 1,
+          "explanation": "Bij slijtage van de remblokken zakt het peil langzaam. Bij een lek gaat het sneller en is het gevaarlijk. Laat het altijd controleren, in plaats van alleen bij te vullen.",
+          "source": "ANWB, Remvloeistof"
+        },
+        {
+          "id": "voertuigkennis-2-8",
+          "type": "janee",
+          "prompt": "Je auto trekt bij het remmen steeds naar links. Kan dat komen door een te zachte band of een probleem met de remmen?",
+          "answer": true,
+          "explanation": "Als de wielen links en rechts niet even goed remmen, trekt de auto scheef. Controleer eerst je bandenspanning en laat daarna je remmen nakijken.",
+          "source": "ANWB, Autoproblemen herkennen"
+        },
+        {
+          "id": "voertuigkennis-2-9",
+          "type": "keuze",
+          "prompt": "Je rijdt met een handgeschakelde auto een lange, steile helling af. Hoe voorkom je dat je remmen te heet worden?",
+          "options": [
+            "Het rempedaal de hele tijd licht intrappen",
+            "In een lage versnelling afremmen op de motor",
+            "De auto in de vrijstand laten rollen"
+          ],
+          "answer": 1,
+          "explanation": "Op de motor afremmen spaart je remmen. Rem je de hele tijd, dan worden ze heet en werken ze steeds slechter. In de vrijstand remt de motor helemaal niet mee.",
+          "source": "ANWB, Rijden in de bergen"
+        },
+        {
+          "id": "voertuigkennis-2-11",
+          "type": "keuze",
+          "prompt": "Je hebt net de motor gestart. Hoe controleer je of je remmen druk hebben?",
+          "options": [
+            "De motor uitzetten en luisteren of je lucht hoort",
+            "Een stukje rijden en de parkeerrem hard aantrekken",
+            "Het rempedaal intrappen en voelen of het tegendruk geeft"
+          ],
+          "answer": 2,
+          "explanation": "Zakt het pedaal ver weg of voelt het zacht, rijd dan niet weg. Beter dat je dit stilstaand ontdekt dan bij het eerste kruispunt.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-3",
+      "title": "Rijhulpsystemen",
+      "tips": [
+        {
+          "title": "Jij rijdt",
+          "text": "Rijhulpsystemen (ADAS) helpen je, maar jij blijft verantwoordelijk. Namen en werking verschillen per auto: zoek dat vóór je rit op. Camera's en sensoren werken slechter door vuil, sneeuw, fel licht en versleten strepen."
+        },
+        {
+          "title": "Snelheid en afstand",
+          "text": "ACC houdt je snelheid en je afstand tot je voorligger vast. Rem zelf bij een file of als iemand vlak voor je invoegt. ISA waarschuwt als je te hard rijdt. Staat er een ander getal op het bord, dan geldt het bord."
+        },
+        {
+          "title": "Rijstrook en dode hoek",
+          "text": "LDW waarschuwt als je over een streep dreigt te gaan. LKA kan ook bijsturen. BSW laat een lampje zien als er iemand in je dode hoek rijdt. Is het lampje uit, kijk dan toch over je schouder."
+        },
+        {
+          "title": "Remmen en grip",
+          "text": "AEB remt zelf als een botsing dreigt, maar ziet niet alles. ABS zorgt dat je bij hard remmen kunt blijven sturen. ESP remt wielen apart af als je dreigt te slippen. Harder rijden kan er niet door."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-3-1",
+          "type": "keuze",
+          "prompt": "De adaptieve cruisecontrol en rijstrookassistent staan aan. Wie is verantwoordelijk voor het rijden?",
+          "options": [
+            "Jij als bestuurder",
+            "De fabrikant van de auto",
+            "De auto, zolang de systemen aan staan"
+          ],
+          "answer": 0,
+          "explanation": "Deze systemen ondersteunen alleen. Jij blijft verantwoordelijk en moet op elk moment kunnen ingrijpen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-3-2",
+          "type": "koppel",
+          "prompt": "Welke taak hoort bij welk rijhulpsysteem?",
+          "pairs": [
+            {
+              "left": "ACC",
+              "right": "Houdt snelheid en afstand tot je voorligger"
+            },
+            {
+              "left": "AEB",
+              "right": "Remt zelf bij een dreigende botsing"
+            },
+            {
+              "left": "LKA",
+              "right": "Stuurt bij als je over een streep dreigt te gaan"
+            },
+            {
+              "left": "ISA",
+              "right": "Waarschuwt als je te hard rijdt"
+            },
+            {
+              "left": "BSW",
+              "right": "Waarschuwt voor verkeer in je dode hoek"
+            }
+          ],
+          "explanation": "Namen kunnen per automerk verschillen. Zoek daarom in het instructieboekje op welke systemen jouw auto heeft en wat ze precies doen.",
+          "source": "ADAS Alliantie, ADAS-woordenboek 2025"
+        },
+        {
+          "id": "voertuigkennis-3-11",
+          "type": "keuze",
+          "prompt": "Je auto heeft LDW. Je dreigt over de streep te gaan zonder richting aan te geven. Wat doet het systeem?",
+          "options": [
+            "Het waarschuwt je, maar stuurt niet bij",
+            "Het remt je auto af tot je stilstaat",
+            "Het stuurt je auto terug in je rijstrook"
+          ],
+          "answer": 0,
+          "explanation": "LDW waarschuwt alleen, met een geluid of een trilling. LKA kan wel zelf bijsturen. Weet dus welk van de twee jouw auto heeft.",
+          "source": "ADAS Alliantie, ADAS-woordenboek 2025"
+        },
+        {
+          "id": "voertuigkennis-3-12",
+          "type": "keuze",
+          "prompt": "Je rijdt met ACC op de snelweg. Verderop staat het verkeer stil in een file. Wat doe je?",
+          "options": [
+            "Afwachten of ACC stopt",
+            "Zelf op tijd remmen",
+            "Het gaspedaal intrappen"
+          ],
+          "answer": 1,
+          "explanation": "Niet elke ACC kan tot stilstand remmen. Bovendien zie jij de file veel eerder dan de sensor. Rem je zelf rustig op tijd, dan schrikt het verkeer achter je ook niet.",
+          "source": "Algemeen rijadvies; ANWB, Adaptieve cruisecontrol"
+        },
+        {
+          "id": "voertuigkennis-3-4",
+          "type": "keuze",
+          "prompt": "Wat doet ESP?",
+          "options": [
+            "Het houdt de juiste afstand tot je voorligger",
+            "Het parkeert je auto zonder jouw hulp",
+            "Het remt wielen apart af bij een dreigende slip"
+          ],
+          "answer": 2,
+          "explanation": "ESP helpt je auto de gestuurde richting te volgen. Het kan niet meer dan de grip toelaat. Rijd je veel te hard een bocht in, dan slip je toch.",
+          "source": "ANWB, ESP/ESC"
+        },
+        {
+          "id": "voertuigkennis-3-3",
+          "type": "janee",
+          "prompt": "Je auto is vuil en er zit ijs op de sensoren. Kunnen rijhulpsystemen daardoor slechter werken?",
+          "answer": true,
+          "explanation": "Camera's en sensoren zijn de ogen van het systeem. Zijn ze vies, dan zien ze minder of vallen ze uit. Maak ze daarom schoon voordat je vertrekt.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-3-6",
+          "type": "meerdere",
+          "prompt": "Wanneer kan de rijstrookassistent de strepen slecht herkennen?",
+          "options": [
+            "Als de strepen versleten zijn",
+            "Als er sneeuw op de weg ligt",
+            "Bij fel tegenlicht",
+            "Op een rechte weg met duidelijke strepen",
+            "Als je tank bijna leeg is"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "Het systeem kijkt met een camera naar de strepen. Zijn die slecht zichtbaar, dan kan het uitvallen of verkeerd bijsturen. Houd dus altijd zelf je handen aan het stuur.",
+          "source": "Instructieboekje van je auto"
+        },
+        {
+          "id": "voertuigkennis-3-9",
+          "type": "keuze",
+          "prompt": "Je dashboard toont een limiet van 100, maar langs de weg staat dit bord. Hoe hard mag je hoogstens?",
+          "signs": [
+            "A1-70"
+          ],
+          "options": [
+            "100 km/u, want je auto herkent de limiet altijd goed",
+            "70 km/u, want het bord geldt",
+            "85 km/u, het gemiddelde van de twee"
+          ],
+          "answer": 1,
+          "explanation": "Snelheidsassistentie kan een bord missen of met oude kaartgegevens werken. Kijk altijd zelf naar de borden. De verantwoordelijkheid voor je snelheid ligt bij jou.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-3-10",
+          "type": "keuze",
+          "prompt": "Je wilt van rijstrook wisselen. Het lampje van je dodehoekwaarschuwing brandt niet. Wat doe je?",
+          "options": [
+            "Toch in je spiegels en over je schouder kijken",
+            "Meteen wisselen, want er is niemand",
+            "Alleen in je buitenspiegel kijken en dan wisselen"
+          ],
+          "answer": 0,
+          "explanation": "Geen lampje betekent niet dat de rijstrook vrij is. Een snelle motorrijder ziet het systeem soms te laat. Het is een extra hulp, je kijkt altijd zelf.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-3-13",
+          "type": "keuze",
+          "prompt": "Je auto laat een kopje koffie zien en piept: je lijkt moe te zijn. Wat doe je?",
+          "options": [
+            "Het geluid uitzetten en doorrijden",
+            "De rijstrookassistent aanzetten en doorrijden",
+            "Stoppen op een veilige plek en rusten"
+          ],
+          "answer": 2,
+          "explanation": "Dit systeem let op hoe je stuurt. Merkt het dat je slingert, dan ben je vaak al te moe. Geen enkel rijhulpsysteem kan het rijden dan van je overnemen.",
+          "source": "ADAS Alliantie, ADAS-woordenboek 2025"
+        },
+        {
+          "id": "voertuigkennis-3-14",
+          "type": "janee",
+          "prompt": "Je auto meet zelf de bandenspanning (TPMS) en het lampje is uit. Hoef je je banden dan nooit meer zelf te controleren?",
+          "answer": false,
+          "explanation": "Het lampje gaat pas aan als een band al veel te zacht is. Het ziet ook geen slijtage of een bult. Controleer je banden dus toch elke maand.",
+          "source": "ANWB, Bandenspanning controleren"
+        },
+        {
+          "id": "voertuigkennis-3-15",
+          "type": "keuze",
+          "prompt": "Je rijdt achteruit een parkeervak uit. Je achteruitrijcamera laat niemand zien. Wat doe je?",
+          "options": [
+            "Ook zelf om je heen blijven kijken",
+            "Alleen naar het scherm blijven kijken",
+            "Doorrijden tot je een piep hoort"
+          ],
+          "answer": 0,
+          "explanation": "Een camera ziet maar een deel van de weg en kan vies zijn. Van opzij kan een fietser of kind aankomen. Rijd stapvoets en laat ander verkeer voorgaan.",
+          "source": "Algemeen rijadvies"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-4",
+      "title": "Lading, aanhanger en dode hoek",
+      "tips": [
+        {
+          "title": "Lading",
+          "text": "Zet lading goed vast. Achter een personenauto mag die hoogstens 1 meter uitsteken en opzij hoogstens 20 cm per kant. Je lichten, richtingaanwijzers en kentekenplaat moeten te zien zijn, of achter op de drager herhaald worden."
+        },
+        {
+          "title": "Aanhanger beladen",
+          "text": "Leg zware spullen laag en dicht bij de as. Een beetje druk op de trekhaak is nodig: is de kogeldruk te laag, dan gaat de aanhanger slingeren. Schiet hij los, dan trekt de breekkabel de rem aan."
+        },
+        {
+          "title": "Rijden met een aanhanger",
+          "text": "Slingert hij? Laat het gas los, stuur rechtuit en rem stevig zonder dat de wielen blokkeren. In een bocht rijdt de aanhanger krapper dan je auto. Zie je er niet langs, dan heb je extra spiegels nodig. Eén aanhanger is het maximum."
+        },
+        {
+          "title": "Dode hoek",
+          "text": "Je spiegels laten niet alles zien. Kijk over je schouder voordat je van plek verandert. Grote voertuigen hebben nog veel grotere dode hoeken: blijf daar uit de buurt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-4-14",
+          "type": "hotspot",
+          "prompt": "Je rijdt op de linkerrijstrook en wilt terug naar rechts. Wie zit in je dode hoek?",
+          "scene": {
+            "type": "weg",
+            "lanes": 2,
+            "shoulder": true,
+            "actors": [
+              {
+                "id": "jij",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.55
+              },
+              {
+                "id": "A",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.4
+              },
+              {
+                "id": "B",
+                "kind": "auto",
+                "lane": 1,
+                "pos": 0.9
+              },
+              {
+                "id": "C",
+                "kind": "auto",
+                "lane": 0,
+                "pos": 0.1
+              }
+            ]
+          },
+          "answer": "A",
+          "explanation": "A rijdt schuin rechts achter je en is makkelijk te missen in je spiegels. B zie je door de voorruit en C in je binnenspiegel. Kijk dus over je rechterschouder voordat je teruggaat.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-4-2",
+          "type": "getal",
+          "prompt": "Hoeveel meter mag lading hoogstens achter een personenauto uitsteken?",
+          "answer": 1,
+          "unit": "m",
+          "explanation": "De grens is 1 meter achter de auto. Zet de lading goed vast en scherm scherpe punten af, zodat niemand zich eraan verwondt.",
+          "source": "Regeling voertuigen art. 5.18.12 en 5.18.13"
+        },
+        {
+          "id": "voertuigkennis-4-11",
+          "type": "janee",
+          "prompt": "Je vervoert een ladder dwars op je dak. Hij steekt aan elke kant 30 cm uit. Mag dat?",
+          "answer": false,
+          "explanation": "Bij een personenauto mag lading aan elke kant hoogstens 20 cm uitsteken. Je raakt anders snel een fietser of een spiegel. Leg de ladder in de lengte en maak hem goed vast.",
+          "source": "Regeling voertuigen art. 5.18.14"
+        },
+        {
+          "id": "voertuigkennis-4-5",
+          "type": "meerdere",
+          "prompt": "Wat mag je lading niet zomaar bedekken?",
+          "options": [
+            "De achterlichten",
+            "De trekhaak",
+            "De richtingaanwijzers",
+            "De kentekenplaat",
+            "De hoedenplank"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explanation": "Anderen moeten je lichten, je richtingaanwijzers en je kenteken kunnen zien. Bedek je die toch, dan moet je ze achter op de lading of drager opnieuw aanbrengen.",
+          "source": "Regeling voertuigen art. 5.18.12"
+        },
+        {
+          "id": "voertuigkennis-4-3",
+          "type": "keuze",
+          "prompt": "Hoe verdeel je zware spullen in een aanhanger?",
+          "options": [
+            "Zo ver mogelijk achterin",
+            "Hoog, boven op de lichte spullen",
+            "Laag en zo dicht mogelijk bij de as"
+          ],
+          "answer": 2,
+          "explanation": "Zo blijft de aanhanger stabiel. Te veel gewicht achterin trekt de trekhaak omhoog. Daardoor gaat de aanhanger makkelijk slingeren.",
+          "source": "ANWB, Aanhanger beladen"
+        },
+        {
+          "id": "voertuigkennis-4-12",
+          "type": "keuze",
+          "prompt": "De kogeldruk is het gewicht waarmee een caravan op je trekhaak drukt. Wat gebeurt er als die te laag is?",
+          "options": [
+            "De koplampen gaan te laag schijnen",
+            "De auto gaat meer brandstof gebruiken",
+            "De caravan gaat makkelijker slingeren"
+          ],
+          "answer": 2,
+          "explanation": "Er zit dan te veel gewicht achterin de caravan. Te veel druk is ook niet goed. Het laagste maximum telt: dat van je auto, de trekhaak of de caravan.",
+          "source": "ANWB, Kogeldruk"
+        },
+        {
+          "id": "voertuigkennis-4-13",
+          "type": "keuze",
+          "prompt": "Waarvoor dient de breekkabel van een aanhanger met een eigen rem?",
+          "options": [
+            "De aanhanger krijgt er stroom door",
+            "De aanhanger slingert er minder door",
+            "De aanhanger remt als hij losschiet"
+          ],
+          "answer": 2,
+          "explanation": "Schiet de aanhanger los, dan trekt de kabel de rem aan en breekt daarna. Maak hem vast aan de auto zoals in het instructieboekje staat. Stroom loopt door de stekker.",
+          "source": "ANWB, Breekkabel"
+        },
+        {
+          "id": "voertuigkennis-4-7",
+          "type": "janee",
+          "prompt": "Je aanhanger begint op de snelweg te slingeren. Laat je dan het gas los?",
+          "answer": true,
+          "explanation": "Minder snelheid stopt het slingeren. Houd je stuur recht en rem stevig, maar zonder dat de wielen blokkeren. Harder rijden of tegensturen maakt het erger.",
+          "source": "ANWB, Caravan gaat slingeren"
+        },
+        {
+          "id": "voertuigkennis-4-8",
+          "type": "janee",
+          "prompt": "Mag je met een gewone personenauto twee aanhangwagens achter elkaar trekken?",
+          "answer": false,
+          "explanation": "Achter een motorvoertuig mag in principe maar één aanhangwagen. Uitzonderingen zijn er voor onder andere landbouwtrekkers.",
+          "source": "Regeling voertuigen art. 5.18.1"
+        },
+        {
+          "id": "voertuigkennis-4-9",
+          "type": "keuze",
+          "prompt": "Je slaat met een aanhanger rechtsaf een smalle straat in. Waar moet je extra op letten?",
+          "options": [
+            "De aanhanger neemt de bocht krapper dan je auto",
+            "De aanhanger neemt de bocht ruimer dan je auto",
+            "De aanhanger volgt precies het spoor van je achterwielen"
+          ],
+          "answer": 0,
+          "explanation": "De wielen van de aanhanger komen verder naar binnen. Je kunt daardoor de stoep of een fietser naast je raken. Neem de bocht ruimer en kijk in je rechterspiegel.",
+          "source": "ANWB, Rijden met een aanhanger"
+        },
+        {
+          "id": "voertuigkennis-4-10",
+          "type": "keuze",
+          "prompt": "Je caravan is breder dan je auto. In je buitenspiegels zie je alleen de caravan. Wat moet je doen?",
+          "options": [
+            "Meer op je binnenspiegel letten",
+            "Langzamer rijden dan de rest",
+            "Verlengde buitenspiegels gebruiken"
+          ],
+          "answer": 2,
+          "explanation": "Je moet voldoende zicht hebben op de weg naast en achter je. Verlengde spiegels kijken langs de caravan. Je binnenspiegel laat vooral de voorkant van de caravan zien.",
+          "source": "Regeling voertuigen art. 5.18.4 en 5.18.5"
+        }
+      ]
+    },
+    {
+      "id": "voertuigkennis-5",
+      "title": "Zithouding, brandstof en elektrisch",
+      "tips": [
+        {
+          "title": "Zithouding",
+          "text": "Zit met je rug tegen de leuning. Met de koppeling ingetrapt is je been nog licht gebogen. Je handen staan op kwart voor drie, je armen licht gebogen. De bovenkant van de hoofdsteun staat gelijk met de bovenkant van je hoofd. Draag altijd je gordel, ook met airbags."
+        },
+        {
+          "title": "Brandstof",
+          "text": "Etiketten op de pomp en bij je tankdop helpen je: een cirkel is benzine, een vierkant is diesel en een ruit is gas, zoals waterstof. Verkeerd getankt? Zet het contact niet aan en bel hulp."
+        },
+        {
+          "title": "Elektrisch rijden",
+          "text": "Een elektrische auto is stil en trekt snel op. Laat je het gaspedaal los, dan remt de motor mee en laadt hij de accu bij. Is de accu vol, dan remt hij minder mee."
+        },
+        {
+          "title": "Hoe ver kom je?",
+          "text": "Bij vorst, bij hoge snelheid en met de verwarming hoog kom je minder ver. Rustig rijden helpt. Verwarm de auto als het kan al terwijl hij aan de laadpaal staat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "voertuigkennis-5-1",
+          "type": "keuze",
+          "prompt": "Hoe hoog stel je je hoofdsteun af?",
+          "options": [
+            "Gelijk met de bovenkant van je schouders",
+            "Gelijk met de bovenkant van je hoofd",
+            "Net onder je oren, midden in je nek"
+          ],
+          "answer": 1,
+          "explanation": "Zo vangt de hoofdsteun je hoofd op bij een aanrijding van achteren. Staat hij te laag, dan klapt je hoofd eroverheen en kun je nekletsel oplopen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-5-9",
+          "type": "keuze",
+          "prompt": "Je trapt het koppelingspedaal helemaal in. Hoe staat je linkerbeen dan bij een goede zithouding?",
+          "options": [
+            "Helemaal gestrekt",
+            "Sterk gebogen, met je knie tegen het stuur",
+            "Nog licht gebogen"
+          ],
+          "answer": 2,
+          "explanation": "Met een licht gebogen been heb je kracht en gevoel in het pedaal. Moet je je been helemaal strekken, dan zit je te ver van het stuur.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-5-2",
+          "type": "keuze",
+          "prompt": "Hoe houd je tijdens het rijden het stuur het best vast?",
+          "options": [
+            "Met één hand boven op het stuur",
+            "Met twee handen op kwart voor drie",
+            "Met twee handen onder aan het stuur, op je schoot"
+          ],
+          "answer": 1,
+          "explanation": "Zo heb je de meeste controle en kun je snel uitwijken. Je armen zijn licht gebogen. Met één hand of met je handen op schoot reageer je trager.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-5-6",
+          "type": "janee",
+          "prompt": "Je auto heeft airbags. Mag je daarom je gordel af laten?",
+          "answer": false,
+          "explanation": "De airbag werkt samen met de gordel en vervangt hem niet. Zonder gordel klap je tegen de airbag aan terwijl die met kracht opengaat. Dat kan zwaar letsel geven.",
+          "source": "RVV art. 59"
+        },
+        {
+          "id": "voertuigkennis-5-3",
+          "type": "koppel",
+          "prompt": "Welke brandstof hoort bij welk etiket op de pomp?",
+          "pairs": [
+            {
+              "left": "Cirkel met E10",
+              "right": "Benzine"
+            },
+            {
+              "left": "Vierkant met B7",
+              "right": "Diesel"
+            },
+            {
+              "left": "Ruit met H2",
+              "right": "Waterstof"
+            },
+            {
+              "left": "Ruit met CNG",
+              "right": "Aardgas"
+            }
+          ],
+          "explanation": "De vorm vertelt het soort brandstof: cirkel voor benzine, vierkant voor diesel en ruit voor gas. Hetzelfde etiket vind je bij de tankdop van nieuwere auto's.",
+          "source": "Rijksoverheid, Brandstofetiketten"
+        },
+        {
+          "id": "voertuigkennis-5-7",
+          "type": "keuze",
+          "prompt": "Je hebt per ongeluk benzine getankt in je dieselauto. Wat doe je?",
+          "options": [
+            "Rustig naar de dichtstbijzijnde garage rijden",
+            "De tank verder vullen met diesel en doorrijden",
+            "Het contact niet aanzetten en hulp inschakelen"
+          ],
+          "answer": 2,
+          "explanation": "Zet je niets aan, dan blijft de verkeerde brandstof in de tank en kan een monteur die eruit halen. Start je wel, dan komt die in de motor en kan de schade groot zijn.",
+          "source": "ANWB, Verkeerd getankt"
+        },
+        {
+          "id": "voertuigkennis-5-4",
+          "type": "janee",
+          "prompt": "Kunnen voetgangers een elektrische auto bij lage snelheid makkelijker missen?",
+          "answer": true,
+          "explanation": "Bij lage snelheid hoor je een elektrische auto minder goed dan een auto met een brandstofmotor. Houd dus extra rekening met voetgangers en fietsers die je niet horen aankomen.",
+          "source": "Algemeen rijadvies"
+        },
+        {
+          "id": "voertuigkennis-5-5",
+          "type": "keuze",
+          "prompt": "Wat gebeurt er als een elektrische auto regeneratief remt?",
+          "options": [
+            "De motor remt mee en laadt de accu bij",
+            "De remblokken worden gekoeld met lucht",
+            "De auto schakelt over op een reserveaccu"
+          ],
+          "answer": 0,
+          "explanation": "De elektromotor werkt dan als dynamo: bewegingsenergie wordt weer stroom. Je remblokken slijten daardoor minder. Kijk ook dan eerst in je spiegel, want je auto vertraagt.",
+          "source": "ANWB, Regeneratief remmen"
+        },
+        {
+          "id": "voertuigkennis-5-8",
+          "type": "meerdere",
+          "prompt": "Waardoor kom je met een elektrische auto minder ver op één acculading?",
+          "options": [
+            "Vorst",
+            "Met hoge snelheid rijden",
+            "Rustig optrekken",
+            "De verwarming hoog zetten",
+            "Vroeg het gaspedaal loslaten"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Bij kou werkt de accu minder goed en verwarmen kost veel stroom. Bij hoge snelheid is er veel luchtweerstand. Rustig rijden en vroeg gas loslaten besparen juist stroom.",
+          "source": "ANWB, Elektrisch rijden in de winter"
+        },
+        {
+          "id": "voertuigkennis-5-10",
+          "type": "keuze",
+          "prompt": "Je hebt je elektrische auto boven op een berg helemaal vol geladen. Waar houd je bij de afdaling rekening mee?",
+          "options": [
+            "Dat ook de gewone remmen uitvallen",
+            "Dat de motor misschien minder meeremt",
+            "Dat de auto vanzelf langzamer gaat rijden"
+          ],
+          "answer": 1,
+          "explanation": "In een volle accu past geen extra stroom. De motor kan dan minder afremmen als je gas loslaat. Je gewone remmen werken nog wel, dus gebruik die op tijd.",
+          "source": "ANWB, Regeneratief remmen"
+        }
+      ]
+    }
+  ]
+}

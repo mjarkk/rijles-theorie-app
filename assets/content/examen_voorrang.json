@@ -1,0 +1,691 @@
+{
+  "questions": [
+    {
+      "id": "examen-voorrang-1",
+      "type": "volgorde",
+      "prompt": "Dit is een kruispunt zonder borden, haaientanden of verkeerslichten. In welke volgorde gaan jullie over het kruispunt?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "o",
+            "to": "w"
+          },
+          {
+            "id": "A",
+            "kind": "motor",
+            "from": "n",
+            "to": "w"
+          },
+          {
+            "id": "B",
+            "kind": "fiets",
+            "from": "z",
+            "to": "w"
+          }
+        ]
+      },
+      "items": [
+        "A (motor)",
+        "Jij",
+        "B (fietser)"
+      ],
+      "explanation": "A komt voor jou van rechts en gaat dezelfde weg in als jij, dus A gaat eerst. Jij komt voor B van rechts. B gaat als laatste.",
+      "source": "RVV art. 15"
+    },
+    {
+      "id": "examen-voorrang-2",
+      "type": "hotspot",
+      "prompt": "Dit is een kruispunt zonder borden, haaientanden of verkeerslichten. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "o"
+          },
+          {
+            "id": "A",
+            "kind": "tram",
+            "from": "n",
+            "to": "o"
+          }
+        ]
+      },
+      "answer": "A",
+      "explanation": "Jij maakt de korte bocht en zou voorgaan op een auto. Maar A is een tram. Op een gelijkwaardig kruispunt gaat een tram altijd voor, ook als hij linksaf slaat.",
+      "source": "RVV art. 15 en 18"
+    },
+    {
+      "id": "examen-voorrang-3",
+      "type": "hotspot",
+      "prompt": "Jij bent gestopt voor het stopbord. A heeft haaientanden. Op de kruisende weg rijdt niemand. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "from": "n",
+            "to": "o"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "z",
+            "code": "B7"
+          },
+          {
+            "arm": "n",
+            "code": "B6"
+          },
+          {
+            "arm": "o",
+            "code": "B3"
+          },
+          {
+            "arm": "w",
+            "code": "B3"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "z",
+            "kind": "stopstreep"
+          },
+          {
+            "arm": "n",
+            "kind": "haaientanden"
+          }
+        ]
+      },
+      "answer": "jij",
+      "explanation": "Jullie borden gaan over verkeer op de kruisende weg. Tussen jullie tweeën geldt: wie rechtdoor gaat, gaat voor. A slaat linksaf en wacht dus op jou, ook al had jij het stopbord.",
+      "source": "RVV art. 18"
+    },
+    {
+      "id": "examen-voorrang-4",
+      "type": "volgorde",
+      "prompt": "Een T-splitsing zonder borden, haaientanden of verkeerslichten. In welke volgorde gaan jullie?",
+      "scene": {
+        "type": "kruising",
+        "arms": [
+          "n",
+          "o",
+          "z"
+        ],
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "o",
+            "to": "z"
+          },
+          {
+            "id": "A",
+            "kind": "bestelbus",
+            "from": "n",
+            "to": "z"
+          },
+          {
+            "id": "B",
+            "kind": "motor",
+            "from": "z",
+            "to": "n"
+          }
+        ]
+      },
+      "items": [
+        "A (bestelbus)",
+        "Jij",
+        "B (motor)"
+      ],
+      "explanation": "A komt voor jou van rechts en gaat eerst. Jij komt voor B van rechts, dus B wacht op jou. Dat A en B op de doorgaande weg rijden, geeft hun geen voorrang.",
+      "source": "RVV art. 15"
+    },
+    {
+      "id": "examen-voorrang-5",
+      "type": "janee",
+      "prompt": "Alle wegen op dit kruispunt zijn onverhard. Er staan geen borden. Moet je A voorrang geven?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "tractor",
+            "from": "w",
+            "to": "o"
+          }
+        ],
+        "unpaved": [
+          "n",
+          "o",
+          "z",
+          "w"
+        ]
+      },
+      "answer": false,
+      "explanation": "Nee. De regel over onverharde wegen telt alleen als de andere weg wel verhard is. Hier zijn beide wegen gelijk, dus rechts gaat voor. A komt van links en wacht op jou.",
+      "source": "RVV art. 15"
+    },
+    {
+      "id": "examen-voorrang-6",
+      "type": "keuze",
+      "prompt": "Jij slaat linksaf een inrit in. Wie moet je voor laten gaan?",
+      "scene": {
+        "type": "kruising",
+        "arms": [
+          "o",
+          "z",
+          "w"
+        ],
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "o",
+            "to": "z"
+          },
+          {
+            "id": "A",
+            "kind": "voetganger",
+            "from": "w",
+            "to": "o"
+          },
+          {
+            "id": "B",
+            "kind": "fiets",
+            "from": "w",
+            "to": "o"
+          }
+        ],
+        "driveways": [
+          "z"
+        ]
+      },
+      "options": [
+        "Alleen voetganger A",
+        "Geen van beiden",
+        "Alleen fietser B",
+        "Fietser B en voetganger A"
+      ],
+      "answer": 3,
+      "explanation": "Een inrit oprijden is een bijzondere manoeuvre. Je laat al het andere verkeer voorgaan: de fietser op de rijbaan en de voetganger op de stoep.",
+      "source": "RVV art. 54"
+    },
+    {
+      "id": "examen-voorrang-7",
+      "type": "hotspot",
+      "prompt": "Jij rijdt op de rotonde en blijft die volgen. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "rotonde",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "ring": "w",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "bus",
+            "from": "z",
+            "to": "o"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "n",
+            "code": "D1"
+          },
+          {
+            "arm": "n",
+            "code": "B6"
+          },
+          {
+            "arm": "o",
+            "code": "D1"
+          },
+          {
+            "arm": "o",
+            "code": "B6"
+          },
+          {
+            "arm": "z",
+            "code": "D1"
+          },
+          {
+            "arm": "z",
+            "code": "B6"
+          },
+          {
+            "arm": "w",
+            "code": "D1"
+          },
+          {
+            "arm": "w",
+            "code": "B6"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "n",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "o",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "z",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "w",
+            "kind": "haaientanden"
+          }
+        ]
+      },
+      "answer": "jij",
+      "explanation": "A heeft een bord en haaientanden en moet voorrang geven aan bestuurders op de rotonde. A komt voor jou van rechts, maar de haaientanden gaan boven die regel.",
+      "source": "RVV art. 63 en 80"
+    },
+    {
+      "id": "examen-voorrang-8",
+      "type": "keuze",
+      "prompt": "Je nadert een rotonde. Er staat alleen dit bord en er liggen geen haaientanden. Op de rotonde komt een auto van links. Wie gaat voor?",
+      "signs": [
+        "D1"
+      ],
+      "options": [
+        "Jij, want je komt voor de ander van rechts",
+        "De auto, want die rijdt al op de rotonde",
+        "Wie het eerst bij het kruispunt is"
+      ],
+      "answer": 0,
+      "explanation": "Het bord met de pijlen geeft alleen de rijrichting aan. Zonder voorrangsborden of haaientanden gaat rechts voor. Rijd rustig op: niet iedereen kent deze situatie.",
+      "source": "RVV art. 15 en bijlage 1, bord D1"
+    },
+    {
+      "id": "examen-voorrang-9",
+      "type": "keuze",
+      "prompt": "Je staat vooraan voor een rood licht. Achter je nadert een ambulance met blauw licht en sirene. Wat doe je?",
+      "options": [
+        "Je maakt ruimte, maar rijdt niet door rood",
+        "Je rijdt door rood om ruimte te maken",
+        "Je blijft staan waar je staat"
+      ],
+      "answer": 0,
+      "explanation": "Je geeft de ambulance ruimte door bijvoorbeeld opzij te gaan. Zelf door rood rijden is gevaarlijk: het andere verkeer heeft groen. Alleen de ambulance mag daar voorzichtig door.",
+      "source": "RVV art. 50 en 68"
+    },
+    {
+      "id": "examen-voorrang-10",
+      "type": "volgorde",
+      "prompt": "Politieauto A rijdt met blauw licht en sirene. In welke volgorde gaan jullie over het kruispunt?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "politie",
+            "from": "w",
+            "to": "n"
+          },
+          {
+            "id": "B",
+            "kind": "auto",
+            "from": "n",
+            "to": "o"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "n",
+            "code": "B1"
+          },
+          {
+            "arm": "o",
+            "code": "B6"
+          },
+          {
+            "arm": "z",
+            "code": "B1"
+          },
+          {
+            "arm": "w",
+            "code": "B6"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "o",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "w",
+            "kind": "haaientanden"
+          }
+        ]
+      },
+      "items": [
+        "A (politieauto)",
+        "Jij",
+        "B (auto)"
+      ],
+      "explanation": "Een voorrangsvoertuig gaat altijd voor, ook al heb jij een voorrangsweg. B rijdt op dezelfde weg als jij, maar slaat linksaf. B laat jou dus voorgaan.",
+      "source": "RVV art. 18 en 50"
+    },
+    {
+      "id": "examen-voorrang-11",
+      "type": "janee",
+      "prompt": "Een tram staat stil bij een halte. De passagiers stappen aan de andere kant uit dan waar jij rijdt. Mag je rustig langs de tram rijden?",
+      "answer": true,
+      "explanation": "Ja. Je hoeft alleen te wachten als mensen in- of uitstappen aan de kant waar jij langsrijdt. Let wel op voetgangers die vóór of achter de tram oversteken.",
+      "source": "RVV art. 52"
+    },
+    {
+      "id": "examen-voorrang-12",
+      "type": "meerdere",
+      "prompt": "Je slaat linksaf op een kruispunt zonder borden, haaientanden of verkeerslichten. Wie moet je voor laten gaan?",
+      "options": [
+        "Een tegemoetkomende fietser die rechtsaf slaat",
+        "Een auto die van links komt",
+        "Een tegenligger die ook linksaf slaat",
+        "Een voetganger die op jouw weg rechtdoor loopt en je zijstraat oversteekt",
+        "Een tegenligger die rechtdoor gaat"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Wie op jouw weg rechtdoor gaat of de korte bocht maakt, gaat voor. Een tegenligger die ook linksaf slaat, kan tegelijk met jou gaan. Verkeer van links wacht op jou.",
+      "source": "RVV art. 15 en 18"
+    },
+    {
+      "id": "examen-voorrang-13",
+      "type": "getal",
+      "prompt": "Jij slaat linksaf op een voorrangsweg. Op hoeveel van de drie andere weggebruikers moet je wachten?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "w"
+          },
+          {
+            "id": "A",
+            "kind": "motor",
+            "from": "n",
+            "to": "z"
+          },
+          {
+            "id": "B",
+            "kind": "fiets",
+            "from": "n",
+            "to": "w"
+          },
+          {
+            "id": "C",
+            "kind": "auto",
+            "from": "o",
+            "to": "w"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "n",
+            "code": "B1"
+          },
+          {
+            "arm": "o",
+            "code": "B6"
+          },
+          {
+            "arm": "z",
+            "code": "B1"
+          },
+          {
+            "arm": "w",
+            "code": "B6"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "o",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "w",
+            "kind": "haaientanden"
+          }
+        ]
+      },
+      "answer": 2,
+      "unit": "weggebruikers",
+      "explanation": "Je wacht op motor A, die rechtdoor gaat, en op fietser B, die de korte bocht maakt. C heeft haaientanden en wacht op jullie allemaal.",
+      "source": "RVV art. 18 en 80"
+    },
+    {
+      "id": "examen-voorrang-14",
+      "type": "volgorde",
+      "prompt": "Jij en A hebben allebei haaientanden. In welke volgorde gaan jullie over het kruispunt?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "n",
+            "to": "w"
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "from": "z",
+            "to": "w"
+          },
+          {
+            "id": "B",
+            "kind": "auto",
+            "from": "o",
+            "to": "w"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "n",
+            "code": "B6"
+          },
+          {
+            "arm": "o",
+            "code": "B3"
+          },
+          {
+            "arm": "z",
+            "code": "B6"
+          },
+          {
+            "arm": "w",
+            "code": "B3"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "n",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "z",
+            "kind": "haaientanden"
+          }
+        ]
+      },
+      "items": [
+        "B (auto)",
+        "Jij",
+        "A (auto)"
+      ],
+      "explanation": "B rijdt op de weg met voorrang en gaat eerst. Jij en A komen elkaar tegemoet. Jij maakt de korte bocht en A de lange, dus jij gaat voor A.",
+      "source": "RVV art. 18 en 80"
+    },
+    {
+      "id": "examen-voorrang-15",
+      "type": "janee",
+      "prompt": "Jij rijdt rechtdoor. Iemand met een rollator wil oversteken. Er is geen oversteekplaats en er staan geen verkeerslichten. Moet je stoppen?",
+      "answer": true,
+      "explanation": "Ja. Iemand die zich moeilijk voortbeweegt, laat je altijd voorgaan. Daarvoor is geen oversteekplaats nodig. Voor andere voetgangers geldt dat niet als je rechtdoor rijdt.",
+      "source": "RVV art. 49"
+    },
+    {
+      "id": "examen-voorrang-16",
+      "type": "volgorde",
+      "prompt": "Dit is een kruispunt zonder borden, haaientanden of verkeerslichten. In welke volgorde gaan jullie over het kruispunt?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "o",
+            "to": "w"
+          },
+          {
+            "id": "A",
+            "kind": "tram",
+            "from": "n",
+            "to": "w"
+          },
+          {
+            "id": "B",
+            "kind": "fiets",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "C",
+            "kind": "auto",
+            "from": "w",
+            "to": "n"
+          }
+        ]
+      },
+      "items": [
+        "A (tram)",
+        "Jij",
+        "B (fietser)",
+        "C (auto)"
+      ],
+      "explanation": "Tram A gaat voor jou. Daarna ga jij, want jij komt voor B van rechts en tegenligger C slaat linksaf. B komt voor C van rechts, dus C gaat als laatste.",
+      "source": "RVV art. 15 en 18"
+    },
+    {
+      "id": "examen-voorrang-17",
+      "type": "keuze",
+      "prompt": "Je rijdt op de linkerrijstrook van een rotonde en wilt eraf. Rechts naast je rijdt een auto die de rotonde blijft volgen. Wat doe je?",
+      "options": [
+        "Je gaat er vlak voor langs als je sneller rijdt",
+        "Je laat de auto voorgaan en neemt zo nodig de volgende afslag",
+        "Je geeft richting aan, dan moet de auto wachten"
+      ],
+      "answer": 1,
+      "explanation": "Van rijstrook wisselen is een bijzondere manoeuvre, ook op een rotonde. Je laat het andere verkeer voorgaan. Past het niet, dan rijd je nog een rondje.",
+      "source": "RVV art. 54"
+    },
+    {
+      "id": "examen-voorrang-18",
+      "type": "keuze",
+      "prompt": "Jij hebt voorrang, maar de auto met haaientanden remt niet af. Wat doe je?",
+      "options": [
+        "Je rijdt door met dezelfde snelheid",
+        "Je remt en laat de auto gaan",
+        "Je geeft gas om er nog voor langs te kunnen"
+      ],
+      "answer": 1,
+      "explanation": "Voorrang moet je krijgen, je mag het niet afdwingen. Een botsing voorkomen gaat altijd voor gelijk hebben. Claxonneren mag hier ook, want er dreigt gevaar.",
+      "source": "RVV art. 19 en 28"
+    },
+    {
+      "id": "examen-voorrang-19",
+      "type": "janee",
+      "prompt": "Jij slaat rechtsaf. Voetganger A komt je tegemoet en gaat rechtdoor. Jullie hebben allebei groen licht. Moet je A voor laten gaan?",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "o"
+          },
+          {
+            "id": "A",
+            "kind": "voetganger",
+            "from": "n",
+            "to": "z",
+            "side": "links"
+          }
+        ],
+        "lights": [
+          {
+            "arm": "n",
+            "color": "groen"
+          },
+          {
+            "arm": "z",
+            "color": "groen"
+          },
+          {
+            "arm": "o",
+            "color": "rood"
+          },
+          {
+            "arm": "w",
+            "color": "rood"
+          }
+        ]
+      },
+      "answer": true,
+      "explanation": "Ja. Wie afslaat, laat verkeer op dezelfde weg dat rechtdoor gaat voorgaan. Groen licht verandert dat niet. Kijk daarom in de zijstraat voordat je de bocht maakt.",
+      "source": "RVV art. 18 en 68"
+    },
+    {
+      "id": "examen-voorrang-20",
+      "type": "keuze",
+      "prompt": "Bij welk kruispunt geldt de regel \"rechts gaat voor\"?",
+      "options": [
+        "Een kruispunt waar op één weg haaientanden liggen",
+        "Een kruispunt met alleen een waarschuwingsbord",
+        "Een kruispunt waar jij op een voorrangsweg rijdt"
+      ],
+      "answer": 1,
+      "explanation": "Een waarschuwingsbord regelt de voorrang niet. Daarom geldt daar de gewone regel. Haaientanden en een voorrangsweg regelen de voorrang wel en gaan boven \"rechts gaat voor\".",
+      "source": "RVV art. 15 en 63"
+    }
+  ]
+}

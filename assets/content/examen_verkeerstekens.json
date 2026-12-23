@@ -1,0 +1,440 @@
+{
+  "questions": [
+    {
+      "id": "examen-verkeerstekens-1",
+      "type": "keuze",
+      "prompt": "Je rijdt een straat in en ziet aan het begin dit bord. Wat weet je nu?",
+      "signs": [
+        "C3"
+      ],
+      "options": [
+        "Je moet op het kruispunt rechtdoor",
+        "Er komen geen auto's van de andere kant",
+        "Je hebt voorrang op de zijstraten"
+      ],
+      "answer": 1,
+      "explanation": "Dit is een eenrichtingsweg. Verplicht rechtdoor staat op een rond bord. Over voorrang zegt dit bord niets, dus bij een zijstraat kan rechts gewoon voorgaan.",
+      "source": "RVV bijlage 1, bord C3"
+    },
+    {
+      "id": "examen-verkeerstekens-2",
+      "type": "keuze",
+      "prompt": "Je hebt een aanhanger achter je auto. Welk bord verbiedt jou om de weg in te rijden?",
+      "options": [
+        "C8",
+        "C7",
+        "C10",
+        "C11"
+      ],
+      "answer": 2,
+      "optionSigns": true,
+      "explanation": "Alleen op dit bord staat een aanhanger. De andere borden gelden voor vrachtauto's, tractors en motoren. Daar mag je met je personenauto en aanhanger langs.",
+      "source": "RVV bijlage 1, bord C10"
+    },
+    {
+      "id": "examen-verkeerstekens-3",
+      "type": "janee",
+      "prompt": "Je rijdt op een motor zonder zijspan. Mag je deze weg in?",
+      "signs": [
+        "C12"
+      ],
+      "answer": false,
+      "explanation": "Nee. Op dit bord staan een auto en een motor: de weg is dicht voor alle motorvoertuigen. Staat er alleen een auto op, dan mag een motor er wel in.",
+      "source": "RVV bijlage 1, bord C12"
+    },
+    {
+      "id": "examen-verkeerstekens-4",
+      "type": "meerdere",
+      "prompt": "Je nadert een T-splitsing met dit bord. Wat mag je doen?",
+      "signs": [
+        "D7"
+      ],
+      "options": [
+        "Keren op de splitsing",
+        "Linksaf slaan",
+        "Rechtsaf slaan",
+        "Rechtdoor een uitrit in rijden"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "Je moet een van de aangegeven richtingen volgen. Hier zijn dat links en rechts. Een richting die er niet op staat, mag je niet kiezen, ook niet als het rustig is.",
+      "source": "RVV bijlage 1, bord D7"
+    },
+    {
+      "id": "examen-verkeerstekens-5",
+      "type": "keuze",
+      "prompt": "Dit bord staat bij een smalle brug. Van de andere kant komt een auto aan. Wat gebeurt er?",
+      "signs": [
+        "F6"
+      ],
+      "options": [
+        "De auto rijdt eerst de brug over",
+        "Wie het dichtst bij de brug is, gaat eerst",
+        "Jij rijdt eerst de brug over"
+      ],
+      "answer": 2,
+      "explanation": "Jouw pijl is wit en die van de tegenligger rood. De tegenligger moet dus wachten. Bij het ronde bord met een rode rand is het andersom.",
+      "source": "RVV bijlage 1, bord F6"
+    },
+    {
+      "id": "examen-verkeerstekens-6",
+      "type": "keuze",
+      "prompt": "Je rijdt 80 km/u en ziet dit bord bij een scherpe bocht. Wat klopt?",
+      "signs": [
+        "A4"
+      ],
+      "options": [
+        "Je mag sneller, maar het advies is veiliger",
+        "Je mag niet sneller dan op het bord staat",
+        "Het bord geldt alleen voor vrachtauto's"
+      ],
+      "answer": 0,
+      "explanation": "Dit is een adviessnelheid. Het getal past bij wat veilig kan in de bocht, maar het is geen verbod. Een maximum staat op een rond bord met een rode rand.",
+      "source": "RVV bijlage 1, bord A4"
+    },
+    {
+      "id": "examen-verkeerstekens-7",
+      "type": "janee",
+      "prompt": "Een inhaalverbod gold tot hier en nu zie je dit bord. Geldt het inhaalverbod nog?",
+      "signs": [
+        "F8"
+      ],
+      "answer": false,
+      "explanation": "Nee. Dit bord beëindigt alle verboden die met borden zijn aangegeven, dus ook een inhaalverbod en een lagere maximumsnelheid. De gewone regels gelden weer.",
+      "source": "RVV bijlage 1, bord F8"
+    },
+    {
+      "id": "examen-verkeerstekens-8",
+      "type": "getal",
+      "prompt": "Het is 20.00 uur. Langs de snelweg staat een bord 100 met \"6-19 h\". Boven jouw rijstrook staat dit matrixbord. Hoe hard mag je maximaal?",
+      "signs": [
+        "MTX-50"
+      ],
+      "answer": 50,
+      "unit": "km/u",
+      "explanation": "Het bord met 100 geldt nu niet, maar het matrixbord wel. Dat gaat aan als er iets is, zoals een file of ongeval. Je mag dus niet terug naar de gewone 130 km/u.",
+      "source": "RVV art. 63b en 67"
+    },
+    {
+      "id": "examen-verkeerstekens-9",
+      "type": "hotspot",
+      "prompt": "De verkeerslichten werken. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "motor",
+            "from": "w",
+            "to": "o"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "z",
+            "code": "B3"
+          },
+          {
+            "arm": "n",
+            "code": "B3"
+          },
+          {
+            "arm": "o",
+            "code": "B6"
+          },
+          {
+            "arm": "w",
+            "code": "B6"
+          }
+        ],
+        "markings": [
+          {
+            "arm": "o",
+            "kind": "haaientanden"
+          },
+          {
+            "arm": "w",
+            "kind": "haaientanden"
+          }
+        ],
+        "lights": [
+          {
+            "arm": "z",
+            "color": "rood"
+          },
+          {
+            "arm": "n",
+            "color": "rood"
+          },
+          {
+            "arm": "o",
+            "color": "groen"
+          },
+          {
+            "arm": "w",
+            "color": "groen"
+          }
+        ]
+      },
+      "answer": "A",
+      "explanation": "Jij hebt een voorrangsbord, maar je licht is rood. Verkeerslichten gaan boven voorrangsborden. A heeft groen en gaat dus eerst, ook al komt A van links en heeft A haaientanden.",
+      "source": "RVV art. 64 en 68"
+    },
+    {
+      "id": "examen-verkeerstekens-10",
+      "type": "hotspot",
+      "prompt": "Jij hebt een gewoon groen licht, zonder pijl. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "w"
+          },
+          {
+            "id": "A",
+            "kind": "motor",
+            "from": "n",
+            "to": "w"
+          }
+        ],
+        "lights": [
+          {
+            "arm": "n",
+            "color": "groen"
+          },
+          {
+            "arm": "z",
+            "color": "groen"
+          },
+          {
+            "arm": "o",
+            "color": "rood"
+          },
+          {
+            "arm": "w",
+            "color": "rood"
+          }
+        ]
+      },
+      "answer": "A",
+      "explanation": "Bij een gewoon groen licht kan je tegenligger ook groen hebben. A maakt de korte bocht en jij de lange, dus A gaat voor. Met een groene pijl naar links zou A rood hebben.",
+      "source": "RVV art. 18 en 68"
+    },
+    {
+      "id": "examen-verkeerstekens-11",
+      "type": "volgorde",
+      "prompt": "Je nadert een overweg met slagbomen. In welke volgorde kom je dit tegen?",
+      "items": [
+        "Driehoekig bord met een hek",
+        "Rood-wit kruis",
+        "De rails"
+      ],
+      "explanation": "Het driehoekige bord waarschuwt je vooraf, zodat je op tijd snelheid mindert. Het kruis staat bij de overweg zelf en laat zien of er één spoor is of meer.",
+      "source": "RVV bijlage 1, borden J10, J12 en J13"
+    },
+    {
+      "id": "examen-verkeerstekens-12",
+      "type": "keuze",
+      "prompt": "Een agent wenkt je door terwijl jouw licht rood is. Er staat ook een stopbord. Wat doe je?",
+      "options": [
+        "Je rijdt door zonder te stoppen",
+        "Je wacht tot het licht groen is",
+        "Je stopt eerst bij het stopbord"
+      ],
+      "answer": 0,
+      "explanation": "Een aanwijzing van een agent gaat boven verkeerslichten en borden. Blijf wel rustig rijden en kijk of het andere verkeer echt wacht.",
+      "source": "RVV art. 82 en 84"
+    },
+    {
+      "id": "examen-verkeerstekens-13",
+      "type": "keuze",
+      "prompt": "Een verkeersregelaar staat met de rug naar je toe en maakt dit gebaar. Wat doe je?",
+      "signs": [
+        "AG-4"
+      ],
+      "options": [
+        "Je stopt",
+        "Je rijdt door, het gebaar is voor de overkant",
+        "Je rijdt er langzaam omheen"
+      ],
+      "answer": 0,
+      "explanation": "Dit teken geldt voor verkeer van voren en van achteren. Jij komt van achteren, dus je stopt. Dat de verkeersregelaar jou niet aankijkt, maakt geen verschil.",
+      "source": "RVV bijlage 2, aanwijzing 4"
+    },
+    {
+      "id": "examen-verkeerstekens-14",
+      "type": "janee",
+      "prompt": "Je nadert dit kruispunt. Er ligt geen stopstreep en de weg is vrij. Moet je toch helemaal stoppen?",
+      "scene": {
+        "type": "kruising",
+        "arms": [
+          "o",
+          "z",
+          "w"
+        ],
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "o"
+          }
+        ],
+        "signs": [
+          {
+            "arm": "z",
+            "code": "B7"
+          },
+          {
+            "arm": "o",
+            "code": "B3"
+          },
+          {
+            "arm": "w",
+            "code": "B3"
+          }
+        ]
+      },
+      "answer": true,
+      "explanation": "Ja. Het stopbord verplicht je altijd om te stoppen. De streep laat alleen zien waar. Ligt er geen, dan stop je op de plek waar je de kruisende weg goed ziet.",
+      "source": "RVV art. 79 en bijlage 1, bord B7"
+    },
+    {
+      "id": "examen-verkeerstekens-15",
+      "type": "meerdere",
+      "prompt": "Dit bord staat langs de weg. Wat mag je hier niet?",
+      "signs": [
+        "E2"
+      ],
+      "options": [
+        "Even stoppen om te bellen",
+        "Wachten in een file",
+        "Parkeren",
+        "Een passagier laten uitstappen",
+        "Stoppen voor een rood verkeerslicht"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Het kruis betekent dat je ook niet kort mag stilstaan. Stoppen omdat het verkeer of een licht je daartoe dwingt, valt daar niet onder.",
+      "source": "RVV art. 1 en bijlage 1, bord E2"
+    },
+    {
+      "id": "examen-verkeerstekens-16",
+      "type": "keuze",
+      "prompt": "Je ziet dit bord. Bij de overweg zelf staat een enkel rood-wit kruis. Wat kun je verwachten?",
+      "signs": [
+        "J11"
+      ],
+      "options": [
+        "Een overweg zonder slagbomen, met één spoor",
+        "Een overweg zonder slagbomen, met meer sporen",
+        "Een overweg met slagbomen, met één spoor"
+      ],
+      "answer": 0,
+      "explanation": "De locomotief waarschuwt voor een overweg zonder slagbomen. Het enkele kruis bij de overweg betekent één spoor. Kijk hier dus zelf goed naar links en rechts.",
+      "source": "RVV bijlage 1, borden J11 en J12"
+    },
+    {
+      "id": "examen-verkeerstekens-17",
+      "type": "hotspot",
+      "prompt": "Jij rijdt rechtdoor en A slaat linksaf. A heeft een gewoon groen licht, zonder pijl. Tik aan wie als eerste mag.",
+      "scene": {
+        "type": "kruising",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "from": "z",
+            "to": "n"
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "from": "n",
+            "to": "o"
+          }
+        ],
+        "lights": [
+          {
+            "arm": "z",
+            "color": "rood",
+            "arrow": "links"
+          },
+          {
+            "arm": "z",
+            "color": "groen",
+            "arrow": "rechtdoor"
+          },
+          {
+            "arm": "n",
+            "color": "groen"
+          },
+          {
+            "arm": "o",
+            "color": "rood"
+          },
+          {
+            "arm": "w",
+            "color": "rood"
+          }
+        ]
+      },
+      "answer": "jij",
+      "explanation": "Jouw groene pijl geldt voor rechtdoor. Voor A is het licht ook groen, maar A slaat af en laat jou als tegenligger voorgaan. De rode pijl naar links geldt niet voor jou.",
+      "source": "RVV art. 18 en 68"
+    },
+    {
+      "id": "examen-verkeerstekens-18",
+      "type": "volgorde",
+      "prompt": "Je rijdt van een woonwijk naar de autosnelweg. In welke volgorde kom je deze borden tegen?",
+      "items": [
+        "Einde van de zone 30",
+        "Einde van de bebouwde kom",
+        "Begin van de autosnelweg"
+      ],
+      "explanation": "Een zone van 30 ligt binnen de bebouwde kom. Daarna rijd je de bebouwde kom uit en dan pas kom je op de autosnelweg. Je maximum gaat dus van 30 naar 50, 80 en daarna hoger.",
+      "source": "RVV art. 20 en 21"
+    },
+    {
+      "id": "examen-verkeerstekens-19",
+      "type": "janee",
+      "prompt": "Je wilt met de auto een vriend bezoeken die in deze straat woont. Er hangt geen onderbord. Mag je de straat in rijden?",
+      "signs": [
+        "C1"
+      ],
+      "answer": false,
+      "explanation": "Nee. De straat is in beide richtingen gesloten voor alle voertuigen. Alleen met een onderbord zoals \"uitgezonderd bestemmingsverkeer\" zou jij er wel in mogen.",
+      "source": "RVV art. 67 en bijlage 1, bord C1"
+    },
+    {
+      "id": "examen-verkeerstekens-20",
+      "type": "keuze",
+      "prompt": "Je bestelbus is met bagage op het dak 3,3 meter hoog. Wat doe je bij dit bord?",
+      "signs": [
+        "C19"
+      ],
+      "options": [
+        "Je rijdt door, bagage telt niet mee",
+        "Je kiest een andere route",
+        "Je rijdt er langzaam onderdoor"
+      ],
+      "answer": 1,
+      "explanation": "Op dit ronde bord staat de grootste hoogte die is toegestaan, met de lading erbij. Je bent te hoog, dus de weg is voor jou gesloten. Langzaam rijden maakt je niet lager.",
+      "source": "RVV bijlage 1, bord C19"
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "id": "wetgeving",
+  "title": "Wetgeving",
+  "subtitle": "Rijbewijs, papieren en regels",
+  "lessons": [
+    {
+      "id": "wetgeving-1",
+      "title": "Rijbewijs B en beginnend bestuurder",
+      "tips": [
+        {
+          "title": "Wat mag je met B?",
+          "text": "Auto's tot en met 3.500 kg toegestane maximummassa, met hoogstens acht passagiers. Een aanhanger tot en met 750 kg mag er altijd achter. Je rijbewijs is tien jaar geldig. Daarna vraag je een nieuw pasje aan."
+        },
+        {
+          "title": "Een zwaardere aanhanger",
+          "text": "Weegt de aanhanger meer dan 750 kg? Tel dan auto en aanhanger op. Samen hoogstens 3.500 kg: B is genoeg. Tot en met 4.250 kg heb je B+ nodig. Is het nog meer, dan heb je BE nodig. Reken met de toegestane maximummassa."
+        },
+        {
+          "title": "2toDrive",
+          "text": "Les nemen mag vanaf 16,5 jaar, examen doen vanaf 17. Tot je 18 bent, rijd je alleen in Nederland en met een begeleider naast je. Die staat op je begeleiderspas, is minstens 27 en heeft minstens vijf jaar rijbewijs B."
+        },
+        {
+          "title": "Beginnend bestuurder",
+          "text": "Na je eerste rijbewijs ben je vijf jaar beginner. Had je vóór je 18e al een bromfiets- of trekkerrijbewijs en haal je B pas later, dan is het zeven jaar vanaf dat eerste rijbewijs. Bij twee strafpunten onderzoekt het CBR hoe je rijdt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wetgeving-1-1",
+          "type": "keuze",
+          "prompt": "Tot welke toegestane maximummassa mag je met rijbewijs B normaal gesproken een auto besturen?",
+          "options": [
+            "3.500 kg",
+            "2.500 kg",
+            "5.000 kg",
+            "7.500 kg"
+          ],
+          "answer": 0,
+          "explanation": "De grens is 3.500 kg, inclusief de maximale lading. Het gaat dus niet om het lege gewicht. Voor sommige elektrische auto's geldt een uitzondering tot 4.250 kg.",
+          "source": "Reglement rijbewijzen art. 15"
+        },
+        {
+          "id": "wetgeving-1-11",
+          "type": "getal",
+          "prompt": "Hoeveel passagiers mag je met rijbewijs B hoogstens in je auto hebben? Tel jezelf niet mee.",
+          "answer": 8,
+          "unit": "passagiers",
+          "explanation": "Rijbewijs B is voor auto's met plaats voor hoogstens acht passagiers en de bestuurder. Voor een grotere bus heb je rijbewijs D nodig.",
+          "source": "Reglement rijbewijzen art. 15"
+        },
+        {
+          "id": "wetgeving-1-2",
+          "type": "keuze",
+          "prompt": "Vanaf welke leeftijd mag je autorijles nemen?",
+          "options": [
+            "16 jaar",
+            "17 jaar",
+            "18 jaar",
+            "16,5 jaar"
+          ],
+          "answer": 3,
+          "explanation": "Vanaf 16 jaar en 6 maanden mag je lessen voor de auto. Het praktijkexamen mag je doen vanaf 17 jaar.",
+          "source": "Reglement rijbewijzen art. 6"
+        },
+        {
+          "id": "wetgeving-1-3",
+          "type": "janee",
+          "prompt": "Je bent 17 en hebt je rijbewijs B en je begeleiderspas. Mag je een kort stukje alleen naar huis rijden?",
+          "answer": false,
+          "explanation": "Tot je achttiende verjaardag moet er een begeleider van je pas naast je zitten, ook op korte ritten. De pas bij je hebben is niet genoeg.",
+          "source": "WVW art. 111a"
+        },
+        {
+          "id": "wetgeving-1-4",
+          "type": "meerdere",
+          "prompt": "Je bent 17 en rijdt met 2toDrive. Wat is verplicht?",
+          "options": [
+            "Je hebt je rijbewijs bij je",
+            "Je hebt je begeleiderspas bij je",
+            "Een begeleider van je pas zit naast je",
+            "Er staat een L op het dak",
+            "Je begeleider rijdt in een auto achter je"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explanation": "De begeleider moet op de stoel naast je zitten en op de pas staan. De L is alleen voor lesauto's.",
+          "source": "WVW art. 111a en 160"
+        },
+        {
+          "id": "wetgeving-1-5",
+          "type": "getal",
+          "prompt": "Hoe oud moet je begeleider bij 2toDrive minstens zijn? (De begeleider is geen rijinstructeur.)",
+          "answer": 27,
+          "unit": "jaar",
+          "explanation": "De begeleider is minstens 27 jaar en heeft minstens vijf jaar rijbewijs B. Voor rijinstructeurs geldt deze eis niet.",
+          "source": "Reglement rijbewijzen art. 49b"
+        },
+        {
+          "id": "wetgeving-1-6",
+          "type": "keuze",
+          "prompt": "Je haalt op je 19e je allereerste rijbewijs: B. Hoelang ben je beginnend bestuurder?",
+          "options": [
+            "2 jaar",
+            "3 jaar",
+            "5 jaar",
+            "7 jaar"
+          ],
+          "answer": 2,
+          "explanation": "Vanaf de dag dat je je eerste rijbewijs krijgt, ben je vijf jaar beginner. Zeven jaar geldt alleen als je vóór je 18e al een bromfiets- of trekkerrijbewijs had en B pas later haalde.",
+          "source": "WVW art. 8"
+        },
+        {
+          "id": "wetgeving-1-12",
+          "type": "getal",
+          "prompt": "Je bent 20 jaar en krijgt je rijbewijs B. Hoeveel jaar is het pasje geldig?",
+          "answer": 10,
+          "unit": "jaar",
+          "explanation": "Daarna vraag je bij de gemeente een nieuw rijbewijs aan. Je hoeft niet opnieuw examen te doen. Rijd je met een verlopen rijbewijs, dan kun je een boete krijgen.",
+          "source": "Reglement rijbewijzen art. 25a"
+        },
+        {
+          "id": "wetgeving-1-7",
+          "type": "keuze",
+          "prompt": "Een beginnend bestuurder krijgt een tweede strafpunt. Wat gebeurt er?",
+          "options": [
+            "Een jaar lang niet op de snelweg rijden",
+            "Vijf jaar langer beginnend bestuurder zijn",
+            "Een onderzoek door het CBR"
+          ],
+          "answer": 2,
+          "explanation": "Strafpunten krijg je voor ernstige overtredingen. Na het tweede punt lever je je rijbewijs in en onderzoekt het CBR of je goed genoeg rijdt. Zo niet, dan ben je je rijbewijs kwijt.",
+          "source": "Rijksoverheid, Beginnersrijbewijs"
+        },
+        {
+          "id": "wetgeving-1-9",
+          "type": "keuze",
+          "prompt": "Je auto heeft een toegestane maximummassa van 3.500 kg. Welke aanhanger mag je er met rijbewijs B achter hangen?",
+          "options": [
+            "Geen enkele aanhanger",
+            "Een aanhanger tot en met 750 kg",
+            "Een aanhanger tot en met 1.500 kg",
+            "Elke aanhanger die je auto kan trekken"
+          ],
+          "answer": 1,
+          "explanation": "Een aanhanger met een toegestane maximummassa tot en met 750 kg mag altijd met B. Samen kom je dan op 4.250 kg. Is de aanhanger zwaarder, dan geldt samen hoogstens 3.500 kg.",
+          "source": "Reglement rijbewijzen art. 15"
+        },
+        {
+          "id": "wetgeving-1-10",
+          "type": "keuze",
+          "prompt": "Je auto heeft een toegestane maximummassa van 2.600 kg, je aanhanger van 1.400 kg. Welk rijbewijs heb je minstens nodig?",
+          "options": [
+            "Gewoon rijbewijs B",
+            "Rijbewijs B+",
+            "Rijbewijs C"
+          ],
+          "answer": 1,
+          "explanation": "Samen is dat 4.000 kg. Dat is meer dan de 3.500 kg van B, maar minder dan 4.250 kg. B+ is dus genoeg. Met BE mag het ook.",
+          "source": "Reglement rijbewijzen art. 15 en 21"
+        }
+      ]
+    },
+    {
+      "id": "wetgeving-2",
+      "title": "Papieren, verzekering en APK",
+      "tips": [
+        {
+          "title": "Bij je hebben",
+          "text": "Je rijbewijs en het kentekenbewijs. Heb je een aanhanger met een eigen kenteken, dan ook dat kentekenbewijs. De code om de auto over te schrijven (tenaamstellingscode) laat je thuis."
+        },
+        {
+          "title": "Verzekering",
+          "text": "Een WA-verzekering is verplicht, ook als je auto stilstaat. Die betaalt schade van anderen, niet die aan je eigen auto. Alleen als het kenteken is geschorst en de auto niet op de weg staat, hoeft het niet."
+        },
+        {
+          "title": "APK",
+          "text": "Benzine en elektrisch: eerste keuring na 4 jaar, dan twee keer om de 2 jaar, daarna elk jaar. Diesel en gas: na 3 jaar en daarna elk jaar. Rijd je zonder geldige APK, dan zijn de eigenaar én de bestuurder verantwoordelijk."
+        },
+        {
+          "title": "Kentekenplaat",
+          "text": "Je kenteken moet altijd goed leesbaar zijn. Maak de plaat schoon als er sneeuw of modder op zit. Bedekt een fietsendrager de plaat, dan hoort er een plaat op de drager. Folie of spray tegen flitspalen is verboden."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wetgeving-2-1",
+          "type": "meerdere",
+          "prompt": "Je krijgt een verkeerscontrole in je eigen auto. Wat moet je de agent kunnen laten zien?",
+          "options": [
+            "Je rijbewijs",
+            "Het kentekenbewijs",
+            "De tenaamstellingscode",
+            "Het onderhoudsboekje",
+            "Een Europees schadeformulier"
+          ],
+          "answers": [
+            0,
+            1
+          ],
+          "explanation": "Rijbewijs en kentekenbewijs moet je bij je hebben. De tenaamstellingscode bewaar je juist thuis, want die is nodig om de auto over te schrijven.",
+          "source": "WVW art. 160"
+        },
+        {
+          "id": "wetgeving-2-12",
+          "type": "janee",
+          "prompt": "Je rijdt met een caravan die een eigen kenteken heeft. Moet je ook het kentekenbewijs van de caravan bij je hebben?",
+          "answer": true,
+          "explanation": "De politie mag van de auto én van de caravan het kentekenbewijs zien. Zo kan de agent controleren van wie de caravan is en hoe zwaar die mag zijn.",
+          "source": "WVW art. 160"
+        },
+        {
+          "id": "wetgeving-2-2",
+          "type": "keuze",
+          "prompt": "Welke autoverzekering is wettelijk verplicht?",
+          "options": [
+            "Een WA-verzekering",
+            "Een allriskverzekering",
+            "Een inzittendenverzekering",
+            "Een pechhulpverzekering"
+          ],
+          "answer": 0,
+          "explanation": "WA staat voor wettelijke aansprakelijkheid. Zo krijgen slachtoffers van een ongeval hun schade vergoed. De andere verzekeringen zijn een vrije keuze.",
+          "source": "WAM art. 2"
+        },
+        {
+          "id": "wetgeving-2-3",
+          "type": "keuze",
+          "prompt": "Je rijdt door een stuurfout tegen een andere auto. Je hebt alleen een WA-verzekering. Welke schade wordt vergoed?",
+          "options": [
+            "De schade aan de andere auto",
+            "De schade aan beide auto's",
+            "De schade aan je eigen auto"
+          ],
+          "answer": 0,
+          "explanation": "Een WA-verzekering dekt schade die je aan anderen toebrengt. Schade aan je eigen auto door je eigen fout is alleen gedekt met volledig casco (allrisk).",
+          "source": "WAM art. 3"
+        },
+        {
+          "id": "wetgeving-2-4",
+          "type": "janee",
+          "prompt": "Je auto staat maandenlang ongebruikt op je oprit. Het kenteken is niet geschorst. Mag je de WA-verzekering opzeggen?",
+          "answer": false,
+          "explanation": "Zolang de auto op jouw naam staat en niet is geschorst, moet hij verzekerd zijn. Dat geldt ook als je er niet mee rijdt.",
+          "source": "WAM art. 2"
+        },
+        {
+          "id": "wetgeving-2-5",
+          "type": "getal",
+          "prompt": "Je koopt een nieuwe benzineauto. Na hoeveel jaar moet die voor het eerst voor de APK?",
+          "answer": 4,
+          "unit": "jaar",
+          "explanation": "Voor auto's op benzine of elektriciteit is de eerste keuring na 4 jaar. Daarna volgt twee keer een keuring om de 2 jaar en vanaf 8 jaar elk jaar.",
+          "source": "RDW, APK-termijnen"
+        },
+        {
+          "id": "wetgeving-2-6",
+          "type": "keuze",
+          "prompt": "Je dieselauto is vijf jaar oud. Hoe vaak moet die voor de APK?",
+          "options": [
+            "Elke 2 jaar",
+            "Elk jaar",
+            "Elke 3 jaar",
+            "Pas als hij 8 jaar oud is"
+          ],
+          "answer": 1,
+          "explanation": "Een dieselauto wordt na 3 jaar voor het eerst gekeurd en daarna elk jaar. De termijn van 2 jaar geldt voor jonge auto's op benzine of elektriciteit.",
+          "source": "RDW, APK-termijnen"
+        },
+        {
+          "id": "wetgeving-2-9",
+          "type": "keuze",
+          "prompt": "Je leent een auto waarvan de APK is verlopen en rijdt ermee over de weg. Wie is hiervoor aansprakelijk?",
+          "options": [
+            "Jij als bestuurder én de eigenaar",
+            "Alleen de eigenaar van de auto",
+            "Het garagebedrijf dat de auto keurde"
+          ],
+          "answer": 0,
+          "explanation": "De wet houdt de eigenaar of houder en de bestuurder verantwoordelijk. Controleer bij een geleende auto dus zelf of de APK nog geldig is.",
+          "source": "WVW art. 72"
+        },
+        {
+          "id": "wetgeving-2-10",
+          "type": "janee",
+          "prompt": "Je fietsendrager bedekt de kentekenplaat van je auto. Moet er een kentekenplaat op de drager?",
+          "answer": true,
+          "explanation": "Het kenteken moet altijd goed leesbaar zijn. Bedekt de drager de plaat, dan hoort er een goedgekeurde plaat met hetzelfde kenteken op de drager.",
+          "source": "Regeling voertuigen art. 5.18.7"
+        },
+        {
+          "id": "wetgeving-2-11",
+          "type": "keuze",
+          "prompt": "Het heeft gesneeuwd en je kentekenplaat is niet meer te lezen. Wat doe je?",
+          "options": [
+            "Wegrijden, de sneeuw valt er onderweg af",
+            "De plaat schoonmaken voordat je wegrijdt",
+            "Wegrijden, sneeuw is niet jouw schuld"
+          ],
+          "answer": 1,
+          "explanation": "Je kenteken moet goed te zien zijn, ook als het vuil of nat weer is. Jij bent daar als bestuurder zelf voor verantwoordelijk. Maak meteen ook je lichten schoon.",
+          "source": "WVW art. 40"
+        },
+        {
+          "id": "wetgeving-2-13",
+          "type": "keuze",
+          "prompt": "Een vriend plakt folie op de kentekenplaat, zodat flitspalen die niet kunnen lezen. Mensen lezen de plaat nog wel. Wat klopt?",
+          "options": [
+            "Dit mag, zolang het kenteken echt is",
+            "Dit is strafbaar",
+            "Dit mag, omdat mensen de plaat kunnen lezen"
+          ],
+          "answer": 1,
+          "explanation": "Je mag niets doen waardoor een kenteken moeilijker te herkennen is, ook niet voor camera's. Ook wie met zo'n auto rijdt en dat weet, is strafbaar.",
+          "source": "WVW art. 41"
+        }
+      ]
+    },
+    {
+      "id": "wetgeving-3",
+      "title": "Overtredingen en gevolgen",
+      "tips": [
+        {
+          "title": "Geen gevaar, geen hinder",
+          "text": "Breng op de weg niemand in gevaar en hinder niemand. Die regel geldt altijd. Een wedstrijdje op de openbare weg is verboden. Rijden in een auto van een ander zonder toestemming ook."
+        },
+        {
+          "title": "Na een ongeval",
+          "text": "Rijd niet door. Geef de ander de kans om op te schrijven wie je bent en welk kenteken je hebt. Is er niemand, laat dan je gegevens achter of bel de politie. Laat een gewonde nooit alleen achter."
+        },
+        {
+          "title": "Je mag niet meer rijden",
+          "text": "Rijverbod: hoogstens 24 uur niet rijden. Invordering: de politie neemt je rijbewijs in, bijvoorbeeld bij 50 km/u of meer te hard, of bij meer dan 1,3 promille (beginner: 0,8). Rijontzegging: de rechter verbiedt je een tijd te rijden."
+        },
+        {
+          "title": "Cursus of rijbewijs ongeldig",
+          "text": "Na gevaarlijk rijden, alcohol of drugs kan het CBR je een cursus laten doen. Die betaal je zelf. Doe je niet mee, dan wordt je rijbewijs ongeldig. Dat gebeurt ook als je binnen vijf jaar opnieuw met veel alcohol op rijdt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wetgeving-3-11",
+          "type": "janee",
+          "prompt": "Je doet iets in het verkeer dat in geen enkele verkeersregel staat. Een fietser komt daardoor in gevaar. Kun je strafbaar zijn?",
+          "answer": true,
+          "explanation": "De wet zegt dat je op de weg niemand in gevaar mag brengen of mag hinderen. Die regel geldt altijd, ook als geen andere regel het verbiedt.",
+          "source": "WVW art. 5"
+        },
+        {
+          "id": "wetgeving-3-2",
+          "type": "janee",
+          "prompt": "Je beschadigt bij het parkeren een andere auto. Niemand heeft het gezien. Mag je wegrijden zonder iets te laten weten?",
+          "answer": false,
+          "explanation": "Weggaan na schade is strafbaar. Zorg dat de eigenaar kan vaststellen wie je bent en welk kenteken je hebt. Lukt dat niet, neem dan contact op met de politie.",
+          "source": "WVW art. 7"
+        },
+        {
+          "id": "wetgeving-3-3",
+          "type": "keuze",
+          "prompt": "Je hebt een aanrijding met alleen blikschade. Wanneer mag je de plaats van het ongeval verlaten?",
+          "options": [
+            "Als je zelf vindt dat de schade meevalt",
+            "Als het gesprek met de ander is afgelopen",
+            "Als de ander jouw gegevens en kenteken weet",
+            "Als de politie toestemming heeft gegeven"
+          ],
+          "answer": 2,
+          "explanation": "Je moet de ander de kans geven om je identiteit en die van je auto vast te stellen. De politie hoeft er bij alleen blikschade niet bij te komen.",
+          "source": "WVW art. 7"
+        },
+        {
+          "id": "wetgeving-3-12",
+          "type": "koppel",
+          "prompt": "Welke uitleg hoort bij welke straf of maatregel?",
+          "pairs": [
+            {
+              "left": "Rijverbod",
+              "right": "Hoogstens 24 uur niet rijden"
+            },
+            {
+              "left": "Invordering",
+              "right": "De politie neemt je rijbewijs in"
+            },
+            {
+              "left": "Rijontzegging",
+              "right": "De rechter verbiedt je een tijd te rijden"
+            },
+            {
+              "left": "Ongeldig rijbewijs",
+              "right": "Je moet weer een rijbewijs halen"
+            }
+          ],
+          "explanation": "Een rijverbod is kort en geldt meteen. Een rijontzegging krijg je als straf en kan jaren duren. Rijden terwijl je niet mag rijden, is een misdrijf.",
+          "source": "WVW art. 9, 162, 164 en 179"
+        },
+        {
+          "id": "wetgeving-3-4",
+          "type": "getal",
+          "prompt": "Je rijdt veel te hard en de politie laat je stoppen. Vanaf hoeveel km/u te hard ben je meteen je rijbewijs kwijt?",
+          "answer": 50,
+          "unit": "km/u",
+          "explanation": "Bij een overschrijding van 50 km/u of meer lever je je rijbewijs meteen in. De officier van justitie beslist daarna of je het terugkrijgt.",
+          "source": "WVW art. 164"
+        },
+        {
+          "id": "wetgeving-3-5",
+          "type": "getal",
+          "prompt": "Een agent legt je een rijverbod op omdat je te veel hebt gedronken. Hoeveel uur mag dat hoogstens duren?",
+          "answer": 24,
+          "unit": "uur",
+          "explanation": "Het rijverbod duurt zolang je naar verwachting onder invloed bent, met een maximum van 24 uur. Het is dus iets anders dan het invorderen van je rijbewijs.",
+          "source": "WVW art. 162"
+        },
+        {
+          "id": "wetgeving-3-10",
+          "type": "keuze",
+          "prompt": "Je bent beginnend bestuurder. Boven welk promillage moet de politie je rijbewijs invorderen?",
+          "options": [
+            "0,2 promille",
+            "0,5 promille",
+            "1,3 promille",
+            "0,8 promille"
+          ],
+          "answer": 3,
+          "explanation": "Boven 0,2 promille ben je al strafbaar, maar boven 0,8 promille moet je ook meteen je rijbewijs inleveren. Voor ervaren bestuurders ligt die grens op 1,3 promille.",
+          "source": "WVW art. 164"
+        },
+        {
+          "id": "wetgeving-3-13",
+          "type": "keuze",
+          "prompt": "Een rechter geeft je een rijontzegging van zes maanden. Wat betekent dat?",
+          "options": [
+            "Je mag alleen rijden met een begeleider naast je",
+            "Je mag geen auto, motor of bromfiets rijden",
+            "Je mag alleen overdag rijden"
+          ],
+          "answer": 1,
+          "explanation": "Je mag zes maanden geen auto, motor of bromfiets besturen, ook niet voor je werk. Fietsen mag wel. Rijd je toch, dan is dat een misdrijf en kun je een zware straf krijgen.",
+          "source": "WVW art. 9 en 179"
+        },
+        {
+          "id": "wetgeving-3-14",
+          "type": "keuze",
+          "prompt": "Je bent gepakt voor bumperkleven. Het CBR legt je een cursus op, maar je gaat er niet heen. Wat gebeurt er?",
+          "options": [
+            "Je krijgt een herinnering en meer niet",
+            "Het CBR maakt je rijbewijs ongeldig",
+            "Je rijbewijs wordt een jaar korter geldig"
+          ],
+          "answer": 1,
+          "explanation": "De cursus is verplicht en je betaalt hem zelf. Doe je niet mee, dan ben je je rijbewijs kwijt. Zo'n cursus is er ook voor alcohol, drugs en veel te hard rijden.",
+          "source": "Rijksoverheid, Cursus gedrag en verkeer (EMG); WVW art. 131 en 132"
+        },
+        {
+          "id": "wetgeving-3-16",
+          "type": "keuze",
+          "prompt": "Je bent al veroordeeld voor rijden met te veel alcohol. Binnen vijf jaar rijd je weer, nu met 1,5 promille, en word je opnieuw veroordeeld. Wat gebeurt er met je rijbewijs?",
+          "options": [
+            "Het blijft geldig, want het gaat om een boete",
+            "Het wordt ongeldig",
+            "Je krijgt het na 24 uur terug"
+          ],
+          "answer": 1,
+          "explanation": "De wet noemt dit herhaling. Je rijbewijs is dan vanzelf ongeldig. Voor een nieuw rijbewijs moet je laten zien dat je kunt rijden en gezond genoeg bent.",
+          "source": "WVW art. 123b"
+        },
+        {
+          "id": "wetgeving-3-17",
+          "type": "janee",
+          "prompt": "Twee vrienden willen 's nachts op een lege weg kijken wie van stilstand het snelst 100 rijdt. Mag dat?",
+          "answer": false,
+          "explanation": "Een wedstrijd op de openbare weg is verboden, ook als er niemand anders rijdt. Op een circuit kan het wel.",
+          "source": "WVW art. 10"
+        },
+        {
+          "id": "wetgeving-3-18",
+          "type": "janee",
+          "prompt": "Je neemt zonder te vragen de auto van je buurman mee voor een ritje. Daarna zet je hem heel terug. Ben je strafbaar?",
+          "answer": true,
+          "explanation": "Rijden in andermans auto zonder toestemming heet joyriding. Dat is strafbaar, ook als je de auto netjes terugbrengt. Heb je toestemming, dan mag het wel.",
+          "source": "WVW art. 11"
+        }
+      ]
+    },
+    {
+      "id": "wetgeving-4",
+      "title": "Wie is wie op de weg?",
+      "tips": [
+        {
+          "title": "Weggebruiker of bestuurder?",
+          "text": "Alle weggebruikers behalve voetgangers zijn bestuurders. Een fietser en een ruiter zijn dus ook bestuurders. Loop je met je fiets of bromfiets aan de hand, dan ben je voetganger."
+        },
+        {
+          "title": "Motorvoertuig of niet?",
+          "text": "Een auto, vrachtauto, bus en motor zijn motorvoertuigen. Een bromfiets, een snorfiets en een tram niet. Een speed-pedelec en een brommobiel zijn bromfietsen, maar een brommobiel volgt de regels voor motorvoertuigen. Op een bromfiets, snorfiets en speed-pedelec is een helm verplicht."
+        },
+        {
+          "title": "Bestelauto of vrachtauto?",
+          "text": "Kijk naar de toegestane maximummassa. Tot en met 3.500 kg is het een bestelauto, daarboven een vrachtauto. Dat maakt uit bij borden met een vrachtauto erop."
+        },
+        {
+          "title": "Stilstaan of parkeren?",
+          "text": "Laat je iemand meteen in- of uitstappen, of laad of los je direct, dan sta je stil. Blijf je langer wachten, dan parkeer je. Ook als je in de auto blijft zitten."
+        }
+      ],
+      "questions": [
+        {
+          "id": "wetgeving-4-1",
+          "type": "keuze",
+          "prompt": "Wie is volgens de verkeersregels géén bestuurder?",
+          "options": [
+            "Een voetganger",
+            "Een fietser",
+            "Een ruiter op een paard",
+            "Een trambestuurder"
+          ],
+          "answer": 0,
+          "explanation": "Bestuurders zijn alle weggebruikers behalve voetgangers. Dat verschil telt, want sommige voorrangsregels gelden alleen tussen bestuurders.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "wetgeving-4-2",
+          "type": "janee",
+          "prompt": "Is een bromfiets volgens de verkeersregels een motorvoertuig?",
+          "answer": false,
+          "explanation": "Een bromfiets heeft wel een motor, maar de regels noemen hem apart. Een bord dat over motorvoertuigen gaat, geldt dus niet voor gewone bromfietsers. Een brommobiel volgt wel de regels voor motorvoertuigen.",
+          "source": "RVV art. 1 en 2a"
+        },
+        {
+          "id": "wetgeving-4-3",
+          "type": "meerdere",
+          "prompt": "Welke van deze zijn volgens de verkeersregels voertuigen?",
+          "options": [
+            "Een fiets",
+            "Een tram",
+            "Een skateboard",
+            "Een bromfiets",
+            "Een paard met ruiter"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Voertuigen zijn fietsen, bromfietsen, gehandicaptenvoertuigen, motorvoertuigen, trams en wagens. Een ruiter is wel een bestuurder, maar zijn paard is geen voertuig.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "wetgeving-4-4",
+          "type": "keuze",
+          "prompt": "Iemand loopt met een bromfiets aan de hand over de stoep. Welke regels gelden dan?",
+          "options": [
+            "De regels voor bromfietsers",
+            "De regels voor voetgangers",
+            "De regels voor fietsers"
+          ],
+          "answer": 1,
+          "explanation": "Loop je met een fiets, bromfiets of motor aan de hand, dan volg je de regels voor voetgangers. Je mag dus ook op de stoep lopen.",
+          "source": "RVV art. 2"
+        },
+        {
+          "id": "wetgeving-4-5",
+          "type": "janee",
+          "prompt": "Moet de bestuurder van een gewone snorfiets een helm dragen?",
+          "answer": true,
+          "explanation": "De helm is verplicht op een bromfiets, een snorfiets en een motor. Vroeger hoefde het op een snorfiets niet, maar dat is veranderd.",
+          "source": "RVV art. 60"
+        },
+        {
+          "id": "wetgeving-4-6",
+          "type": "keuze",
+          "prompt": "Je zet je auto stil om iemand meteen te laten uitstappen en rijdt dan door. Hoe heet dit in de verkeersregels?",
+          "options": [
+            "Parkeren",
+            "Stilstaan",
+            "Stoppen in een noodgeval"
+          ],
+          "answer": 1,
+          "explanation": "Het is geen parkeren zolang je stilstaat om iemand onmiddellijk te laten in- of uitstappen, of om direct te laden of lossen. Blijf je wachten, dan parkeer je.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "wetgeving-4-7",
+          "type": "koppel",
+          "prompt": "Welke betekenis hoort bij welk begrip?",
+          "pairs": [
+            {
+              "left": "Verkeer",
+              "right": "Alle weggebruikers"
+            },
+            {
+              "left": "Bestuurders",
+              "right": "Alle weggebruikers behalve voetgangers"
+            },
+            {
+              "left": "Voorrang verlenen",
+              "right": "Andere bestuurders ongehinderd laten doorrijden"
+            },
+            {
+              "left": "Nacht",
+              "right": "Van zonsondergang tot zonsopgang"
+            },
+            {
+              "left": "Kruispunt",
+              "right": "Kruising of splitsing van wegen"
+            }
+          ],
+          "explanation": "Let op het verschil tussen verkeer en bestuurders. ‘Verkeer’ omvat ook voetgangers. Staat er in een regel ‘bestuurders’, dan tellen voetgangers niet mee.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "wetgeving-4-11",
+          "type": "keuze",
+          "prompt": "Een bestelauto heeft een toegestane maximummassa van 3.500 kg. Je komt een bord tegen met een inhaalverbod voor vrachtauto's. Geldt dat voor deze bestelauto?",
+          "options": [
+            "Ja, hij vervoert spullen",
+            "Ja, hij weegt meer dan 3.000 kg",
+            "Nee, het is geen vrachtauto"
+          ],
+          "answer": 2,
+          "explanation": "Een vrachtauto weegt met lading méér dan 3.500 kg. Precies 3.500 kg is nog een bestelauto. Een grotere bestelbus van 5.000 kg telt wel als vrachtauto.",
+          "source": "RVV art. 1"
+        },
+        {
+          "id": "wetgeving-4-12",
+          "type": "keuze",
+          "prompt": "Wat voor voertuig is een brommobiel?",
+          "options": [
+            "Een bromfiets met een dak en deuren",
+            "Een kleine personenauto",
+            "Een motorfiets op drie wielen"
+          ],
+          "answer": 0,
+          "explanation": "Een brommobiel lijkt op een kleine auto, maar is officieel een bromfiets en rijdt hoogstens 45 km/u. In het verkeer volg je er wel de regels voor motorvoertuigen mee. Op de snelweg mag hij niet, want daar moet je minstens 60 km/u kunnen rijden.",
+          "source": "RVV art. 1, 2a en 42"
+        },
+        {
+          "id": "wetgeving-4-13",
+          "type": "keuze",
+          "prompt": "Een speed-pedelec is een snelle elektrische fiets. Welke regels gelden meestal voor de bestuurder?",
+          "options": [
+            "De regels voor fietsers",
+            "De regels voor snorfietsers",
+            "De regels voor motorrijders",
+            "De regels voor bromfietsers"
+          ],
+          "answer": 3,
+          "explanation": "De speed-pedelec is officieel een bromfiets, want de motor helpt ook boven 25 km/u. De bestuurder draagt een helm. Kijk goed: ze gaan veel sneller dan een gewone fiets.",
+          "source": "RVV art. 1"
+        }
+      ]
+    }
+  ]
+}

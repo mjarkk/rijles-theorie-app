@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "id": "examen-verantwoord_en_milieu-1",
+      "type": "keuze",
+      "prompt": "Je haalde op je 18e je eerste rijbewijs. Je bent nu 22 en blaast 0,3 promille. Wat klopt?",
+      "options": [
+        "Je bent alleen strafbaar na een ongeval",
+        "Je bent niet strafbaar, je zit onder 0,5",
+        "Je bent strafbaar, je bent nog beginner"
+      ],
+      "answer": 2,
+      "explanation": "Je blijft beginnend bestuurder tot vijf jaar na de afgifte van je eerste rijbewijs. Op je 22e zijn die nog niet voorbij. De limiet is dan 0,2 promille. Het maakt niet uit of er iets gebeurd is.",
+      "source": "WVW art. 8"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-2",
+      "type": "keuze",
+      "prompt": "In een café kun je een glas bier, een glas wijn of een glaasje sterke drank krijgen. Waar zit de meeste alcohol in?",
+      "options": [
+        "In het glas bier",
+        "In alle drie ongeveer evenveel",
+        "In het glaasje sterke drank",
+        "In het glas wijn"
+      ],
+      "answer": 1,
+      "explanation": "Sterke drank bevat meer alcohol, maar het glaasje is kleiner. Tel dus het aantal glazen. Thuis schenk je vaak meer in, en dan krijg je ook meer alcohol binnen.",
+      "source": "Alcoholinfo.nl (Trimbos-instituut)"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-3",
+      "type": "keuze",
+      "prompt": "Je slikt een pil tegen hooikoorts waar je suf van kunt worden. Je drinkt er één glas wijn bij. Wat is het gevaar?",
+      "options": [
+        "Samen maken ze je nog suffer",
+        "De wijn zorgt dat de pil niet werkt",
+        "Je blaast een veel hoger promillage"
+      ],
+      "answer": 0,
+      "explanation": "Alcohol maakt het effect van zo'n medicijn sterker. Ook onder de limiet kun je dan te suf zijn om te rijden. Vraag je apotheker om advies.",
+      "source": "Rijksoverheid, Medicijnen in het verkeer"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-4",
+      "type": "keuze",
+      "prompt": "Je gaat met drie vrienden met de auto naar een feest. Jullie willen allemaal iets drinken. Wat is het beste plan?",
+      "options": [
+        "Na het laatste glas een uur wachten",
+        "Op het feest kijken wie het minst drinkt",
+        "Vooraf afspreken wie rijdt en niet drinkt"
+      ],
+      "answer": 2,
+      "explanation": "Met drank op schat je jezelf verkeerd in. Spreek het dus af als iedereen nog nuchter is. Een uur wachten is lang niet genoeg na een paar glazen.",
+      "source": "Alcoholinfo.nl (Trimbos-instituut)"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-5",
+      "type": "keuze",
+      "prompt": "Je gebruikt je telefoon als navigatie. Waar laat je hem tijdens het rijden?",
+      "options": [
+        "In je hand, ter hoogte van het stuur",
+        "In een houder die je zicht niet hindert",
+        "Midden op de voorruit, vlak voor je ogen",
+        "Op je schoot, zodat je kort kunt kijken"
+      ],
+      "answer": 1,
+      "explanation": "Vasthouden mag niet tijdens het rijden. Een houder midden voor je ogen kan een fietser verbergen. Kijk je naar je schoot, dan zie je de weg niet meer.",
+      "source": "RVV art. 61a; Regeling voertuigen art. 5.18.4"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-6",
+      "type": "meerdere",
+      "prompt": "Wat mag je tijdens het rijden niet in je hand houden?",
+      "options": [
+        "Een mobiele telefoon",
+        "Een zonnebril",
+        "Een muziekspeler met een scherm",
+        "Een flesje water"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Elektronische apparaten om te bellen of informatie te bekijken, mag je niet vasthouden. Een flesje of bril is niet verboden. Leidt het je af, wacht dan toch tot je stilstaat.",
+      "source": "RVV art. 61a"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-7",
+      "type": "keuze",
+      "prompt": "Je rijdt 's nachts al een uur over een rechte, lege autosnelweg. Wat is het grootste gevaar?",
+      "options": [
+        "Je motor wordt te heet door de vaste snelheid",
+        "Je dimlicht schijnt na een uur minder ver",
+        "Je let slechter op zonder dat je het merkt"
+      ],
+      "answer": 2,
+      "explanation": "Als er weinig gebeurt, zakt je aandacht weg. Een stilstaande auto zie je dan te laat. Kijk steeds in je spiegels en neem op tijd pauze, ook als je nog niet gaapt.",
+      "source": "ANWB, Moe achter het stuur"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-8",
+      "type": "keuze",
+      "prompt": "Een automobilist snijdt je af en maakt een boos gebaar. Wat doe je?",
+      "options": [
+        "Erachteraan rijden en foto's maken",
+        "Ernaast gaan rijden om te praten",
+        "Afstand nemen en niet reageren"
+      ],
+      "answer": 2,
+      "explanation": "Reageren maakt de ruzie erger en haalt je aandacht van de weg. Geef de ander de ruimte om weg te rijden.",
+      "source": "CBR theorie-examenplan auto"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-9",
+      "type": "janee",
+      "prompt": "Je hebt hoge koorts, maar geen medicijnen genomen. Kun je dan net zo veilig rijden als anders?",
+      "answer": false,
+      "explanation": "Als je ziek bent, reageer je trager en kun je je slechter concentreren. Dat is ook zo zonder medicijnen. Laat iemand anders rijden of stel je rit uit.",
+      "source": "CBR theorie-examenplan auto"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-10",
+      "type": "getal",
+      "prompt": "Je maakt een rit van vijf uur. Je wilt nooit langer dan twee uur achter elkaar rijden. Hoeveel pauzes heb je minstens nodig?",
+      "answer": 2,
+      "unit": "pauzes",
+      "explanation": "Na twee uur en na vier uur neem je pauze. Het laatste uur rijd je dan ook uitgerust. Neem per pauze minstens een kwartier.",
+      "source": "ANWB, Moe achter het stuur"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-11",
+      "type": "volgorde",
+      "prompt": "Je wordt onderweg op de autosnelweg heel moe. Zet de stappen in de goede volgorde.",
+      "items": [
+        "Een parkeerplaats opzoeken",
+        "Ongeveer 20 minuten slapen",
+        "Even buiten lopen om wakker te worden",
+        "Verder rijden als je fit bent"
+      ],
+      "explanation": "Alleen slaap helpt echt. Vlak na het slapen ben je nog suf, dus loop eerst even rond. Op de vluchtstrook mag je hiervoor niet stoppen.",
+      "source": "ANWB, Moe achter het stuur; RVV art. 43"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-12",
+      "type": "keuze",
+      "prompt": "Je rijdt 's avonds een lange rit over een snelweg waar 130 mag. Waarmee bespaar je de meeste brandstof?",
+      "options": [
+        "Vaker tanken met een halve tank",
+        "De ramen openen in plaats van sluiten",
+        "100 rijden in plaats van 130"
+      ],
+      "answer": 2,
+      "explanation": "Hoe harder je rijdt, hoe meer de lucht je tegenhoudt. Met 100 in plaats van 130 gebruik je veel minder brandstof. Open ramen geven juist extra luchtweerstand.",
+      "source": "Milieu Centraal, Zuinig rijden"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-13",
+      "type": "keuze",
+      "prompt": "Je rijdt 80 km/u op een vlakke weg in een handgeschakelde auto. In welke versnelling rijd je het zuinigst?",
+      "options": [
+        "In de tweede",
+        "In de derde",
+        "In de vijfde"
+      ],
+      "answer": 2,
+      "explanation": "In een hoge versnelling draait de motor rustig en gebruikt hij minder. Schakel terug als je moet optrekken, een helling op rijdt of als de motor gaat schokken.",
+      "source": "Milieu Centraal, Zuinig rijden"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-14",
+      "type": "keuze",
+      "prompt": "Je rijdt in een oude dieselauto en nadert dit bord. Er hangt een wit bord onder. Wat doe je?",
+      "signs": [
+        "C22e"
+      ],
+      "options": [
+        "Omkeren, alle diesels zijn verboden",
+        "Doorrijden, dit bord is voor bussen",
+        "Lezen of jouw auto er nog in mag"
+      ],
+      "answer": 2,
+      "explanation": "Op het witte bord staat welke diesels er niet in mogen. Dat hangt af van de emissieklasse. Weet je die niet, zoek hem dan van tevoren op bij de RDW.",
+      "source": "RVV art. 86d; RDW"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-15",
+      "type": "janee",
+      "prompt": "Een zwangere passagier vindt de gordel onhandig zitten. Moet die de gordel toch dragen?",
+      "answer": true,
+      "explanation": "Ook tijdens een zwangerschap is de gordel verplicht. Hij beschermt twee mensen. Leg het onderste deel laag over de heupen, onder de buik.",
+      "source": "RVV art. 59"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-16",
+      "type": "keuze",
+      "prompt": "Je hond gaat mee op een lange autorit. Hoe vervoer je hem het veiligst?",
+      "options": [
+        "In een bench die goed vaststaat",
+        "Los op de achterbank",
+        "Op schoot bij de passagier voorin"
+      ],
+      "answer": 0,
+      "explanation": "Bij hard remmen vliegt een losse hond naar voren. Hij kan ook bij je voeten of je stuur komen. Een passagier kan een hond bij een botsing niet vasthouden.",
+      "source": "Regeling voertuigen art. 5.18.3; ANWB, Hond in de auto"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-17",
+      "type": "keuze",
+      "prompt": "Het verkeer rijdt langzaam en jouw rijstrook houdt verderop op. Je hebt nog ruimte voor je. Wat doe je?",
+      "scene": {
+        "type": "weg",
+        "lanes": 2,
+        "laneEnds": "links",
+        "actors": [
+          {
+            "id": "jij",
+            "kind": "auto",
+            "lane": 0,
+            "pos": 0.15
+          },
+          {
+            "id": "A",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.32
+          },
+          {
+            "id": "B",
+            "kind": "auto",
+            "lane": 1,
+            "pos": 0.7
+          }
+        ]
+      },
+      "options": [
+        "Nu stoppen en wachten tot iemand je ertussen laat",
+        "Doorrijden en aan het eind om en om invoegen",
+        "Meteen invoegen, ook als de ander moet remmen"
+      ],
+      "answer": 1,
+      "explanation": "Zo blijven beide rijstroken in gebruik en wordt de file niet langer. Op de andere strook laat iedere auto er één tussen. Pas je snelheid aan voordat je invoegt.",
+      "source": "ANWB, Invoegen"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-18",
+      "type": "keuze",
+      "prompt": "Een automobilist voor je rijdt 40 waar je 50 mag. Je kunt niet veilig inhalen. Wat doe je?",
+      "options": [
+        "Dichterbij rijden, zodat de ander gas geeft",
+        "Afstand houden en rustig erachter blijven",
+        "Kort toeteren, zodat de ander opschiet"
+      ],
+      "answer": 1,
+      "explanation": "Misschien zoekt de ander de weg of heeft diegene pas een rijbewijs. Druk zetten maakt mensen onzeker. Toeteren mag alleen bij gevaar.",
+      "source": "WVW art. 5; RVV art. 28"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-19",
+      "type": "meerdere",
+      "prompt": "Je gaat met een volle auto op vakantie. Wat is veilig?",
+      "options": [
+        "De gevarendriehoek binnen handbereik leggen",
+        "De zwaarste koffers onderop leggen",
+        "Losse spullen op de hoedenplank leggen",
+        "De banden oppompen voor een volle auto"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Een volle auto heeft meer lucht in de banden nodig. De juiste waarde staat op de sticker. Losse spullen op de hoedenplank vliegen bij hard remmen naar voren.",
+      "source": "ANWB, Auto inpakken voor vakantie"
+    },
+    {
+      "id": "examen-verantwoord_en_milieu-20",
+      "type": "janee",
+      "prompt": "Een kind van 11 jaar is 1,42 meter lang. Mag het zonder kinderzitje met je mee, met de gewone gordel om?",
+      "answer": true,
+      "explanation": "Vanaf 1,35 meter is de gewone gordel genoeg. De leeftijd maakt daarvoor niet uit. Het kind is jonger dan 12, dus jij zorgt dat het goed vastzit.",
+      "source": "RVV art. 59"
+    }
+  ]
+}
